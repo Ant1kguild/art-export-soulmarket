@@ -1,0 +1,28 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/kit/stake_plate.gd" id="2_stake_plate"]
+
+[node name="StakePlate" type="PanelContainer"]
+size_flags_horizontal = 8
+size_flags_vertical = 4
+mouse_filter = 2
+theme = ExtResource("1_theme")
+theme_type_variation = &"StakePlate"
+script = ExtResource("2_stake_plate")
+
+[node name="Lines" type="VBoxContainer" parent="."]
+layout_mode = 2
+mouse_filter = 2
+theme_type_variation = &"StakeContent"
+alignment = 1
+
+[node name="Victory" type="Label" parent="Lines"]
+layout_mode = 2
+theme_type_variation = &"StakeText"
+autowrap_mode = 3
+
+[node name="Defeat" type="Label" parent="Lines"]
+layout_mode = 2
+theme_type_variation = &"StakeLossText"
+autowrap_mode = 3

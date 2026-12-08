@@ -1,0 +1,27 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-28",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/kit/controls.webp"
+  ],
+  "source": {
+    "path": "source.png",
+    "sha256": "a475e146dfadd013e4b1386aac727b9d2dfea27569731de328517e8c3939a893",
+    "generation": "exec-24e02f84-27cf-4052-b5a5-157501ac9a83.png",
+    "reference_rect": [
+      165,
+      747,
+      691,
+      200
+    ]
+  },
+  "files": {
+    "ui/materials/skill_seal/palm_2x.png": "9d9a013bb97f5794cf4a94dd92d034b29d1135e342c57b98e962bbac3be03116",
+    "ui/materials/skill_seal/palm_gray_2x.png": "d47e393a325460c4d863bddb2dbdc4ed3ee0c40be110b4e191a699760b069175",
+    "ui/materials/skill_seal/counter_2x.png": "7764423cbc5a60342ab3ad562ac1ac765e88133e8a3d1fdb38dc23bdc69445ea",
+    "ui/materials/skill_seal/pulse_2x.png": "b03992abee189fde85c6e039210a0e49ef42bccaa864d300cd8109716f6f324f",
+    "ui/materials/skill_seal/ring_2x.png": "94e9f88cef56349d867a4d1bef195d9f72cbb5feb882fbe756e9d3d8c38e66b9"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-29",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/screens/squad.webp",
+    "docs/ui/baseline/kit/controls.webp"
+  ],
+  "sources": {
+    "squad_ability_star": {
+      "path": "sources/squad_ability_star.webp",
+      "sha256": "dcb5b7f33d246eb9d80981666b6a67fc46d8a33ca1131892bcb64fe54ad44b32"
+    }
+  },
+  "files": {
+    "ui/icons/squad_ability_star_2x.png": "0562a43ef854ac718c90c02b48a3c1efc1b38ee58e2945065f42f23a9515e165",
+    "ui/icons/squad_ability_star_1x.png": "1875d742568581b1b764b87a46d492f4a88e7149ed01871d2e16759d71637f56"
+  },
+  "processing": "обрезка по силуэту в квадрат, светлая основа 0,75–1,0 по яркости исходника (рельеф сохранён), уменьшение до 128 и 64 px; окраску чернилами кнопки задаёт list_row.gd"
+}

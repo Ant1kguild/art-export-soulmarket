@@ -1,0 +1,47 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/kit/squad_row_sample.gd" id="2_script"]
+[ext_resource type="PackedScene" path="res://ui/kit/list_row.tscn" id="3_row"]
+[ext_resource type="Texture2D" path="res://ui/kit/rarity_frame_ladder_portrait.webp" id="4_portrait"]
+
+[node name="SquadRowSample" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_theme")
+script = ExtResource("2_script")
+
+[node name="Rows" type="VBoxContainer" parent="."]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Active" parent="Rows" instance=ExtResource("3_row")]
+layout_mode = 2
+rarity = 4
+element = &"fire"
+level = 45
+action_text = "1.25K"
+portrait = ExtResource("4_portrait")
+power_text = "120K → +9.4K"
+ability_progress = 0.72
+
+[node name="Hire" parent="Rows" instance=ExtResource("3_row")]
+layout_mode = 2
+variant = 1
+rarity = 4
+element = &"fire"
+action_text = "50"
+portrait = ExtResource("4_portrait")
+
+[node name="Wounded" parent="Rows" instance=ExtResource("3_row")]
+layout_mode = 2
+variant = 2
+rarity = 4
+element = &"fire"
+level = 45
+action_text = "8"
+portrait = ExtResource("4_portrait")

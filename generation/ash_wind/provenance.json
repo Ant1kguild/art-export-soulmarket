@@ -1,0 +1,21 @@
+{
+  "model": "OpenAI gpt-image (встроенная генерация изображений через Codex CLI; версию модели инструмент не сообщает)",
+  "date": "2026-12-06",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "game/assets/ui/icons/number_soul_trail_2x.png (только как образец мягкого света)"
+  ],
+  "sources": {
+    "ash_wind": {
+      "path": "sources/ash_wind.webp",
+      "sha256": "b2e8634c43c73750c9c44b6f54167f913669ff3b8b28d455a36715d8dc2cb642",
+      "job": "ash_wind"
+    }
+  },
+  "processing": "Рисунок 2048×1024 с мягкой альфой, бесшовный по горизонтали (шов сглажен Codex). Для масштабирования лента утраивается по ширине, уменьшается Lanczos и вырезается средняя треть, чтобы шов остался бесшовным: 512×256 (@2x) и 256×128 (@1x). Движение — кодом.",
+  "files": {
+    "ui/materials/ash_wind_1x.png": "32be444d81240f9fca704829b5d740a60cfa7fbba82b32b92579ffc9552fc8fa",
+    "ui/materials/ash_wind_2x.png": "85447337528b982a60cde8706649b82af0798953781205affc671a56ce5d9aad"
+  }
+}

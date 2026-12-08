@@ -1,0 +1,40 @@
+{
+  "model": "OpenAI Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-12-04",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/prompts/brief-icons.md",
+    "docs/ui/baseline/kit/controls.webp"
+  ],
+  "inputs": [
+    "assets/images/ui-icons-hud/references/hud_skill_seal.png",
+    "game/assets/ui/icons/currency_rank_dust_2x.png",
+    "game/assets/ui/icons/currency_crystals_2x.png",
+    "game/assets/ui/icons/currency_abyss_shards_2x.png"
+  ],
+  "sources": {
+    "currency_seal_points": {
+      "path": "sources/currency_seal_points.webp",
+      "sha256": "0f190ff1963d19c66aabdd5f0000f734689ec0e779086997582dc61f2ef7b255",
+      "game_files": [
+        "ui/icons/currency_seal_points_1x.png",
+        "ui/icons/currency_seal_points_2x.png"
+      ]
+    },
+    "currency_hero_shards": {
+      "path": "sources/currency_hero_shards.webp",
+      "sha256": "e213e2cd718d479fc80f50886ba057086404a3979f4cb343504be274745450d0",
+      "game_files": [
+        "ui/icons/currency_hero_shards_1x.png",
+        "ui/icons/currency_hero_shards_2x.png"
+      ]
+    }
+  },
+  "files": {
+    "ui/icons/currency_seal_points_1x.png": "8e3872d0654700d01df6ad10f7b34603de6e4626fd86ecbcad6f87a85a08f4c4",
+    "ui/icons/currency_seal_points_2x.png": "20492047eafa0131e8d5cbe5e2297839f3cd9a09dc3e9e65258ef4de9ce47161",
+    "ui/icons/currency_hero_shards_1x.png": "f6f251a9bfa312a434ec92bc9c4e0c4565b543eec7708dca9b9450b3fb4f3994",
+    "ui/icons/currency_hero_shards_2x.png": "9d97cfe45791d11f54dc5640983e86edc23df384e340f80efd46369043ac4435"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "model": "OpenAI gpt-image (встроенная генерация изображений через Codex CLI; версию модели инструмент не сообщает)",
+  "date": "2026-12-06",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "game/assets/ui/materials/slate_slab_dark_2x.png",
+    "docs/ui/ — плита валюты HUD, кадр sheet3/img/r2-souls.webp аудита QA2 (вид, не файл)"
+  ],
+  "sources": {
+    "badge_tongue": {
+      "path": "sources/badge_tongue.webp",
+      "sha256": "6e1be640cf96980bf1a0a8874aae6107f36e44513912016c13af036bdc887ac4",
+      "job": "badge_tongue"
+    }
+  },
+  "processing": "Рисунок 1792×640 (вторая из двух проб второй попытки; первая попытка — плоский прямоугольник, отвергнута критиком) обрезается по контуру (≈1761×407). Сборка под пропорцию 56:20: левое поле и правый скол (по 8 pt) берутся как есть, середина по ширине сжимается Lanczos без разрывов в стыках. Затем Lanczos до 56×20, 112×40, 168×60. 9-slice по горизонтали: поля 8 pt, середина тянется без шва.",
+  "files": {
+    "ui/materials/badge_tongue_1x.png": "fe83eb37565d6c0da322b9eecfa113d84251fa323aa5a4761a29419df41475f9",
+    "ui/materials/badge_tongue_2x.png": "9e2692c709d7438157694426cd56e38a7687552a5d65c38c38be3d92652c82bf",
+    "ui/materials/badge_tongue_3x.png": "ba645bec066ac3075703cc732518d8f12233093f368736825af8ad6dce253924"
+  }
+}

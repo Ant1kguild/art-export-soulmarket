@@ -1,0 +1,27 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-29",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/screens/squad.webp",
+    "docs/ui/baseline/kit/controls.webp"
+  ],
+  "sources": {
+    "price_up_arrow": {
+      "path": "sources/price_up_arrow.webp",
+      "sha256": "65072a79eb14fbbe2f0ff9faadef8d65378f889c680a7bbb16cc66b79769fa76"
+    },
+    "price_ability_star": {
+      "path": "sources/price_ability_star.webp",
+      "sha256": "14a6f9a3fdf0ea97d26a94c40089f96738e1a50e120bbaaed34bb6615db69855"
+    }
+  },
+  "files": {
+    "ui/icons/price_up_arrow_2x.png": "3cd43f758e1180ca26bf0261d100df8d24b27dd2e8e18d08b36595c0bb6131c7",
+    "ui/icons/price_up_arrow_1x.png": "4cf4f115a577167258027e87e693e00076c66926ee6b3e437546ef8594a9f9d1",
+    "ui/icons/price_ability_star_2x.png": "4cb42ff6b99b50ab1418914c5f4ac04c70d45326f5861d861888c7ff537162f9",
+    "ui/icons/price_ability_star_1x.png": "06711507cee03f14931ac7d9960cca946b123c64251664eaf4bb8983002a5d70"
+  },
+  "processing": "обрезка по силуэту, квадрат (знаки) или 1:2 (засечки), уменьшение LANCZOS до 2x и 1x"
+}

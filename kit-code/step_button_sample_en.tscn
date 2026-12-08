@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://ui/kit/step_button_sample.tscn" id="1_sample"]
+
+[node name="StepButtonSampleEN" instance=ExtResource("1_sample")]
+language = "en"

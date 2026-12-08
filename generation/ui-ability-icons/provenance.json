@@ -1,0 +1,78 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-30",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/kit/indicators.webp"
+  ],
+  "inputs": [
+    "game/assets/ui/icons/skill_echo.png",
+    "game/assets/ui/icons/skill_golden_hour.png",
+    "game/assets/ui/icons/squad_gear_2x.png",
+    "game/assets/ui/icons/currency_gold_2x.png",
+    "game/assets/ui/icons/element_fire_2x.png",
+    "game/assets/ui/icons/squad_ability_star_2x.png"
+  ],
+  "sources": {
+    "ability_sheet": {
+      "path": "sources/ability_sheet.webp",
+      "sha256": "1744dc59073c0033e35a7fa84e0df9cdd3c5c1fd2adfc2cf7bffc9f05dd8ce37",
+      "job": "ability_icons",
+      "generations": [
+        "exec-22e4b7b6-08bb-4e16-8dde-2a9830312255.png"
+      ]
+    },
+    "ability_hunt_pct": {
+      "path": "sources/ability_hunt_pct.webp",
+      "sha256": "7f68feb92b47fbd815673b64d72bdfc0f15cef857c4f399af8c1ef9b888e9fe5",
+      "job": "ability_hunt",
+      "generations": [
+        "exec-a02d6c17-8b13-45d0-ad62-f0c1c60f569b.png"
+      ]
+    }
+  },
+  "processing": "Нарезка — `python3 assets/images/ui-ability-icons/slice_icons.py` (общий скрипт S02): альфа ≤ 8 обнуляется (дымка фона), предмет обрезается по альфе > 24, вписывается с прозрачным полем и уменьшается LANCZOS. Рисунок не дорисовывается и не перекрашивается. Лист делится по связным областям альфы (склейка 3 px), ряды по 4 слева направо. Все медальоны вписаны в один общий квадрат по наибольшей стороне, чтобы обод был одного диаметра, затем 128 и 64 px с полем 1 px на 1x.",
+  "files": {
+    "ui/icons/ability_self_x_1x.png": "bd649a80bbff2c23db566b518903b985c4754cce8e586612f9908b7e43bd6f97",
+    "ui/icons/ability_self_x_2x.png": "2a33dd3800230738da4684c79fc3cd8b3d21ddeeaabf3475fa563ee1160d91bb",
+    "ui/icons/ability_self_lvl_1x.png": "a3696e3862db71f11884b7a8612218f2a5bf08991aa0e0a7d61c45f0f2d1b95f",
+    "ui/icons/ability_self_lvl_2x.png": "ca6e38d0663163f2db437e57f016146fe02e49ecdf37d23918e2033bad781769",
+    "ui/icons/ability_self_ramp_1x.png": "14f6c50cca06aaa73318ac4547b9dd7894add9d853bc420aea230c6649e72a95",
+    "ui/icons/ability_self_ramp_2x.png": "f11fa6c3c6024186d0363451db8e0c417ec6137a8cb8f5d5aefa0fb6038c98a5",
+    "ui/icons/ability_squad_pct_1x.png": "8f670630340f507f0780ecf33bb95f62083f4f4ed902f6389862a87576200fc9",
+    "ui/icons/ability_squad_pct_2x.png": "6080254215ed602119d0af4b94b3a1a58a58050ca70c6e0754282b51845e2034",
+    "ui/icons/ability_squad_ramp_1x.png": "a703ab6db80533c93640b8d0c2578b9fdbca1d5a4eff24f374ebbdd82882b38c",
+    "ui/icons/ability_squad_ramp_2x.png": "657729899d7c9be2b70801f94203829f97fd094c5e6a20ac8aebffffe36ccf3c",
+    "ui/icons/ability_tap_pct_1x.png": "33e5d1857ed4e311191410d9d6ac6deccc4a226da6085234206bcd6e197dc6a8",
+    "ui/icons/ability_tap_pct_2x.png": "b8a3cc775506dd6c61224601e2465b152b891a5febe45b2c37565bbe46082729",
+    "ui/icons/ability_crit_chance_1x.png": "439a9a115abffc60edfe2478a31943ec5a1749099cb460aff86ac81f2c0ceb88",
+    "ui/icons/ability_crit_chance_2x.png": "140804e9e7a02d395419cc89b53d2f48eb8102751fd33f067ee0979ab8825566",
+    "ui/icons/ability_crit_mult_1x.png": "317742e0a63f1584f4b4731ea5ec128224f66c6be8c4ab3e1c9776b932fff439",
+    "ui/icons/ability_crit_mult_2x.png": "cf7f9c35ec05657d74b2e1810d84d6fe47003d7bed6107b39362480d2c60cdda",
+    "ui/icons/ability_gold_pct_1x.png": "b6f3d5f6dfd86c4566d78c7589b66e5fc07e34ccceb74b3089c53d343365e716",
+    "ui/icons/ability_gold_pct_2x.png": "82f8cc1424d5b1f082813d2c546fecae021eb411b45d4bc4eb046191a582dd2d",
+    "ui/icons/ability_soul_pct_1x.png": "bb06eb0ce1199ab29d9128652ed84d5501ed058982fa9909a1a9f782bb189035",
+    "ui/icons/ability_soul_pct_2x.png": "1e998498debd1edf90489ded7faaf6464800124b0af4bf961148775f0841ff9c",
+    "ui/icons/ability_daily_gift_1x.png": "5d9b88b1c62c77424bcb2ba8f1abab2d4bb859d973526066d9f53376180ee941",
+    "ui/icons/ability_daily_gift_2x.png": "ddec19342b513539141e8429e6ad038fefbcf6d2b4a5d94794812e68383ba0ed",
+    "ui/icons/ability_event_pct_1x.png": "d5b4f4c18816e26d2af493f2bb8191726cebc17266968e8d0423c4052029ee0c",
+    "ui/icons/ability_event_pct_2x.png": "952560cd311fb0b5c92a3d8ed600bc9347f21d88885b2975ec2086e84a734472",
+    "ui/icons/ability_siege_pct_1x.png": "5135ad7c8e9ea282c2a5440e36367447a8acbb096348159561590ec80695d116",
+    "ui/icons/ability_siege_pct_2x.png": "c74a8e7dd59d20f7665bafb66be261313222bc24770eff79aaf56220b676b2f0",
+    "ui/icons/ability_hunt_pct_1x.png": "698268265ab0737975ea3000cf6ba721407ecacd30f8f6b9a765c28679620b51",
+    "ui/icons/ability_hunt_pct_2x.png": "634eabfc0d819204dd67654415bbbb370be1bcda25a4b4a1bc80d4fce622e8b9",
+    "ui/icons/ability_well_pct_1x.png": "03a04affe7c3686b2b33d1c8a08ed49cfdb59db89e3403008c4ddefaa92f40d0",
+    "ui/icons/ability_well_pct_2x.png": "c392da0bc14af3336019825eba6ab45aad77a5a04dccdf73b5d844e017ed96dd",
+    "ui/icons/ability_guild_pct_1x.png": "0a3ab18fdd4c81db6c3cc31a3954f4a4c93ea39e570c429cca001573386166b5",
+    "ui/icons/ability_guild_pct_2x.png": "e0e482fb5ce2bc364434a6a2d20cdd04085ad65b08316134f7062429826d3330",
+    "ui/icons/ability_science_pct_1x.png": "efc269dbc070f132e80743be2b33a6c56ee7b42377aa468006b240e904b80289",
+    "ui/icons/ability_science_pct_2x.png": "8ac8e1de31fba9d6d5fc6cf39c83f9fa276421942f154690911402e9e007ff6d",
+    "ui/icons/ability_mine_pct_1x.png": "eca94e85dda59b98051e89b60ff9967e055316ae56544c5c89bbd0c4a70b7b2b",
+    "ui/icons/ability_mine_pct_2x.png": "987c22ad8541b322616d847441e8ee0cc3d5aa603b1ca783669de2d798e953ac",
+    "ui/icons/ability_unlock_skill_1x.png": "3ce428932baea6a3b3e6a2a443c182cc1b4716ab6438d029e03b7b473554cab9",
+    "ui/icons/ability_unlock_skill_2x.png": "894612c6a072446233858efe0e30dd15099732f49f9c5bd00d88126b7438a340",
+    "ui/icons/ability_set_bonus_1x.png": "3b4cdeb409de41376c91b0007381169b492434b87384c39c59b1e853abddefef",
+    "ui/icons/ability_set_bonus_2x.png": "274e19f060a92d13dc4c74ccd972b0e45bbb53024ee76fe7f94812b8e5c7fb0f"
+  }
+}

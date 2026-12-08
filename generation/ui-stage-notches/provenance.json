@@ -1,0 +1,33 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-29",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/screens/battle-path.webp",
+    "docs/ui/baseline/kit/indicators.webp"
+  ],
+  "sources": {
+    "stage_notch_done": {
+      "path": "sources/stage_notch_done.webp",
+      "sha256": "8d18eaadac6e649a65feb1c17928e3402c16ca1979d8bc12b8a429ac45432698"
+    },
+    "stage_notch_current": {
+      "path": "sources/stage_notch_current.webp",
+      "sha256": "5f72fc1208ec3f6118e07b3089633a791c0f94df879e939066e9ea7289bbae8b"
+    },
+    "stage_notch_next": {
+      "path": "sources/stage_notch_next.webp",
+      "sha256": "91db6e85c541168125d6ff252e48008a0d269dba5ba9f50c083e496f401f041a"
+    }
+  },
+  "files": {
+    "ui/icons/stage_notch_done_2x.png": "cb02953e2e088d17df30e7de3d62049d836b4a6904502b15bc74967a15e73336",
+    "ui/icons/stage_notch_done_1x.png": "aea7650ffd4e6e2de1a6c315048c3b5c2f33ed25ddeececb641942b17365353e",
+    "ui/icons/stage_notch_current_2x.png": "407004078084d847df9d6129533ab6f158539b3305ee8a175f6e7457de2d0258",
+    "ui/icons/stage_notch_current_1x.png": "4d0448a3358bdae73c5837de0ce5b5e19aa99d4bc49f14395eb32994718f7da6",
+    "ui/icons/stage_notch_next_2x.png": "0194f3f3d726a5e952511d69c94769953344b01b13a81e992bb1246e86453516",
+    "ui/icons/stage_notch_next_1x.png": "074ac2d5a74a8c27d0912fee6b23f1ff9a7bcb6ce2cfb8fc2caa1373b2c6f658"
+  },
+  "processing": "обрезка по силуэту, квадрат (знаки) или 1:2 (засечки), уменьшение LANCZOS до 2x и 1x"
+}

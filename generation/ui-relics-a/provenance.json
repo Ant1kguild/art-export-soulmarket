@@ -1,0 +1,134 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen); generate_image (image-generator)",
+  "date": "2026-12-03",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/prompts/brief-icons.md",
+    "docs/ui/baseline/screens/return.webp",
+    "docs/ui/baseline/screens/daily-boss.webp"
+  ],
+  "inputs": [
+    "assets/images/ui-icons-squad/sources/relics.png",
+    "assets/images/ui-icons-hud/references/hud_new.png",
+    "assets/images/ui-icons-hud/references/hud_daily_boss.png",
+    "assets/images/ui-icons-hud/references/hud_skill_seal.png",
+    "assets/images/ui-icons-hud/references/hud_boost.png",
+    "assets/images/ui-icons-skills/skill_golden_hour.png",
+    "assets/images/ui-icons-skills/skill_mark_barrage.png",
+    "assets/images/ui-icons-skills/skill_essence_surge.png",
+    "assets/images/ui-icons-skills/skill_weak_spot.png",
+    "assets/images/ui-icons-skills/skill_coinstrike.png",
+    "assets/images/ui-icons-skills/skill_burning_mark.png"
+  ],
+  "sources": {
+    "long_wick": {
+      "path": "sources/long_wick.webp",
+      "sha256": "241f4382ca0f16f06fcfee50fbc39a50bf5d32f81f456213fa1600447b386e17",
+      "generation": "exec-98c16c6d-cf82-445a-9145-c7d4fd5e5df9.png"
+    },
+    "cracked_idol": {
+      "path": "sources/cracked_idol.webp",
+      "sha256": "cbe84c46c28a65de4187da89eb0ed5653925be87ed8f52071d3edf494adcb99c",
+      "generation": "exec-1d00f533-265e-4bb5-bc5e-22021d102b14.png"
+    },
+    "harvest_sickle": {
+      "path": "sources/harvest_sickle.webp",
+      "sha256": "bdfca5ac6a8b3a2bcf33e44ada20b69f2d62aad50d6718f5bb6b42ea480710d3",
+      "generation": "exec-ae126042-a0e9-4316-a276-d5bd3724831f.png"
+    },
+    "calling_bell": {
+      "path": "sources/calling_bell.webp",
+      "sha256": "f9f6c074da715bb4a4930ca87f4d1850e3acf2ff2cfee6660653e5a7793ecd9e",
+      "generation": "exec-c814f35a-24ae-4ec0-93a3-adf059f329e5.png"
+    },
+    "sovereign_palm": {
+      "path": "sources/sovereign_palm.webp",
+      "sha256": "ab5ea5b03d37d7301b77f8f241915c9e280bea406b6635316d51902cb85a18b3",
+      "generation": "exec-22600224-7a25-4bc6-bd52-ebc6999a443d.png"
+    },
+    "hexer_sting": {
+      "path": "sources/hexer_sting.webp",
+      "sha256": "572755a904550d35e7df518dd077a0517ed59a09e3def357b121b5172a501fe9",
+      "generation": "exec-4976c880-4fcb-4abc-b91e-d101a9234b78.png"
+    },
+    "ihar_hourglass": {
+      "path": "sources/ihar_hourglass.webp",
+      "sha256": "9ad8245efb1d2b1d0d65bed6439cd06a59d58ed9b72e10649c7515b771448614",
+      "generation": "ihar_hourglass_raw_final_1796312921378.jpg",
+      "model": "generate_image (image-generator)"
+    },
+    "mason_knuckles": {
+      "path": "sources/mason_knuckles.webp",
+      "sha256": "b2b9e843a7cd4b45876e6341e2b8cafc8547a841d2607aa2ff8341f615e0c1d8",
+      "generation": "mason_knuckles_ortho_1796313184421.jpg",
+      "model": "generate_image (image-generator)"
+    },
+    "barrage_knot": {
+      "path": "sources/barrage_knot.webp",
+      "sha256": "6fca70f2c8956fe60a07ea29a81253c33b50d1b00a5baca1908d98a252f18f32",
+      "generation": "barrage_knot_raw_1796312873667.jpg",
+      "model": "generate_image (image-generator)"
+    },
+    "surge_knot": {
+      "path": "sources/surge_knot.webp",
+      "sha256": "e46d5defac3007a96bb86426f6579ffdfec4ffd0b5951c8a486e5ab333e6e52e",
+      "generation": "surge_knot_raw_v2_1796312888545.jpg",
+      "model": "generate_image (image-generator)"
+    },
+    "weak_spot_knot": {
+      "path": "sources/weak_spot_knot.webp",
+      "sha256": "17e04ce9e899bc09921c0a8434832f0cefae84d2f9878cc88a900aa36f82e95d",
+      "generation": "weak_spot_knot_raw_v3_1796313818634.jpg",
+      "model": "generate_image (image-generator)"
+    },
+    "golden_hour_knot": {
+      "path": "sources/golden_hour_knot.webp",
+      "sha256": "08da57400becaad8231357958050064279a888109a397c38ddce4c4f3ef91f07",
+      "generation": "golden_hour_knot_raw_1796313813754.jpg",
+      "model": "generate_image (image-generator)"
+    },
+    "coinstrike_knot": {
+      "path": "sources/coinstrike_knot.webp",
+      "sha256": "c09c43edd8f02a586e71acc8c6089351a64775f1988de0a67d4ae4206ac2e19b",
+      "generation": "coinstrike_knot_raw_1796313819172.jpg",
+      "model": "generate_image (image-generator)"
+    },
+    "burning_knot": {
+      "path": "sources/burning_knot.webp",
+      "sha256": "6c817c9de38efc440a650e58bcc2fa8b57bef263e0962f91703e97e15404ea05",
+      "generation": "burning_knot_raw_v3_1796313815688.jpg",
+      "model": "generate_image (image-generator)"
+    }
+  },
+  "files": {
+    "ui/icons/relic_long_wick_1x.png": "829fb0d33162f465daed4fbb9333d977b220ea27f059a02e94a06924a3b58fc4",
+    "ui/icons/relic_long_wick_2x.png": "5cbdb789c1b5bcc5139e1a40227f5526c2a6bc126d8f690f32ecad39546e9c42",
+    "ui/icons/relic_cracked_idol_1x.png": "68c623c85b2018d73b3f78d7f061749f1e8f6437c7b1ab4f3a991a36c4d718a8",
+    "ui/icons/relic_cracked_idol_2x.png": "29d4be9659eb09c4396354e3b0559b4c03f3db300eed90635669a43621361adc",
+    "ui/icons/relic_harvest_sickle_1x.png": "e3956ae3f99b10570356140ca0be7a7da9b24c67dac78f121a98b24bd7812e19",
+    "ui/icons/relic_harvest_sickle_2x.png": "1a9fb5eeb8a0b25c5ab6c33958d4daa0d8e458a6cf02918c7cb9b5689a315e9f",
+    "ui/icons/relic_calling_bell_1x.png": "3811e239a55d90b2d37370f9f2207e15d02989910c6d33305fe16e2f137253c8",
+    "ui/icons/relic_calling_bell_2x.png": "7bb3e6efe7feb727a70babe55f39f783674719bfa0c2b2734a6b818d031228d8",
+    "ui/icons/relic_sovereign_palm_1x.png": "29e7ce5474d08441a940e8d45c7126aa2433cb55ff7154ea685570284988ddcb",
+    "ui/icons/relic_sovereign_palm_2x.png": "4988213be2c510ec72a63ef5c859bdcd9d0715991eaa73e9466f8adebadaa7f3",
+    "ui/icons/relic_hexer_sting_1x.png": "e5d8ee2f8651cd5dee069ab2ad22e03daea911b6615783824d6e6edbdcb3a894",
+    "ui/icons/relic_hexer_sting_2x.png": "bec726c2e94bb378be6c3164a1a003206f1f47a15ed67b76688e3dd99a08cbcb",
+    "ui/icons/relic_ihar_hourglass_1x.png": "b658ccc03ac5789a0a7df8256876990521d7999d885e871b9ce61954ad12d716",
+    "ui/icons/relic_ihar_hourglass_2x.png": "cc8f54392e8fcc07cfe7de53c94bd546fc2cfcbb93df90c6887dcbae29fae209",
+    "ui/icons/relic_mason_knuckles_1x.png": "1315edb5c6ae70d778c5c6572b73f8af6b3bf8b08253f512ed0db184f44fcfa2",
+    "ui/icons/relic_mason_knuckles_2x.png": "6d2cbabf310bf7a964b3de19c51f3affa91b1cbc6d04591bad6782de693d79aa",
+    "ui/icons/relic_barrage_knot_1x.png": "8323fd6a44221592f692b1d3389c57cb7adcc8dd25769f998c184f885d77cc61",
+    "ui/icons/relic_barrage_knot_2x.png": "f2fe5103f1e7d36b8344680b4ea0fb6a63857d5cb0a7300ce58c67d13a63f38d",
+    "ui/icons/relic_surge_knot_1x.png": "d66dcec1766fbd8b9b1a1a5d0251ddd401f5f5fd04895442273b12b39589379b",
+    "ui/icons/relic_surge_knot_2x.png": "3151146a9974a6f51239853251bbe5c33bd162ac6a64065eaf447415d1d7eb0a",
+    "ui/icons/relic_weak_spot_knot_1x.png": "4ef76b03094934b658b0df21aaa02ce7620c006681a2d28c190af0b7645da817",
+    "ui/icons/relic_weak_spot_knot_2x.png": "1a21d122ca22c5dd111a1985844aae46942af45eaac62cacc0d6608b2d46f875",
+    "ui/icons/relic_golden_hour_knot_1x.png": "97beb18805b865070975d47f11c24f0334b49d63f3b27470bc4204e6d16a8dc9",
+    "ui/icons/relic_golden_hour_knot_2x.png": "1de8623b01c0f11e8574b7df9840b8b43c62dbc6d20324a15e6755c2dd027893",
+    "ui/icons/relic_coinstrike_knot_1x.png": "f391fa856538ee8c47f805380938ea7911d4c2aaa31c0191629ed0c547784791",
+    "ui/icons/relic_coinstrike_knot_2x.png": "e328c0296a43a86911a09dff22330310342ee439bd88b6dd646d7453f283e791",
+    "ui/icons/relic_burning_knot_1x.png": "25e3871bcdec13fb7a43a4c83a557cccac7ed5b62737026892527d0cd84ff416",
+    "ui/icons/relic_burning_knot_2x.png": "dd6b7b8e167a4f460d079b39f1fe9e5fe8dc5a2ccfc6e0de8492b15641536c71"
+  }
+}

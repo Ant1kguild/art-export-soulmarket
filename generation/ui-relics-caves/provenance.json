@@ -1,0 +1,80 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-12-03",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/prompts/brief-icons.md"
+  ],
+  "inputs": [
+    "assets/images/ui-icons-squad/sources/relics.png",
+    "assets/images/ui-icons-hud/references/hud_skill_seal.png",
+    "assets/images/ui-icons-hud/references/hud_lock.png"
+  ],
+  "sources": {
+    "sketches": {
+      "path": "sketches.webp",
+      "sha256": "219089dbe59ebdda423a4eb8183932e71544530e01d3c6001d7478c9f33e38d6"
+    },
+    "relics_34_41": {
+      "path": "relics_34_41.webp",
+      "sha256": "6f8e4bc75cf1c53020fad2af13eac7191f01e7ee4ed802cb94f4d4c8958fb0eb",
+      "generations": [
+        "exec-11570e11-06fc-4f97-9108-7565e3601bcf.png"
+      ]
+    },
+    "usurper_chains": {
+      "path": "usurper_chains.webp",
+      "sha256": "3108ab9cefb5448b4698d01729bfa301cbb0cd1cd0d4e082c5218ea149c53e5f",
+      "generations": [
+        "exec-097d9b32-cbf3-405b-8398-49edc4a5ccec.png"
+      ]
+    },
+    "usurper_marks": {
+      "path": "usurper_marks.webp",
+      "sha256": "8fcdab3fc6bee2f7c36838276072e5d69e27a6de8c8cf87bb341c70ddc460a86",
+      "generations": [
+        "exec-2957c5fb-64c9-4995-b299-2b711e64e850.png"
+      ]
+    },
+    "relics_34_47": {
+      "path": "relics_34_47.webp",
+      "sha256": "32b2cf77085b578aacc146c8f6d1e53bb0cfce4d0bf4d5653e6004b460a36d1c",
+      "inputs": [
+        "relics_34_41.webp",
+        "usurper_chains.webp",
+        "usurper_marks.webp"
+      ]
+    }
+  },
+  "files": {
+    "ui/icons/relic_sling_stone_1_1x.png": "41ba2d0ecc338422a59542edee094bcbf87c77097bc87a4fdeaa585e007b9381",
+    "ui/icons/relic_sling_stone_1_2x.png": "d2973c9313a02c08a70c0ada23a241ae20cba00e345acc0867b780138ac183e5",
+    "ui/icons/relic_sling_stone_2_1x.png": "d3f1f52d7eadf078b61405c43e413e680b5746edd78e4d3f785e4c4d4038108a",
+    "ui/icons/relic_sling_stone_2_2x.png": "5d69b548adc3d5261593f8362bd445857932a52b3314ed4d0ccaf8a4537a99b4",
+    "ui/icons/relic_blade_fragment_1_1x.png": "5d248c93c33103c1640d582301c05f3606840451ab1e7b300bafe7568087a235",
+    "ui/icons/relic_blade_fragment_1_2x.png": "c817307cd1f8606804263d5ed385de5d0923fd7aaa160db57c5218eaa8aaed14",
+    "ui/icons/relic_blade_fragment_2_1x.png": "f86bde16ca91e6cbb0207e3e4a5d5d3e678ef8d239b84833e32ce36a47b2015d",
+    "ui/icons/relic_blade_fragment_2_2x.png": "97dc6cb80870b478b4e5eb981113e4ec95baca9ba761ee499aecd808a3ccd87e",
+    "ui/icons/relic_blade_fragment_3_1x.png": "7743400b40f6a0ddcbfcf64505dd88506619c7b6a4883fb29fcd98688186cdaf",
+    "ui/icons/relic_blade_fragment_3_2x.png": "d3b39eb74e6a285d76d62d545f41528dfe196a15c683ec0504c458ee589ba303",
+    "ui/icons/relic_dry_ford_idol_1_1x.png": "d6689f68fb3982c9cdda6fcdb8bbdf37f80b62ee2a6043d0c1f8628d1218482b",
+    "ui/icons/relic_dry_ford_idol_1_2x.png": "b4d94813719623a2930f43486503af0f8d8c411e53fa1858d5f340843b86eb35",
+    "ui/icons/relic_dry_ford_idol_2_1x.png": "210d17f3593c116c2c6392071cfa23859cf86d4f58f5aed04171528e8bb436cb",
+    "ui/icons/relic_dry_ford_idol_2_2x.png": "d8e63a8afbf930df7bb0f8585d879738773281c65097a26483e032e7474808c3",
+    "ui/icons/relic_dry_ford_idol_3_1x.png": "f65586ca225b4f0fa5036f899d1d0c9f8f2697943b25366ad4d0aa7d9e5e7c17",
+    "ui/icons/relic_dry_ford_idol_3_2x.png": "20de4ca3e0d427715208f2a897d9213893bd8f5335f315793acbe709abdc7fb3",
+    "ui/icons/relic_usurper_chain_1_1x.png": "03bbd34e84e47aa11569ce742d6d3b253402da69002c42cbf7a6efd1d4585af4",
+    "ui/icons/relic_usurper_chain_1_2x.png": "0c5bfe744a182efd2aa02dad40b159819ef4eca6faedbd3708e51e662cb7ac97",
+    "ui/icons/relic_usurper_chain_2_1x.png": "80e43cd55bedf476b6d39bfa6a2cbc6259f827efbd37d97d50ae1dac90f7fe71",
+    "ui/icons/relic_usurper_chain_2_2x.png": "4a9755b06e55a86b018688e063ca5da3416922d6b0a33125aee13a8aa2aacef8",
+    "ui/icons/relic_usurper_chain_3_1x.png": "ac3101e45ab4bc30e5a673bd026fb1bf42114f5a4de72a0d6229d2434a5ad09d",
+    "ui/icons/relic_usurper_chain_3_2x.png": "bd16fc5d17276f90d1f11bee439150cd83015a21443661424ce6b312c54f83bb",
+    "ui/icons/relic_usurper_chain_4_1x.png": "2a0dda4182b15309849ab456c94d4d6bdd4e627b1a35bccf60a3e92fa5904f54",
+    "ui/icons/relic_usurper_chain_4_2x.png": "852f72c2ec2bec75f52d5bcf4eb1e2181167febc09cd7640bcb4ad1f3a057b22",
+    "ui/icons/relic_usurper_chain_5_1x.png": "4be8cf77cdcd79206e8f98fcec5cac0abb4a18981d1b2294a491b51ca7d951b0",
+    "ui/icons/relic_usurper_chain_5_2x.png": "bfe63f3fa98eab84180b2b5bfd6d2885dfbc4e5569b8001ae0f2458116323dd3",
+    "ui/icons/relic_usurper_chain_6_1x.png": "b5411a803e9efc471e580c55d5ddfd2204961f9ed0c89927bc6b19208c11c1a1",
+    "ui/icons/relic_usurper_chain_6_2x.png": "4f48ad09e8014b37b5106bd43d4abc5331a990dbfc07ae169659f9e0c75f70ec"
+  }
+}

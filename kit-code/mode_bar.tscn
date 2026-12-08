@@ -1,0 +1,80 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/kit/mode_bar.gd" id="2_mode_bar"]
+[ext_resource type="PackedScene" path="res://ui/kit/icon_button.tscn" id="3_back"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/combat_swords_2x.png" id="4_swords"]
+[ext_resource type="PackedScene" path="res://ui/kit/state_marks.tscn" id="5_marks"]
+
+[node name="ModeBar" type="HBoxContainer"]
+theme = ExtResource("1_theme")
+theme_type_variation = &"ModeBar"
+mouse_filter = 2
+script = ExtResource("2_mode_bar")
+
+[node name="back" parent="." instance=ExtResource("3_back")]
+layout_mode = 2
+size_flags_vertical = 4
+theme_type_variation = &"ModeBackButton"
+mouse_default_cursor_shape = 2
+
+[node name="TitleSlot" type="Control" parent="."]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 4
+mouse_filter = 2
+
+[node name="mode_title" type="PanelContainer" parent="TitleSlot"]
+layout_mode = 0
+mouse_filter = 2
+theme_type_variation = &"ModeTitle"
+
+[node name="Title" type="Label" parent="TitleSlot/mode_title"]
+layout_mode = 2
+theme_type_variation = &"ModeTitleText"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="attempts" type="PanelContainer" parent="."]
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+theme_type_variation = &"ModeAttempts"
+
+[node name="Readout" type="VBoxContainer" parent="attempts"]
+layout_mode = 2
+mouse_filter = 2
+theme_type_variation = &"ModeAttemptsColumn"
+alignment = 1
+
+[node name="Row" type="HBoxContainer" parent="attempts/Readout"]
+layout_mode = 2
+mouse_filter = 2
+theme_type_variation = &"ModeAttemptsRow"
+alignment = 1
+
+[node name="Swords" type="TextureRect" parent="attempts/Readout/Row"]
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("4_swords")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Loading" parent="attempts/Readout/Row" instance=ExtResource("5_marks")]
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+mark = &"LoadingRing"
+
+[node name="Count" type="Label" parent="attempts/Readout/Row"]
+layout_mode = 2
+theme_type_variation = &"ModeAttemptsCount"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Note" type="Label" parent="attempts/Readout"]
+layout_mode = 2
+theme_type_variation = &"ModeAttemptsNote"
+horizontal_alignment = 1

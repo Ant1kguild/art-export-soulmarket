@@ -1,0 +1,115 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-12-05",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "assets/images/ui-icons-hud/references/hud_quests.png",
+    "assets/images/ui-icons-hud/references/hud_beginner_quests.png",
+    "assets/images/ui-frames/sources/rare.webp"
+  ],
+  "sources": {
+    "far_road": {
+      "path": "sources/far_road.webp",
+      "sha256": "7c2c4442690ce1535d3819a25df60eccb871271f7314ba901cb90a3d96687685",
+      "master": "far_road.webp",
+      "master_sha256": "c7cdf5d002ab1850f0eca98b41c4115933f352feb4fb2c2967b5fbb215a4ebcb",
+      "game_files": [
+        "ui/badges/far_road.webp"
+      ]
+    },
+    "thousand_returns": {
+      "path": "sources/thousand_returns.webp",
+      "sha256": "ece302e05fbe1f1a8fa5819846d4e684f678ebdce99b49a1efb9825b07f415ac",
+      "master": "thousand_returns.webp",
+      "master_sha256": "4143736bb19517d86c8ac321103eec43593c88e751738f3a16159b5669460b4f",
+      "game_files": [
+        "ui/badges/thousand_returns.webp"
+      ]
+    },
+    "siege_i": {
+      "path": "sources/siege_i.webp",
+      "sha256": "30493f11fdc8d33052838819f8dcbdcc4045362ee3177778d307aba1ca95261e",
+      "master": "siege_i.webp",
+      "master_sha256": "c033b61c8e43824340ed65b68c353caacb2be691754687ca8d83c3ceccf4fe8b",
+      "game_files": [
+        "ui/badges/siege_i.webp"
+      ]
+    },
+    "siege_ii": {
+      "path": "sources/siege_ii.webp",
+      "sha256": "8f734dc930a175370f1209075c30708710fde8732657de44b4f13c071e5883d2",
+      "master": "siege_ii.webp",
+      "master_sha256": "df7b3cdc62682e49093a26a7df3c1b728afcdfa3c5d696ac6d68c37d14750ebc",
+      "game_files": [
+        "ui/badges/siege_ii.webp"
+      ]
+    },
+    "reforge": {
+      "path": "sources/reforge.webp",
+      "sha256": "32f4c1ab9afe7b61a4e938244a9367b834a4f59aa6ff62f0ecad444e286ea809",
+      "master": "reforge.webp",
+      "master_sha256": "1fa6518de87d9031468d102defbab98c59c4d4e162c840879c769dfeaaa90522",
+      "game_files": [
+        "ui/badges/reforge.webp"
+      ]
+    },
+    "star": {
+      "path": "sources/star.webp",
+      "sha256": "ab68fb9931d8984d42b68aea3288561864950b907d2ca7f47eb008d7a2637303",
+      "master": "star.webp",
+      "master_sha256": "04da0df3c4ece45cf8c0afac6ef69b7b3d88d7fabcaf44a94857c4070738665b",
+      "game_files": [
+        "ui/badges/star.webp"
+      ]
+    },
+    "hunt": {
+      "path": "sources/hunt.webp",
+      "sha256": "0d045d738e36491d389a0f81847c35efcf16e2bb590ace67b37c7f801278d815",
+      "master": "hunt.webp",
+      "master_sha256": "0a8147f0641aafb01b21b0fd66dadd8b40c6b131c94c6e485ace82d1170b081e",
+      "game_files": [
+        "ui/badges/hunt.webp"
+      ]
+    },
+    "banisher": {
+      "path": "sources/banisher.webp",
+      "sha256": "f3599aaa892dfdc88eee04f2360be0861e7c6f3f7fbe5ea004c6a63a6f90133d",
+      "master": "banisher.webp",
+      "master_sha256": "a2578bc140f5e9d099d1049e861e774cbaf2237e20139c213c30ec9d81b4cbdc",
+      "game_files": [
+        "ui/badges/banisher.webp"
+      ]
+    },
+    "constancy": {
+      "path": "sources/constancy.webp",
+      "sha256": "fa944d31140f1b6b62d8b4c7512665abf90677ebbf0e0b12896b0b25202ff0a7",
+      "master": "constancy.webp",
+      "master_sha256": "cdeb5655a3156949a439244d8d6ebcb9c0208646aae797c5a80d242268a910a6",
+      "game_files": [
+        "ui/badges/constancy.webp"
+      ]
+    },
+    "year": {
+      "path": "sources/year.webp",
+      "sha256": "862bc17fa4dda756c040f826143c7a328fe9ba926af61ea86fde311abe098d6c",
+      "master": "year.webp",
+      "master_sha256": "9b10dbe4c111b5bf64775e3a44a83f04e023d4f84812069056a5db2b523b17f8",
+      "game_files": [
+        "ui/badges/year.webp"
+      ]
+    }
+  },
+  "files": {
+    "ui/badges/far_road.webp": "27778745d4d9e5a1945003534cad27a40e4828f40ef83b99e8cb591a44ee6412",
+    "ui/badges/thousand_returns.webp": "38352e21ff0226dab4a208d83981343eec630ae39f50080c25e1137e4dbe3730",
+    "ui/badges/siege_i.webp": "4c4a59badc359e6e4ce7c824b397002ee5c598e7b3ec503adee7c26eb198633e",
+    "ui/badges/siege_ii.webp": "38b9c1a1434e5cc29f882addf1f4f4a4a2023a27f55dff469f7daf2ade3d9489",
+    "ui/badges/reforge.webp": "505571d63c2f0e6b6c4606931898e5843b8606cbf54f6322763fb2d3874a6537",
+    "ui/badges/star.webp": "47fd7540075e8c09d5264c0ef80ff3b7d605eda8f6f2b88429fc3f6f545bcffa",
+    "ui/badges/hunt.webp": "8a127e16082b9ef1873b8ff2f3065805524e49f9485765519a30957ea786b281",
+    "ui/badges/banisher.webp": "3fc9c83c3d2f463dda09082c5c42a1c0d4e7951fe5885b4bd055f39164f34218",
+    "ui/badges/constancy.webp": "e002400b8957f541fec1c3aceefef939244b66d9fe8dc17ab24b3288d218cc25",
+    "ui/badges/year.webp": "8c862bd77ddc461fb8e29cba52dc5899e9f7be2f7dde5b0c61e3efbab79dc506"
+  }
+}

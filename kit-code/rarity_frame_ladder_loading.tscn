@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="PackedScene" path="res://ui/kit/rarity_frame_ladder.tscn" id="1_base"]
+
+[node name="RarityFrameLadderLoading" instance=ExtResource("1_base")]
+start_state = "loading"

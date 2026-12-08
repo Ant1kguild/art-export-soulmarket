@@ -1,0 +1,15 @@
+{
+  "file": "godot_fx_preview.png",
+  "method": "кадр Godot",
+  "godot_version": "4.7.2.stable.official.ed1daf0bf",
+  "scene": "res://_tmp_fx_preview.tscn",
+  "size": [
+    390,
+    844
+  ],
+  "mode": "color",
+  "sha256": "9928393d0c6550ee6c598983d70a2631ec25a4b50409151cddd44a5116313a80",
+  "display_server": "macOS",
+  "rendering_driver": "opengl3",
+  "video_adapter": "Apple M4 Pro"
+}

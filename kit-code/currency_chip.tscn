@@ -1,0 +1,93 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/kit/currency_chip.gd" id="2_chip"]
+[ext_resource type="Texture2D" path="res://assets/ui/materials/slate_edge_light_2x.png" id="3_slate"]
+[ext_resource type="Texture2D" path="res://assets/ui/materials/stone_socket_2x.png" id="4_socket"]
+[ext_resource type="Texture2D" path="res://assets/ui/materials/medallion_2x.png" id="5_medallion"]
+[ext_resource type="Texture2D" path="res://assets/ui/materials/slate_slab_light_2x.png" id="6_hover"]
+[ext_resource type="Texture2D" path="res://assets/ui/materials/ochre_stone_1x.png" id="7_plus_stone"]
+[ext_resource type="Texture2D" path="res://assets/ui/materials/ochre_normal_1x.png" id="8_plus_ochre"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/system_plus.svg" id="9_plus"]
+
+[sub_resource type="StyleBoxTexture" id="SlateSlab"]
+texture = ExtResource("3_slate")
+texture_margin_left = 26.0
+texture_margin_top = 18.0
+texture_margin_right = 26.0
+texture_margin_bottom = 14.0
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+
+[sub_resource type="StyleBoxTexture" id="HoverSlab"]
+texture = ExtResource("6_hover")
+texture_margin_left = 68.0
+texture_margin_top = 50.0
+texture_margin_right = 32.0
+texture_margin_bottom = 18.0
+
+[sub_resource type="StyleBoxTexture" id="PlusStone"]
+texture = ExtResource("7_plus_stone")
+texture_margin_left = 12.0
+texture_margin_top = 7.0
+texture_margin_right = 12.0
+texture_margin_bottom = 7.0
+
+[sub_resource type="StyleBoxTexture" id="PlusOchre"]
+texture = ExtResource("8_plus_ochre")
+texture_margin_left = 12.0
+texture_margin_top = 6.0
+texture_margin_right = 12.0
+texture_margin_bottom = 8.0
+modulate_color = Color(0.55, 0.55, 0.55, 1)
+
+[node name="CurrencyChip" type="Button"]
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme = ExtResource("1_theme")
+theme_type_variation = &"CurrencyChip"
+script = ExtResource("2_chip")
+hover_slab = SubResource("HoverSlab")
+hover_plus = SubResource("PlusOchre")
+
+[node name="Plate" type="Panel" parent="."]
+mouse_filter = 2
+theme_override_styles/panel = SubResource("SlateSlab")
+
+[node name="Socket" type="TextureRect" parent="Plate"]
+mouse_filter = 2
+texture = ExtResource("4_socket")
+expand_mode = 1
+
+[node name="Medallion" type="TextureRect" parent="Plate"]
+mouse_filter = 2
+texture = ExtResource("5_medallion")
+expand_mode = 1
+
+[node name="Icon" type="TextureRect" parent="Plate"]
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Number" type="Label" parent="Plate"]
+mouse_filter = 2
+theme_type_variation = &"GoldBalance"
+vertical_alignment = 1
+text_direction = 1
+
+[node name="Plus" type="Panel" parent="."]
+visible = false
+mouse_filter = 2
+theme_override_styles/panel = SubResource("PlusStone")
+
+[node name="Glyph" type="TextureRect" parent="Plus"]
+mouse_filter = 2
+texture = ExtResource("9_plus")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Focus" type="Panel" parent="."]
+visible = false
+mouse_filter = 2

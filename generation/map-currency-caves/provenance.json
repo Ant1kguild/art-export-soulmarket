@@ -1,0 +1,23 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen), codex-cli 0.171.0",
+  "date": "2026-12-01",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/screens/S02/map.webp"
+  ],
+  "sources": {
+    "cave_thief_den": {
+      "path": "sources/cave_thief_den.webp",
+      "sha256": "2a5791ba227ffe19c7c172bb0e81b3fa2a5de575bcb48300a05c5810e37a8790"
+    },
+    "cave_goldvein_mine": {
+      "path": "sources/cave_goldvein_mine.webp",
+      "sha256": "29b3fff012ebdd0f1300b97a3a2607d9216915e9aeb061f5d0f1a53a893e37e3"
+    }
+  },
+  "files": {
+    "map/cave_goldvein_mine.webp": "4225e202e42e03e583c7c330ce943adf95190b9af33bfec3e776274a3fec03c3",
+    "map/cave_thief_den.webp": "4208885b5a51bfc4665cc2760fe8407b6257a6a1616885e93a72680f619e2d3d"
+  }
+}

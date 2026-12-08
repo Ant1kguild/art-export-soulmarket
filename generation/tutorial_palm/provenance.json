@@ -1,0 +1,24 @@
+{
+  "model": "OpenAI gpt-image (встроенная генерация изображений через Codex CLI; версию модели инструмент не сообщает)",
+  "date": "2026-12-06",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "game/assets/ui/icons/combat_marked_palm_2x.png",
+    "game/assets/ui/icons/squad_mark_level_2x.png"
+  ],
+  "sources": {
+    "tutorial_palm": {
+      "path": "sources/tutorial_palm.webp",
+      "sha256": "214295a1bd302dbfcfbc3f5e56a2bb4a0208f63ee282e816675e77e315d79d7e",
+      "job": "tutorial_palm"
+    }
+  },
+  "processing": "Лист 2048×1024 с двумя кадрами делится пополам; каждый кадр обрезается по общему квадрату вокруг ладони и уменьшается Lanczos до 104×104 (@2x, 52 pt) и 52×52 (@1x). Кадр «нажата» смещён и сжат самой генерацией.",
+  "files": {
+    "ui/icons/tutorial_palm_raised_1x.png": "1a2742dcc946d2da25b49243a8a5cf15d42c8ead2fb51b681156dceeebc266a9",
+    "ui/icons/tutorial_palm_raised_2x.png": "6401ff660968785e9662050e16b345348e2339e6fd4ddcb906c3c20d374531de",
+    "ui/icons/tutorial_palm_pressed_1x.png": "909396e9d4990efeab583770ff223ae886ee2748d41847704bf7532bfae23e74",
+    "ui/icons/tutorial_palm_pressed_2x.png": "3c5102a56a09c50e7aa8554ae666a755e1fd21f159c149bb2fd8bbed6512f1c5"
+  }
+}

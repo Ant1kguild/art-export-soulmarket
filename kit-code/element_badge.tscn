@@ -1,0 +1,30 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/kit/element_badge.gd" id="2_script"]
+[ext_resource type="Texture2D" path="res://assets/ui/materials/medallion_2x.png" id="3_medallion"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/element_neutral_2x.png" id="4_neutral"]
+
+[node name="ElementBadge" type="Control"]
+texture_filter = 4
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
+theme = ExtResource("1_theme")
+script = ExtResource("2_script")
+metadata/kit_state = "normal"
+
+[node name="Medallion" type="TextureRect" parent="."]
+layout_mode = 0
+mouse_filter = 2
+texture = ExtResource("3_medallion")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Icon" type="TextureRect" parent="."]
+texture_filter = 2
+layout_mode = 0
+mouse_filter = 2
+texture = ExtResource("4_neutral")
+expand_mode = 1
+stretch_mode = 5

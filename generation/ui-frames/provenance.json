@@ -1,0 +1,25 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-28",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/kit/frames-containers.webp"
+  ],
+  "material_refs": [
+    "game/assets/ui/materials/slate_slab_light_3x.png",
+    "game/assets/ui/materials/bone_inlay_3x.png"
+  ],
+  "files": {
+    "ui/frames/common.webp": "19efe91ba5c1a519d5fb38832f5f9fd035f026ed539a664fc3ae140948905dad",
+    "ui/frames/uncommon.webp": "b813a955030da150d773842815c3db565cc4ba44e670f7c8c2fccc56459087a4",
+    "ui/frames/rare.webp": "9deef1f288c771515ad7bee9ba49ef9c5da10f69880e9a1eb0b8c86831be9c7c",
+    "ui/frames/epic.webp": "c3d36db1f36411d0ad696aa5ae5a786564182bbc2d663ea75fa82afa4206cf1e",
+    "ui/frames/heroic.webp": "d9b697402f97eb051a257907184ee31d94f40f96aaaf478419906264ae7ee8fe",
+    "ui/frames/legendary.webp": "faec85fc07e54aa87d585bc8889288bbaae38c5866e46e5939b960f3e58e2f70",
+    "ui/frames/mythic.webp": "993e0cab642c0547ec8811c9304916e3ca0d623469ec01b75541b56b9141da1b",
+    "ui/frames/celestial.webp": "d5cbf25960e9a6801315ca9853c68e0462bcd8a58edc79a8fec841fffb424ccf",
+    "ui/frames/primordial.webp": "7ef5e9c01d4962ca4d51a93b0851bca9b4731d4d427fcc77fd409f4cff3a4f67",
+    "ui/frames/ascendant.webp": "c1a79159e974102acd94efa3d279591b96657ef94629b1d447cae0a8f446ab74",
+    "ui/frames/galactic.webp": "36cb7c0680cbfd6bded94d495b4dbca7b86d3dca6194ea3aca1d64baadde8a3f"
+  }
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Предупреждение</title>
+  <desc>state.warning</desc>
+  <path d="M32 4L62 58L2 58ZM32 24L20 46L44 46Z" fill="#C2552B" fill-rule="evenodd"/>
+</svg>

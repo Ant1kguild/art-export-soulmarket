@@ -1,0 +1,18 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-29",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/screens/daily-boss.webp"
+  ],
+  "sources": {
+    "stone_colossus": {
+      "path": "sources/stone_colossus.webp",
+      "sha256": "7870702e2508d6bfe1632f40a09c3081010230317e2ea38f6af6d3814001e277"
+    }
+  },
+  "files": {
+    "art/stone-colossus/stone_colossus.png": "6dbdbebca622f842ec84eec4295a0031e6be918a0b20d6f8088e5a98c84fce14"
+  }
+}

@@ -1,0 +1,48 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://ui/kit/state_marks.tscn" id="1_marks"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/hud_warning_2x.png" id="2_warning"]
+
+[node name="Content" type="MarginContainer"]
+mouse_filter = 2
+
+[node name="Center" type="CenterContainer" parent="."]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Stack" type="VBoxContainer" parent="Center"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="First" type="HBoxContainer" parent="Center/Stack"]
+layout_mode = 2
+mouse_filter = 2
+alignment = 1
+
+[node name="Marks" parent="Center/Stack/First" instance=ExtResource("1_marks")]
+visible = false
+layout_mode = 2
+size_flags_vertical = 4
+mark = &"Lock"
+
+[node name="Warning" type="TextureRect" parent="Center/Stack/First"]
+visible = false
+layout_mode = 2
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("2_warning")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="Center/Stack/First"]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Second" type="HBoxContainer" parent="Center/Stack"]
+layout_mode = 2
+mouse_filter = 2
+alignment = 1
+
+[node name="Detail" type="Label" parent="Center/Stack/Second"]
+layout_mode = 2
+mouse_filter = 2

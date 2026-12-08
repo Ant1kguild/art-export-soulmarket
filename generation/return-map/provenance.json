@@ -1,0 +1,23 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen), codex-cli 0.171.0",
+  "date": "2026-12-04",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/screens/S02/map.webp"
+  ],
+  "sources": {
+    "sheet": {
+      "path": "sources/sheet.webp",
+      "sha256": "82e3842606d6562609849cd95ea78981d5b72d4a13c3cc815f911164fd80c4f5"
+    },
+    "ford": {
+      "path": "sources/ford.webp",
+      "sha256": "10ee6a5d1ee115c2aa81002eb453321a6a5e75027ba59128a0db98f8be423379"
+    }
+  },
+  "files": {
+    "ui/return/return_map_sheet.webp": "befae10cf06d95982ffa7cdc3608b18fd6c2e386e2383ae1e32d5954c9f3d8e9",
+    "ui/return/return_map_ford.webp": "f837460e460868557a924c1c1252a880535beb8ae2f481502e6a37fe7922c2c2"
+  }
+}

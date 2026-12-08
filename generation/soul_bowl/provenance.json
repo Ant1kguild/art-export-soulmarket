@@ -1,0 +1,30 @@
+{
+  "model": "OpenAI gpt-image (встроенная генерация изображений через Codex CLI; версию модели инструмент не сообщает)",
+  "date": "2026-12-06",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/screens/return.webp (чаша, вырезка 160,380–660,620)",
+    "game/assets/ui/icons/currency_souls_2x.png"
+  ],
+  "sources": {
+    "soul_bowl": {
+      "path": "sources/soul_bowl.webp",
+      "sha256": "6678a15888e8f2ce73d47f190c2b41b905521e41616e991aca06f276c62c2cc5",
+      "job": "soul_bowl"
+    }
+  },
+  "processing": "Лист 2048×1024 делится пополам; обе чаши обрезаются по общей рамке (чтобы стояли одинаково) и вписываются в холст. `soul_bowl_{full,empty}_{1x,2x,3x}` — холст 44×40 pt (88×80 и 132×120), чаша прижата к низу, над ней место для узла `currency_souls`. `soul_bowl_big_*_{2x,3x}` — ширина 130 pt (260 и 390 px) по пропорции чаши для окна «Возвращение». Вырезка по контуру из эталона не годится (в нём душа, туман и фон), поэтому чаша перерисована генерацией по вырезке как эталону.",
+  "files": {
+    "ui/icons/soul_bowl_full_1x.png": "9db1e9da99e8a274a9b76db27381924cd4c58c5e36e2c585c3b22cf615cfd190",
+    "ui/icons/soul_bowl_full_2x.png": "25bfba9f02851778e1e9a47562b76a0fcaf391cfad3fa663b035b1f2fbe6368e",
+    "ui/icons/soul_bowl_full_3x.png": "83976eabcbf15f2df92588baf58e527b8a229103fedb27397dc17393d5252376",
+    "ui/icons/soul_bowl_empty_1x.png": "cb4fa7f0c47b8a75d2c3b695fd79ffff33730079c4e8fa34db25148374002f02",
+    "ui/icons/soul_bowl_empty_2x.png": "97e0e7c8f072048d63b65db7412bb43305b91d93cdf8567f4dfa4684f929ab6f",
+    "ui/icons/soul_bowl_empty_3x.png": "d43f8524a7d516260d5eb847fed8c2788a70d06912b97cf8b9ec38aaef25df8f",
+    "ui/icons/soul_bowl_big_full_2x.png": "aa88a57e1f9bd5f8ff6d2d7aa3543d69d459b5879eb30adc4ccb5b21484a447a",
+    "ui/icons/soul_bowl_big_full_3x.png": "665d13c1978020fad4396da33e2531a657b82d95dd6f14574226544942ea4279",
+    "ui/icons/soul_bowl_big_empty_2x.png": "70e12db54c1375c05ae2e254878212f9db7327e00ef373abb8858245ef006cea",
+    "ui/icons/soul_bowl_big_empty_3x.png": "481ee5b575a50dbfbc8d3a9e7c2dcc6ade9bcaaf32e029b39b75380eb7d38890"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "model": "OpenAI ImageGen",
+  "date": "2026-12-03",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "assets/images/ui-icons-squad/sources/relics.png",
+    "assets/images/ui-icons-hud/references/hud_lock.png",
+    "assets/images/ui-icons-hud/references/hud_skill_seal.png",
+    "docs/ui/baseline/prompts/brief-icons.md"
+  ],
+  "sources": {
+    "first": {
+      "path": "sources/relics-b-first.webp",
+      "sha256": "d036dddf337b987328a338704d99a045d9ee28619f7ee81dcf5fbc7f18c7a76e",
+      "ids": [
+        "mercenary_rest",
+        "sleeper_purse",
+        "treasure_chart",
+        "recluse_key",
+        "sealmaker_ring"
+      ]
+    },
+    "middle": {
+      "path": "sources/relics-b-middle.webp",
+      "sha256": "b18cda34f40f441e0d7f05ef1d060fc11636ebe48e49221d8cbad0d0fcbbe0f8",
+      "ids": [
+        "door_beyond",
+        "usurper_edge",
+        "rival_ward",
+        "merchant_weights",
+        "lucky_coin"
+      ]
+    },
+    "last": {
+      "path": "sources/relics-b-last.webp",
+      "sha256": "a9f9d0f5caabea1392613ff8ea9fd60ab95c5177efcfb7f3e4d579ee26105774",
+      "ids": [
+        "traveler_pouch",
+        "essence_ring",
+        "harvest_mask",
+        "weakness_lens",
+        "bounty_seal"
+      ]
+    }
+  },
+  "files": {
+    "ui/icons/relic_mercenary_rest_1x.png": "5b4a68a0eecd3ae83ce4b4f1e3f1ef5b1c33a46f78da96e44835765a1c53ad30",
+    "ui/icons/relic_mercenary_rest_2x.png": "625904beb0d4ed707a64ba969c4f68542c57a0fb5644edec3ed929af0e5a9bc8",
+    "ui/icons/relic_sleeper_purse_1x.png": "a39a5761ed50689ce30bab54e8b98813bdeee6045cc19aab509f69cf71756e65",
+    "ui/icons/relic_sleeper_purse_2x.png": "f493b59495aa7ab568e62c0bade4ffc08ca9a0c633037154dc483791cc8a8a39",
+    "ui/icons/relic_treasure_chart_1x.png": "bc3197abbf90fa86e8f8f9e9f292644628f1b205ac1cc233c527b0a604c138e9",
+    "ui/icons/relic_treasure_chart_2x.png": "69576f1adb6b285827900474ff529c03de428ef822005a256e7cd26346c4eeb5",
+    "ui/icons/relic_recluse_key_1x.png": "9d89028ffc201c72ef0663594fcf9c7219ae76f8343c3d4114046b7f95eb154a",
+    "ui/icons/relic_recluse_key_2x.png": "dfdc5f3155b38bbfdfc2c79f0092f640761d52a08c7ff599a0adc67279313ebd",
+    "ui/icons/relic_sealmaker_ring_1x.png": "13f81b1c0cd401d1ae315711a2a6e4bae5afd496c6942204415f8e72e82b7788",
+    "ui/icons/relic_sealmaker_ring_2x.png": "4d2b9d1f11f065c757412dcc2fc7ce30cd4d7afd82e2d639caf316bf0c3b0845",
+    "ui/icons/relic_door_beyond_1x.png": "e9e9e113022cb9a8f164e3cf157d8a0096a295f1642491ff9afbf2f28a95fae1",
+    "ui/icons/relic_door_beyond_2x.png": "e6963e6bc7654909b90b1762acccd3d88e4f3326453011dcd5362917707351ce",
+    "ui/icons/relic_usurper_edge_1x.png": "7f3b1e3b471c653ae5425d274c77c5b409531acaffe246d95f212d35239b4641",
+    "ui/icons/relic_usurper_edge_2x.png": "80d1d25faa61b3f55cd8366e2cce50bdf0920915684bb7256441e50dbb01414e",
+    "ui/icons/relic_rival_ward_1x.png": "4c1dd1af4f00fddd787d855047085198dcd9d75539379ed3363ac5eb6a6ffd76",
+    "ui/icons/relic_rival_ward_2x.png": "661fee1a0585930e207fe67602aa1bab4a2822f534ff2b5b1e4f6b12c5df1894",
+    "ui/icons/relic_merchant_weights_1x.png": "d4164fe6d122d13e0a7d1ec9643aef0e6d88b6e82a17c9f1b2ba3eb21378df02",
+    "ui/icons/relic_merchant_weights_2x.png": "86b329c2efd642378b618e433b06f8778db9e1da6a20e75db9405625bd76fdfb",
+    "ui/icons/relic_lucky_coin_1x.png": "1dca100a9fc30201c5772f7fab438938721d5bb408ebf95de2a9c773bc2a6fc5",
+    "ui/icons/relic_lucky_coin_2x.png": "bae14cafbf34b52bf21755709081fd885bd5fe24a9f5fac5abb43e4fd96ba70a",
+    "ui/icons/relic_traveler_pouch_1x.png": "77e44d8a5aed19e28622d0a4e407c73f6a9a380d947697df22ece80abd24393d",
+    "ui/icons/relic_traveler_pouch_2x.png": "90df583484b40564bc010d576b9ae85ed11961427f8f3aa08f76d4c038320e52",
+    "ui/icons/relic_essence_ring_1x.png": "39484b30ebd47f396f800fe793e80e34d3d8d54bc119a2901425eeea9f6dcb7b",
+    "ui/icons/relic_essence_ring_2x.png": "881614abc329a71a8bcf1fd6a2005640f2ec800089677f64eb1d058173105d3d",
+    "ui/icons/relic_harvest_mask_1x.png": "bbe1fd5a8d05f58edae354aee13ac092d460d5b7fd76b955dc25deb85cef5855",
+    "ui/icons/relic_harvest_mask_2x.png": "03ebf416837a966feaf14b153e9e181d5439811c336f817ff3f817349e5c3d13",
+    "ui/icons/relic_weakness_lens_1x.png": "0bcab804be68fc38e0a6f94de06fc7e9d1ce9a7368710b2a8683ec50e66287c4",
+    "ui/icons/relic_weakness_lens_2x.png": "dfc56ab3e54f3eb50d112a2d51e011a54b371852124cc7e3d218cd57d8afabb5",
+    "ui/icons/relic_bounty_seal_1x.png": "300a2fb83413eacca0bdcc1e5bc5aa7064b4719b1edb5e2ef229c5fcab045e0f",
+    "ui/icons/relic_bounty_seal_2x.png": "6feecbeb75dc95143a3129e258001415e9405a43b7e7cdf4e739c288c096d547"
+  }
+}

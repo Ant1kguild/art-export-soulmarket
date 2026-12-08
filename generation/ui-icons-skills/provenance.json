@@ -1,0 +1,372 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-27",
+  "refs": [
+    "docs/ui/baseline/kit/indicators.webp",
+    "docs/ui/baseline/screens/daily-boss.webp"
+  ],
+  "regions": {
+    "ready": {
+      "file": "docs/ui/baseline/kit/indicators.webp",
+      "sheet_label": "Индикаторы · ряд 6",
+      "area": "Печать «Готова»",
+      "rect": [
+        225,
+        810,
+        391,
+        970
+      ],
+      "crop": "refs/ready.png"
+    },
+    "palm": {
+      "file": "docs/ui/baseline/screens/daily-boss.webp",
+      "sheet_label": "Ежедневный босс",
+      "area": "Навыки · ладонь",
+      "rect": [
+        22,
+        1135,
+        222,
+        1341
+      ],
+      "crop": "refs/palm.png"
+    },
+    "blade": {
+      "file": "docs/ui/baseline/screens/daily-boss.webp",
+      "sheet_label": "Ежедневный босс",
+      "area": "Навыки · клинок",
+      "rect": [
+        223,
+        1135,
+        420,
+        1341
+      ],
+      "crop": "refs/blade.png"
+    },
+    "vortex": {
+      "file": "docs/ui/baseline/screens/daily-boss.webp",
+      "sheet_label": "Ежедневный босс",
+      "area": "Навыки · вихрь",
+      "rect": [
+        419,
+        1135,
+        608,
+        1341
+      ],
+      "crop": "refs/vortex.png"
+    },
+    "shield": {
+      "file": "docs/ui/baseline/screens/daily-boss.webp",
+      "sheet_label": "Ежедневный босс",
+      "area": "Способности · щит",
+      "rect": [
+        33,
+        297,
+        166,
+        428
+      ],
+      "crop": "refs/shield.png"
+    },
+    "bolt": {
+      "file": "docs/ui/baseline/screens/daily-boss.webp",
+      "sheet_label": "Ежедневный босс",
+      "area": "Способности · молния",
+      "rect": [
+        175,
+        297,
+        306,
+        428
+      ],
+      "crop": "refs/bolt.png"
+    },
+    "flame": {
+      "file": "docs/ui/baseline/screens/daily-boss.webp",
+      "sheet_label": "Ежедневный босс",
+      "area": "Нижний ряд · пламя",
+      "rect": [
+        25,
+        1343,
+        216,
+        1522
+      ],
+      "crop": "refs/flame.png"
+    },
+    "hourglass": {
+      "file": "docs/ui/baseline/screens/daily-boss.webp",
+      "sheet_label": "Ежедневный босс",
+      "area": "Нижний ряд · часы",
+      "rect": [
+        805,
+        1343,
+        1002,
+        1522
+      ],
+      "crop": "refs/hourglass.png"
+    }
+  },
+  "substrates": {
+    "slot": {
+      "file": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        266,
+        860,
+        290,
+        884
+      ],
+      "area": "Поле гнезда «Готова»"
+    },
+    "bone": {
+      "file": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        425,
+        1038,
+        449,
+        1062
+      ],
+      "area": "Костяная плашка силы, ряд 7"
+    }
+  },
+  "icons": {
+    "skill_mark_barrage": {
+      "name": "Шквал меток",
+      "source": "skill_mark_barrage.png",
+      "source_sha256": "60758997e1b9dbf766bbea60c6d4450dc742515f3459194eb7c82bfcb68262a9",
+      "reference": "palm",
+      "rect": [
+        22,
+        1135,
+        222,
+        1341
+      ],
+      "prompt": "prompt.md#skill_mark_barrage",
+      "attempts": 3,
+      "selected": 3
+    },
+    "skill_essence_surge": {
+      "name": "Прилив эссенции",
+      "source": "skill_essence_surge.png",
+      "source_sha256": "446f59f614c3ba2e77f34f6a063ac7a825474f2a84405d5c0d37fcd132f0c3be",
+      "reference": "blade",
+      "rect": [
+        223,
+        1135,
+        420,
+        1341
+      ],
+      "prompt": "prompt.md#skill_essence_surge",
+      "attempts": 3,
+      "selected": 3
+    },
+    "skill_weak_spot": {
+      "name": "Слабое место",
+      "source": "skill_weak_spot.png",
+      "source_sha256": "733dde1e03835602f66a140b560d86783147444df3d9c29061992fd30f2de90d",
+      "reference": "ready",
+      "rect": [
+        225,
+        810,
+        391,
+        970
+      ],
+      "prompt": "prompt.md#skill_weak_spot",
+      "attempts": 1,
+      "selected": 1
+    },
+    "skill_golden_hour": {
+      "name": "Золотой час",
+      "source": "skill_golden_hour.png",
+      "source_sha256": "d4a4aaa6fe6a66498fe9148afc147fd457022ff8e3296a421481dca55a7b51bd",
+      "reference": "hourglass",
+      "rect": [
+        805,
+        1343,
+        1002,
+        1522
+      ],
+      "prompt": "prompt.md#skill_golden_hour",
+      "attempts": 2,
+      "selected": 2
+    },
+    "skill_coinstrike": {
+      "name": "Монетный удар",
+      "source": "skill_coinstrike.png",
+      "source_sha256": "f018542168c16212b5731ea8c638f46627ad2fe6799e5f5b4d1f015130a1d47a",
+      "reference": "ready",
+      "rect": [
+        225,
+        810,
+        391,
+        970
+      ],
+      "prompt": "prompt.md#skill_coinstrike",
+      "attempts": 2,
+      "selected": 2
+    },
+    "skill_delve": {
+      "name": "Погружение",
+      "source": "skill_delve.png",
+      "source_sha256": "2d72ddf770a3a33aa0981b5bf7849afb73b0903865bab0258cf84361b664941a",
+      "reference": "ready",
+      "rect": [
+        225,
+        810,
+        391,
+        970
+      ],
+      "prompt": "prompt.md#skill_delve",
+      "attempts": 2,
+      "selected": 2
+    },
+    "skill_burning_mark": {
+      "name": "Жгучая метка",
+      "source": "skill_burning_mark.png",
+      "source_sha256": "240e0a3699eb813064f0a28039886f915d03f4913de8b45459abb72bdd8ee4de",
+      "reference": "flame",
+      "rect": [
+        25,
+        1343,
+        216,
+        1522
+      ],
+      "prompt": "prompt.md#skill_burning_mark",
+      "attempts": 3,
+      "selected": 3
+    },
+    "skill_echo": {
+      "name": "Эхо",
+      "source": "skill_echo.png",
+      "source_sha256": "26a4388d6bdbc3c427c7cfeabda87f8905c454989b62b0749811a5f717eda748",
+      "reference": "ready",
+      "rect": [
+        225,
+        810,
+        391,
+        970
+      ],
+      "prompt": "prompt.md#skill_echo",
+      "attempts": 2,
+      "selected": 2
+    },
+    "skill_second_wind": {
+      "name": "Второе дыхание",
+      "source": "skill_second_wind.png",
+      "source_sha256": "53b4700a3c5f0f3fd879946768a5998774b50963ed818438470cd8404bb5f3a9",
+      "reference": "vortex",
+      "rect": [
+        419,
+        1135,
+        608,
+        1341
+      ],
+      "prompt": "prompt.md#skill_second_wind",
+      "attempts": 2,
+      "selected": 2
+    },
+    "skill_return": {
+      "name": "Возвращение",
+      "source": "skill_return.png",
+      "source_sha256": "d18da6804a73fe41ff725b3bc3fff1c7ef4a77de62aa98855cc618ec4bccdb2f",
+      "reference": "ready",
+      "rect": [
+        225,
+        810,
+        391,
+        970
+      ],
+      "prompt": "prompt.md#skill_return",
+      "attempts": 3,
+      "selected": 3
+    },
+    "skill_all": {
+      "name": "Все навыки",
+      "source": "skill_all.png",
+      "source_sha256": "33e8dbaf90464f1abe6ffc88218b0a1cb2362d086146b1a5d5b65586dc50a98c",
+      "reference": "ready",
+      "rect": [
+        225,
+        810,
+        391,
+        970
+      ],
+      "prompt": "prompt.md#skill_all",
+      "attempts": 2,
+      "selected": 2
+    },
+    "boss_ability_shield": {
+      "name": "Щит босса",
+      "source": "boss_ability_shield.png",
+      "source_sha256": "f1de58ede3a47f45509ea4fe8f673f85385fd88725464c9bab6df788c9fae838",
+      "reference": "shield",
+      "rect": [
+        33,
+        297,
+        166,
+        428
+      ],
+      "prompt": "prompt.md#boss_ability_shield",
+      "attempts": 1,
+      "selected": 1
+    },
+    "boss_ability_lightning": {
+      "name": "Молния босса",
+      "source": "boss_ability_lightning.png",
+      "source_sha256": "c301614283510712bef4733693ffd88d5fc9f48c363295f74a018dc3e62b4cd7",
+      "reference": "bolt",
+      "rect": [
+        175,
+        297,
+        306,
+        428
+      ],
+      "prompt": "prompt.md#boss_ability_lightning",
+      "attempts": 1,
+      "selected": 1
+    },
+    "boss_ability_heal": {
+      "name": "Лечение босса",
+      "source": "boss_ability_heal.png",
+      "source_sha256": "d20ad4ee052698b3185e3e6b7886702588380c20dc3ad8018c991436e6924538",
+      "reference": "ready",
+      "rect": [
+        225,
+        810,
+        391,
+        970
+      ],
+      "prompt": "prompt.md#boss_ability_heal",
+      "attempts": 3,
+      "selected": 3
+    },
+    "boss_ability_hero_strike": {
+      "name": "Удар по герою",
+      "source": "boss_ability_hero_strike.png",
+      "source_sha256": "5613266042143b4e59556fb635adc4d0b726ade41162a4819c4d0e2e23f529ee",
+      "reference": "blade",
+      "rect": [
+        223,
+        1135,
+        420,
+        1341
+      ],
+      "prompt": "prompt.md#boss_ability_hero_strike",
+      "attempts": 3,
+      "selected": 3
+    }
+  },
+  "files": {
+    "ui/icons/skill_mark_barrage.png": "a5720d521918d853f78781386fb498e61aad1c81fb9ecec67ea081cc40b03a33",
+    "ui/icons/skill_essence_surge.png": "fbb9042901c2b9a944a9d27a3590ba214321fe94b4ea8cc8ee07079b0cd94ee7",
+    "ui/icons/skill_weak_spot.png": "ef6182b391533c5a5997d50e4efa1d0aeaeaea9d5c6d2d7397a4b9d906733c79",
+    "ui/icons/skill_golden_hour.png": "4105ce0a1dded04184e075a18e61013eab768b95c8edc28056dec676aff8b766",
+    "ui/icons/skill_coinstrike.png": "63e556345f0cda686704e801bb08fcbbcabe8d0b267cf3f536abf917250feb63",
+    "ui/icons/skill_delve.png": "a8fce62dc847f63b00e4b87872cadcf4687da93d913d068951455403d6c54bb1",
+    "ui/icons/skill_burning_mark.png": "0a3afa60ffb7a5f80a1cda49a8f3d519251ffb5cb006f1f843b5111142a69839",
+    "ui/icons/skill_echo.png": "63348e9a38c2c8cf4d77b52e8cd6c0178a215bb76aa8f3666872d91ae67ea85d",
+    "ui/icons/skill_second_wind.png": "d1f7825c460ad9cafecabbddf20044f9171d6184c3439fc89ced7d9a7a1c71d6",
+    "ui/icons/skill_return.png": "fd8f047ea666ebd33116f4b33e2ef9c45fe1a6566414f792ef2ccbe932f4fd50",
+    "ui/icons/skill_all.png": "da89ef94711cad446476ecbeaad2b1f008702545f46babe4af085730d4fc9053",
+    "ui/icons/boss_ability_shield.png": "00fe07d9ec6ccdbd7b864f4bf2b77f223f878dcd61a7f6b08a369612b8379f73",
+    "ui/icons/boss_ability_lightning.png": "56dd6ab4267f2aebcab3796a307024aad9fb7048a242b6847170bf8a44fb503a",
+    "ui/icons/boss_ability_heal.png": "55d1a64a890316b053f8cfdb6a7c53b8d801a8d82e30af3d7cbda62c80803fb2",
+    "ui/icons/boss_ability_hero_strike.png": "67303e826317330b237576b45e6ac141c0fb11a21abbc3a524179948dd5b2103"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-12-03",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "assets/images/ui-icons-squad/sources/relics.png",
+    "assets/images/ui-icons-hud/references/hud_daily_boss.png",
+    "assets/images/ui-icons-hud/references/hud_quests.png",
+    "docs/ui/baseline/prompts/brief-icons.md"
+  ],
+  "sources": {
+    "arena_cup": {
+      "path": "sources/arena_cup.webp",
+      "sha256": "0e2aa38a3ae0ebac28b41fffdafee4197e8534461f608a1b33abdac49cdb8c47",
+      "prompt": "prompt.md#arena_cup"
+    },
+    "rival_banner": {
+      "path": "sources/rival_banner.webp",
+      "sha256": "a28b76b028d09fe7c9c966f950ce55d1511b2dbd46f7ee7b4d9ad1d041f25d6a",
+      "prompt": "prompt.md#rival_banner"
+    },
+    "victor_horn": {
+      "path": "sources/victor_horn.webp",
+      "sha256": "3b4e9b030a1873f74f987faafcba79b300f36555133cae1360a57020f20e8a05",
+      "prompt": "prompt.md#victor_horn"
+    },
+    "rival_thorn": {
+      "path": "sources/rival_thorn.webp",
+      "sha256": "4112bb9bd4dcfc6989aeebea76d992d8fc3b04e4aa13602d4ec7ccd1030339c5",
+      "prompt": "prompt.md#rival_thorn"
+    },
+    "brawler_wraps": {
+      "path": "sources/brawler_wraps.webp",
+      "sha256": "eb40558991c03634408ae2f1d76a486c46c72d818a39bb93c057ea481435a1b2",
+      "prompt": "prompt.md#brawler_wraps"
+    },
+    "trophy_coffer": {
+      "path": "sources/trophy_coffer.webp",
+      "sha256": "637fb6b2fecaac012fa89551bd1b112e2f511611e0dcde7ee3038b11c277e8e8",
+      "prompt": "prompt.md#trophy_coffer"
+    },
+    "return_sash": {
+      "path": "sources/return_sash.webp",
+      "sha256": "b403f3efb32aa8f62a31c2ac1f8d8009e81fa9c2b58be497c2906c2855aadd41",
+      "prompt": "prompt.md#return_sash"
+    },
+    "scholar_gift": {
+      "path": "sources/scholar_gift.webp",
+      "sha256": "4081e993bcef1f9647b0fdf6a8391edd91736e884da35a9cc3429570f40f4894",
+      "prompt": "prompt.md#scholar_gift"
+    },
+    "sovereign_blade": {
+      "path": "sources/sovereign_blade.webp",
+      "sha256": "28b17258e5a760795934ab580df0eca48883aafabed3688a6d0259777446a5e8",
+      "prompt": "prompt.md#sovereign_blade"
+    },
+    "empty_millstone": {
+      "path": "sources/empty_millstone.webp",
+      "sha256": "73e3d54164f3731a77fe5ed3c1e53d3d1f0902a31f1caf72b010f317e70a2f23",
+      "prompt": "prompt.md#empty_millstone"
+    },
+    "anniversary_medal": {
+      "path": "sources/anniversary_medal.webp",
+      "sha256": "3a55e49689a832cc9e7e9671099507a0c07ecf3f079519c1baf69aa44cc8e394",
+      "prompt": "prompt.md#anniversary_medal"
+    }
+  },
+  "files": {
+    "ui/icons/relic_arena_cup_1x.png": "7b5c4a3adb6f9bc399f792b726e32d0f9893868fa592f4c63f050be18a929b12",
+    "ui/icons/relic_arena_cup_2x.png": "e9db6da494c12776550b4fad036dcf1f7e11ed4f5ce683472f564e7f5172514d",
+    "ui/icons/relic_rival_banner_1x.png": "653554b0940b7d6ee584fc29ca05ec33660ee9b358eb66f2cfbe2da0fd0730b2",
+    "ui/icons/relic_rival_banner_2x.png": "af7ab3dff049838df02e0a9b951267857d6f9f188892846e20dbdb05c1d2aa37",
+    "ui/icons/relic_victor_horn_1x.png": "77615517e3e1222615653d428cd558e822330dc26b26462647daa1891d90358a",
+    "ui/icons/relic_victor_horn_2x.png": "83a68ad6a23ec5ef5dde4bd82246de2c54bf5aebab2475dee72fd85c760142d9",
+    "ui/icons/relic_rival_thorn_1x.png": "890d79997bc1f42bbbaf708df03084a90276903a2082974b7a295ddd491f985e",
+    "ui/icons/relic_rival_thorn_2x.png": "af3ffc74a3277c195e92e00822a9997fb0a2171869117bc1eb480f0ebce998fc",
+    "ui/icons/relic_brawler_wraps_1x.png": "5f570cb7acc5e15ffe7b64655d71949689aa36fc78ee4b335e400bf3944ca110",
+    "ui/icons/relic_brawler_wraps_2x.png": "a1357ddbcfb402fda928caab966f1e06a6d2744d0bae35177ba970c0a6940206",
+    "ui/icons/relic_trophy_coffer_1x.png": "435d17e6f323b0dbf53e7b2f75b77fd61fc630099dd640e6dfcf71085af113a0",
+    "ui/icons/relic_trophy_coffer_2x.png": "78da13b8bf148ddd640fc5c238e28ff9ac3277ecf2edb32c5fd7a35ccf7deb75",
+    "ui/icons/relic_return_sash_1x.png": "5e5030b24485697a872ac67b02407305c8ce9aa809b2716561b07a200f6a4ea0",
+    "ui/icons/relic_return_sash_2x.png": "9e0d3885daacc2fdce2b6f7de26c113ec5e3c3a9e0ae197552c16e9e43fc9ba0",
+    "ui/icons/relic_scholar_gift_1x.png": "259910e89b50cb91485a7d5656d40d725025920b9d999e1770ff574e702ae30b",
+    "ui/icons/relic_scholar_gift_2x.png": "4ca68b6b43e9b97ef27f26c187970302a91dd05829074d7177b32ef2304b461b",
+    "ui/icons/relic_sovereign_blade_1x.png": "b3ba74d6e39f3d5399918a4e2fb34c403059b9c9ebfdfa0fd5b10fbdb3c8c39d",
+    "ui/icons/relic_sovereign_blade_2x.png": "f41f5854c407c1d5c87a37280952a26fb841931e7034b5f798050dc386ef7fbd",
+    "ui/icons/relic_empty_millstone_1x.png": "ef9a1b29eb655bc22938481ef3214875f00a625a105c6c123c44e0b32f9d2d67",
+    "ui/icons/relic_empty_millstone_2x.png": "fdafe7c6a5740d682e081f1b728c35b5d1c3c48d42f42a37c8d900743914161d",
+    "ui/icons/relic_anniversary_medal_1x.png": "a6876313f988f69276c6ad3a9966c6ee6c992a682644aaac166e26b0afdead6f",
+    "ui/icons/relic_anniversary_medal_2x.png": "7d02092b9f30d3913e00bce3a13dcf1779a8e29da41cec63a85eea9a4bc5b845"
+  }
+}

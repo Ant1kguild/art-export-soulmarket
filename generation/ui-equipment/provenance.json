@@ -1,0 +1,87 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-12-06",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/prompts/brief-icons.md"
+  ],
+  "inputs": [
+    "assets/images/ui-icons-core/sources/tab_inventory.png",
+    "assets/images/chest-painted/sources/chest.png",
+    "assets/images/ui-consumables/sources/consumable_rune_ward.webp"
+  ],
+  "sources": {
+    "equipment": {
+      "path": "sources/equipment.webp",
+      "generation": "exec-ea64aaba-d904-4611-8892-730553b6a94d.png",
+      "sha256": "2f04f14963712ef43bc5e611b1df1f815845e96e30177bb8306096a41bb145ce"
+    },
+    "equipment-refined": {
+      "path": "sources/equipment-refined.webp",
+      "generation": "exec-8c821f63-faa7-47bd-918c-dc6f17bb3bcd.png",
+      "sha256": "72076ea5d78ed4d6be7d126547b826b62196b6fdf38125333152ac777b2aefb3"
+    },
+    "equipment-silhouettes": {
+      "path": "sources/equipment-silhouettes.webp",
+      "generation": "exec-63426ae5-f7ab-4755-b0c0-615d07abd669.png",
+      "sha256": "ecfe386af4b113d8f5eb1d9f6e3cc55a5b842590f09e580fadd4bc41e650068f"
+    },
+    "crown": {
+      "path": "sources/crown.webp",
+      "generation": "exec-3ed51411-7c2f-468e-8328-4039cfd5c835.png",
+      "sha256": "d4d9f0a7b43ae3e2d4ea0c886d5265d27a40adfad0fe383389067543106b65a4"
+    },
+    "signet": {
+      "path": "sources/signet.webp",
+      "generation": "exec-f270bff7-4277-4edc-acaa-f9ea3740d11e.png",
+      "sha256": "ba3e08579596387a56ae6cd490f3765411fd48dd3ff0cb5515e2b5165637cd1c"
+    }
+  },
+  "files": {
+    "ui/icons/items/standard_head_1x.png": "65af5f0d3ef3129dd437958af1d984eceeb8eb589ed31fc372f534cfb24b165e",
+    "ui/icons/items/standard_head_2x.png": "c42c526742c290b9bfd32382d92b55706f9658b6a1de60b630d7f9432aeaf836",
+    "ui/icons/items/standard_body_1x.png": "6a2f98aebc8207599dab9dcaa9e84d87c0dbf989e3d385781801d52b948e0ed9",
+    "ui/icons/items/standard_body_2x.png": "08824d67fe3eea34853f6e22f1f9b8055577929800595bd10864a3dae071e4cb",
+    "ui/icons/items/standard_weapon_1x.png": "a4cf2f77f66710cd406ae2139f3b49ec176674a60921e5ec18ead01767c978d7",
+    "ui/icons/items/standard_weapon_2x.png": "187a034358a3904befd8f9283b65b5d9c9b0449188948ba8d3212e300fd835db",
+    "ui/icons/items/standard_legs_1x.png": "208f43d98fa8e37cfddfede58d70257a3e2c32178743dbf8e247710fbdf30404",
+    "ui/icons/items/standard_legs_2x.png": "fa69d8d9b30c9e288a91272c9323e899ad885bc2fffcdabe01538485b583e618",
+    "ui/icons/items/standard_ring_1x.png": "6fefcaf6f2119edea8b9e9cb10467e2773954a447ff9c69eb237eeb19087e8e1",
+    "ui/icons/items/standard_ring_2x.png": "cd3aca8968abb913e16f5afac583d36697f5ee75e7c7630de639ff856e83ac1e",
+    "ui/icons/items/standard_amulet_1x.png": "a1814fd9ce30c2edf2ad2704f96bfc6bc4a5b1ca5a95121f10d4b8b505abb6b7",
+    "ui/icons/items/standard_amulet_2x.png": "7bf1edd3d632e4f9e03d5ef58c15c0167722d1d2a705bb52fe4e22d3413cba06",
+    "ui/icons/items/soulforged_head_1x.png": "66c9648882c2b90ca920631a2890dd4b476a84869cd0261e5be9fee9f8da71e6",
+    "ui/icons/items/soulforged_head_2x.png": "898d0ad0eedf430b1d63d6c3a4b09bdf62dc30945f5fb92fceeb63b5072e4ecc",
+    "ui/icons/items/soulforged_body_1x.png": "9a4fbb566e5c84c5758ddbf2eab0d8559df7b34c0ee14c47445c36df121b508d",
+    "ui/icons/items/soulforged_body_2x.png": "8d0e24a2ed8b337ac3172919e3866aa7814739d4607c1ecafdf43b3732a86fcf",
+    "ui/icons/items/soulforged_weapon_1x.png": "ffac855d78f0af8be83a6ac120784af5397db16c2f9ffa72ab02bfdb8ce3f5b6",
+    "ui/icons/items/soulforged_weapon_2x.png": "1ef09efb9cfed0c19a97370c0415abcb4577ab8125e57f44c715cca6b60cd065",
+    "ui/icons/items/soulforged_legs_1x.png": "165acfc3feafc82710358ab3ed6b13f7a17e9b090d36bf51bc3a0906817f306d",
+    "ui/icons/items/soulforged_legs_2x.png": "3690b4cb0eef8cf8ff9425399d8e9d39f1465ba80916a960b5092efdecae7dec",
+    "ui/icons/items/soulforged_ring_1x.png": "85765a44e793efe60880f1a2a848b06eb688d7496d5c2b03d8dfc8f7be0d34eb",
+    "ui/icons/items/soulforged_ring_2x.png": "6d91420655e53432d39be56ce83148af6c0b88af0fbed0a5979374ea198eb100",
+    "ui/icons/items/soulforged_amulet_1x.png": "1a29ee688dc1ded6fc132e16c1cfc4211f17fb1d0c9ec5842e9e51380defafd9",
+    "ui/icons/items/soulforged_amulet_2x.png": "e7318e6dc2a91157474c318f84f6f08e7e58b327fd73797c04bde87cfaed7d7e",
+    "ui/icons/items/sovereign_head_1x.png": "8e81e553495c7809c7a710f22c65e316fbe5b64d55fb12501e2f4eefefdc60ad",
+    "ui/icons/items/sovereign_head_2x.png": "2ebf9649184c5678f96fe5ffd48024e2a5280784358589bed7752ef3d26c60e1",
+    "ui/icons/items/sovereign_body_1x.png": "231727fb1737dd94a7631d29e62dea415f4506d51ee5fcd613525c9b8a02f6f1",
+    "ui/icons/items/sovereign_body_2x.png": "f898374391efb5f645ae162abca8445ab41d6a0f43addee84b803e90c0474e11",
+    "ui/icons/items/sovereign_weapon_1x.png": "685ff56964b0de626fba0e76079331eb2c55172bb18dfcaab9eafd460d931107",
+    "ui/icons/items/sovereign_weapon_2x.png": "82f4398c4290b3665c2def3ff86fa49d69032b716beefc4f829cdf186401880a",
+    "ui/icons/items/sovereign_legs_1x.png": "ffafb2d556da0eeba3fa14f559fc6b097e29233e13d0f230942bceee42cf13cf",
+    "ui/icons/items/sovereign_legs_2x.png": "218d1f1105297ad724b698b9fdae52af6a909eb83a57be8b336a86e45f77290d",
+    "ui/icons/items/sovereign_ring_1x.png": "f45dd4fa6e87cd0dc1d43b90dc3dd08d9cf06dc395956dbdb42e78fcf987d2ae",
+    "ui/icons/items/sovereign_ring_2x.png": "17921a1f9bfc11495fa25f187d98eca5805228ae682f29bf0fa9632aa5696563",
+    "ui/icons/items/sovereign_amulet_1x.png": "0a63d170baac5499a3048f1b4f7b664f566bc9cb6c8ee221e5fe72ad9cdc7dcd",
+    "ui/icons/items/sovereign_amulet_2x.png": "1ba328609a9916b99a36b4737c5aba6056cebf9b790873dd8dbb7d3bf8192338",
+    "ui/icons/items/otherworld_body_1x.png": "041bf1a1518693b0a77b2621de0802cd6f5593b1d259b05b0b2043d07850cc62",
+    "ui/icons/items/otherworld_body_2x.png": "d959d79a40c4bc9b5a6eb7e397526b952c85222f528669ecba781bbea1e52d9a",
+    "ui/icons/items/otherworld_weapon_1x.png": "81162e3bccd2c6aa9961b115ea8c5021cc2fb0856f5e8bdfd6364de279c4fe3a",
+    "ui/icons/items/otherworld_weapon_2x.png": "e96a5a30d0f01968a9b56e74d99b4ad9e4c97f062cd727aa0eb4822e6059847e",
+    "ui/icons/items/otherworld_ring_1x.png": "a53b14a759b4d40e4a09c7ea1778024c65ab5a0caeb6febbda296c401196cd05",
+    "ui/icons/items/otherworld_ring_2x.png": "baac098407048b08859b6c28ecf1564baeb54123490dde558fd1c82b164e214a",
+    "ui/icons/items/otherworld_amulet_1x.png": "0a81d93fc8c70327f3425cb4d380e41596afa63c08028a603885a36e9fbb1bd0",
+    "ui/icons/items/otherworld_amulet_2x.png": "19f4192d20ce17893e498f711b7ac4a6b42de3b8ba766733d75f36e833923ac7"
+  }
+}

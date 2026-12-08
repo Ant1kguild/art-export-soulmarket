@@ -1,0 +1,13 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/kit/step_button_sample.gd" id="2_sample"]
+
+[node name="StepButtonSample" type="Control"]
+theme = ExtResource("1_theme")
+script = ExtResource("2_sample")
+
+[node name="Sheet" type="VBoxContainer" parent="."]
+scale = Vector2(0.5, 0.5)
+alignment = 1
+mouse_filter = 2

@@ -1,0 +1,22 @@
+{
+  "model": "OpenAI gpt-image (встроенная генерация изображений через Codex CLI; версию модели инструмент не сообщает)",
+  "date": "2026-12-06",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "game/assets/ui/icons/squad_mark_level_2x.png",
+    "game/assets/ui/icons/currency_souls_2x.png"
+  ],
+  "sources": {
+    "return_palm_soul": {
+      "path": "sources/return_palm_soul.webp",
+      "sha256": "187941fc087eeb00697f3aa2f0d1070a4b5ec3c97d602a97b19ff4bef9910ef5",
+      "job": "return_palm_soul"
+    }
+  },
+  "processing": "Рисунок 1024×1024 обрезается по контуру с полем 3 % и уменьшается Lanczos до 112×112 (@2x, 56 pt) и 56×56 (@1x). Проверен в 24 pt.",
+  "files": {
+    "ui/icons/return_palm_soul_1x.png": "f37e3c20d08b5eff1c72d2e7ac9e01afcc702fc31d244e94693d835ca787ff91",
+    "ui/icons/return_palm_soul_2x.png": "637bc45b9ef896e87ee301a14c7760295fef4df8912a226411c429b1928e9976"
+  }
+}

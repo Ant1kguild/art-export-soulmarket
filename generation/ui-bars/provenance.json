@@ -1,0 +1,116 @@
+{
+  "generator": "Codex ImageGen (image_gen.imagegen)",
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-28",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/kit/indicators.webp"
+  ],
+  "sources": {
+    "hourglass": {
+      "path": "sources/hourglass.png",
+      "sha256": "452b949507611a00333c3d65bbc6c6b874556d87f0f52e0636263d31276587e5",
+      "prompt": "prompt.md#hourglass",
+      "crop": [
+        636,
+        354,
+        900,
+        683
+      ],
+      "reference": "refs/hourglass.png",
+      "reference_crop": [
+        226,
+        485,
+        262,
+        525
+      ]
+    },
+    "limit-dash": {
+      "path": "sources/limit-dash.png",
+      "sha256": "ad76d4a2401af1e21896dc198461265809d5d7b10bbd9dc6bd19df0151ea6c25",
+      "prompt": "prompt.md#limit-dash",
+      "crop": [
+        590,
+        255,
+        1572,
+        463
+      ],
+      "reference": "refs/limit-dash.png",
+      "reference_crop": [
+        294,
+        733,
+        389,
+        746
+      ]
+    },
+    "fill-chips": {
+      "path": "sources/fill-chips.png",
+      "sha256": "661a6231b9a1fa78468da2227aea677964b734a89fb7cb60fb78f5f262422024",
+      "prompt": "prompt.md#fill-chips",
+      "references": [
+        {
+          "path": "refs/health-chip.png",
+          "crop": [
+            537,
+            272,
+            586,
+            319
+          ]
+        },
+        {
+          "path": "refs/boss-chip.png",
+          "crop": [
+            434,
+            391,
+            494,
+            436
+          ]
+        },
+        {
+          "path": "refs/progress-chip.png",
+          "crop": [
+            623,
+            721,
+            679,
+            753
+          ]
+        }
+      ],
+      "outputs": {
+        "ui/bars/health_chip_2x.png": {
+          "crop": [
+            1952,
+            138,
+            2090,
+            365
+          ],
+          "size": [
+            22,
+            36
+          ]
+        },
+        "ui/bars/progress_chip_2x.png": {
+          "crop": [
+            1943,
+            530,
+            2076,
+            666
+          ],
+          "size": [
+            20,
+            20
+          ]
+        }
+      }
+    }
+  },
+  "files": {
+    "ui/bars/bar_hourglass_1x.png": "c98aad618c09740f9fb7e790ca1cac4842985bb19588264b2f53f3804ee14d59",
+    "ui/bars/bar_hourglass_2x.png": "1def30cdbf8369cce650ef05a067e9dd8377113687c19ab9fa11afac2763c72a",
+    "ui/bars/limit_dash_1x.png": "10ecb3ac159b5ab05336f8bbd1429b0cba5f8d2003f1448d22098c962902d1fb",
+    "ui/bars/limit_dash_2x.png": "e332b55b7dd60c57777386955eb17cf95e5c7b1ff83296aef6d6f62f2b260671",
+    "ui/bars/health_chip_2x.png": "a7b07384a5e5363cd06df84fb60492f940d780dc7983942c2038a93911527611",
+    "ui/bars/progress_chip_2x.png": "fffc862e9b16abf0d58a5deb3df584216682c34daf9d54c0bdfd29e3716e1379"
+  }
+}

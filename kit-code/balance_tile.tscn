@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://ui/kit/currency_chip.tscn" id="chip"]
+[ext_resource type="Script" path="res://ui/kit/balance_tile.gd" id="script"]
+
+[node name="BalanceTile" instance=ExtResource("chip")]
+script = ExtResource("script")
+show_plus = false
+slot_width_pt = 120

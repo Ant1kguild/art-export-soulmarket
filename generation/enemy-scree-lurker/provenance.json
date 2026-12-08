@@ -1,0 +1,18 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-29",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/screens/battle-path.webp"
+  ],
+  "sources": {
+    "scree_lurker": {
+      "path": "sources/scree_lurker.webp",
+      "sha256": "88c265fc9dd959483049e4ffdd0734ed73976c80d8b98eef7f0f0b519fb21485"
+    }
+  },
+  "files": {
+    "art/scree-lurker-painted/scree_lurker.png": "e6038608ca4b35de7c37814f838cfaf42150a33520b362fcadee1847189be641"
+  }
+}

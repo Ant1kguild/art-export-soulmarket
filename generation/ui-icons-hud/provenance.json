@@ -1,0 +1,639 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-27",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/kit/controls.webp",
+    "docs/ui/baseline/kit/frames-containers.webp",
+    "docs/ui/baseline/kit/indicators.webp",
+    "docs/ui/baseline/screens/battle-path.webp",
+    "docs/ui/baseline/screens/daily-boss.webp",
+    "docs/ui/baseline/screens/return.webp"
+  ],
+  "sources": {
+    "hud_modes": {
+      "path": "sources/hud_modes.png",
+      "sha256": "6597ca0b4f5c2fd2a5718ae3b5c365cdac482bfc393befc7d268c29fe0bb472f",
+      "prompt": "prompt.md#hud_modes",
+      "generation": "exec-ee9dc0af-73bd-4012-8be2-7a41423eebdb.png",
+      "reference": {
+        "path": "references/hud_modes.png",
+        "sha256": "7ba83bf030c253e13aa1c909ac0266f061c5e71add4a5978c2d9b390e75e05ef",
+        "baseline": "docs/ui/baseline/screens/battle-path.webp",
+        "box": [
+          886,
+          354,
+          980,
+          432
+        ]
+      },
+      "game_files": [
+        "ui/icons/hud_modes_1x.png",
+        "ui/icons/hud_modes_2x.png"
+      ]
+    },
+    "hud_chat": {
+      "path": "sources/hud_chat.png",
+      "sha256": "7cb0a87479da92fd079cc2ba5fd6999e5f95c410ae985d4f8f721b40284aed2e",
+      "prompt": "prompt.md#hud_chat",
+      "generation": "exec-33cff0d8-653c-435b-995c-9cb958c66696.png",
+      "reference": {
+        "path": "references/hud_chat.png",
+        "sha256": "b55d09a35835da09db8b95fbc09f848160c86d82a91f1dc39171f4bc523d0ea0",
+        "baseline": "docs/ui/baseline/screens/battle-path.webp",
+        "box": [
+          60,
+          1158,
+          144,
+          1232
+        ]
+      },
+      "game_files": [
+        "ui/icons/hud_chat_1x.png",
+        "ui/icons/hud_chat_2x.png"
+      ]
+    },
+    "hud_skill_seal": {
+      "path": "sources/hud_skill_seal.png",
+      "sha256": "54a990d4cf8eb0a7f5eb512efa0c6c569336d4f3f8d6e905424ba2d03f46695f",
+      "prompt": "prompt.md#hud_skill_seal",
+      "generation": "exec-c4cbb867-421c-4a61-a4f3-6769aaaa5b66.png",
+      "reference": {
+        "path": "references/hud_skill_seal.png",
+        "sha256": "539a9c8ef54b9ad1d0cea00021f223b11ed26c7caa61699908dbbf9addaea73f",
+        "baseline": "docs/ui/baseline/kit/controls.webp",
+        "box": [
+          176,
+          780,
+          344,
+          948
+        ]
+      },
+      "game_files": [
+        "ui/icons/hud_skill_seal_1x.png",
+        "ui/icons/hud_skill_seal_2x.png"
+      ]
+    },
+    "hud_limit": {
+      "path": "sources/hud_limit.png",
+      "sha256": "5769f3c2848097a1af619a80a7849aae1cf484097f41c107f8938fe138048e06",
+      "prompt": "prompt.md#hud_limit",
+      "generation": "exec-9f3c3bd0-7db8-409d-b30c-022d452deb8d.png",
+      "reference": {
+        "path": "references/hud_limit.png",
+        "sha256": "5e6d765478be787af08023ca475512fba34a92731e5d04552d43976b09ff9fbb",
+        "baseline": "docs/ui/baseline/screens/return.webp",
+        "box": [
+          274,
+          116,
+          734,
+          326
+        ]
+      },
+      "game_files": [
+        "ui/icons/hud_limit_1x.png",
+        "ui/icons/hud_limit_2x.png"
+      ]
+    },
+    "hud_beginner_quests": {
+      "path": "sources/hud_beginner_quests.png",
+      "sha256": "8446fb32aa1cfe052eaec2527e9d7faeda6295b2e96004c219bb1e2858fedf9f",
+      "prompt": "prompt.md#hud_beginner_quests",
+      "generation": "exec-67959f5d-5b25-4e07-9e29-a980be851d85.png",
+      "reference": {
+        "path": "references/hud_beginner_quests.png",
+        "sha256": "c0c9885fc64baaee6c1ed0852e13ad506d07a638d40b44e9cda815fcf3793b9e",
+        "baseline": "docs/ui/baseline/screens/battle-path.webp",
+        "box": [
+          860,
+          502,
+          1006,
+          644
+        ]
+      },
+      "game_files": [
+        "ui/icons/hud_beginner_quests_1x.png",
+        "ui/icons/hud_beginner_quests_2x.png"
+      ]
+    },
+    "hud_quests": {
+      "path": "sources/hud_quests.png",
+      "sha256": "c1117a11179c3745a5381264d9f947ea939394b3125e72d56e2167ca74a8800f",
+      "prompt": "prompt.md#hud_quests",
+      "generation": "exec-3bccd8d1-944a-415b-963a-f706b81c37a0.png",
+      "reference": {
+        "path": "references/hud_quests.png",
+        "sha256": "ea7852b7186c5258eef075f9f625d3afc5d75aa8ad4932bb502133e175cec75b",
+        "baseline": "docs/ui/baseline/kit/controls.webp",
+        "box": [
+          78,
+          618,
+          162,
+          700
+        ]
+      },
+      "game_files": [
+        "ui/icons/hud_quests_1x.png",
+        "ui/icons/hud_quests_2x.png"
+      ]
+    },
+    "hud_calendar": {
+      "path": "sources/hud_calendar.png",
+      "sha256": "74cfd4379164c7f7861870e04f234fe1cb649c60c2ac0325b4ef070a1de7cbe4",
+      "prompt": "prompt.md#hud_calendar",
+      "generation": "exec-b284f76c-33bd-461b-a6d8-d93b28db83ed.png",
+      "reference": {
+        "path": "references/hud_calendar.png",
+        "sha256": "20b732e56031da423133216e43cabc85e3802a5efa01c4afe32aadaa352b145a",
+        "baseline": "docs/ui/baseline/screens/battle-path.webp",
+        "box": [
+          348,
+          138,
+          654,
+          246
+        ]
+      },
+      "replaced": "Игровые hud_calendar_{1x,2x}.png заменены 30.11.2026 рисунком из assets/images/ui-icons-s02 (провенанс там): прежняя плитка с прорезями читалась как «III»."
+    },
+    "hud_daily_boss": {
+      "path": "sources/hud_daily_boss.png",
+      "sha256": "4943a30e9a55779f3a38e11cbd3953eb80bcdbcbb69bb254e9b33c921b4ca493",
+      "prompt": "prompt.md#hud_daily_boss",
+      "generation": "exec-1b248d9a-4106-4d03-8126-0fca047233d9.png",
+      "reference": {
+        "path": "references/hud_daily_boss.png",
+        "sha256": "e3610656126bed717093d747df394eee270adede5f6cf134d41a64a7682a314e",
+        "baseline": "docs/ui/baseline/kit/indicators.webp",
+        "box": [
+          606,
+          390,
+          696,
+          520
+        ]
+      },
+      "game_files": [
+        "ui/icons/hud_daily_boss_1x.png",
+        "ui/icons/hud_daily_boss_2x.png"
+      ]
+    },
+    "hud_boost": {
+      "path": "sources/hud_boost.png",
+      "sha256": "9311b72fa08cc8db225b4fa451fdd06622a71d7c3856063eb63affe5a7cae2a7",
+      "prompt": "prompt.md#hud_boost",
+      "generation": "exec-0f83999d-029b-4115-9a65-eb07b915a19f.png",
+      "reference": {
+        "path": "references/hud_boost.png",
+        "sha256": "e9b339deb857bbfeb4fca2fc22947586e47480b34a59f3ff692787784111aecc",
+        "baseline": "docs/ui/baseline/screens/battle-path.webp",
+        "box": [
+          60,
+          490,
+          138,
+          566
+        ]
+      },
+      "game_files": [
+        "ui/icons/hud_boost_1x.png",
+        "ui/icons/hud_boost_2x.png"
+      ]
+    },
+    "hud_map": {
+      "path": "sources/hud_map.png",
+      "sha256": "42a0c9613e6d6d5ba48f9be4e8df322c19a0676e5153c8b6d831c9e5087a978c",
+      "prompt": "prompt.md#hud_map",
+      "generation": "exec-786ff560-25c9-481d-bb4b-41ac4a234352.png",
+      "reference": {
+        "path": "references/hud_map.png",
+        "sha256": "00157b45d797569cbccfc14b361fa57287c07aad29ee4caae2b516af70b43bf6",
+        "baseline": "docs/ui/baseline/screens/battle-path.webp",
+        "box": [
+          190,
+          364,
+          446,
+          440
+        ]
+      },
+      "game_files": [
+        "ui/icons/hud_map_1x.png",
+        "ui/icons/hud_map_2x.png"
+      ]
+    },
+    "hud_back": {
+      "path": "sources/hud_back.png",
+      "sha256": "23fc9722c452322bc38ce25aea570ed9739ea0585612559b04b2d0de5c93cfb7",
+      "prompt": "prompt.md#hud_back",
+      "generation": "exec-406ba4a5-e7a3-4e53-90ad-6fb4c1265b6f.png",
+      "reference": {
+        "path": "references/hud_back.png",
+        "sha256": "7b9894e6c3a739923910eafb800f7ebf2c9a072b4539d59436064711bfa6e945",
+        "baseline": "docs/ui/baseline/screens/daily-boss.webp",
+        "box": [
+          48,
+          24,
+          132,
+          82
+        ]
+      },
+      "game_files": [
+        "ui/icons/hud_back_1x.png",
+        "ui/icons/hud_back_2x.png"
+      ]
+    },
+    "hud_close": {
+      "path": "sources/hud_close.png",
+      "sha256": "4a0254de36a16ae9da5b15e9a971c74fa6bc907dc6e051912d0c6dd5866f5cd6",
+      "prompt": "prompt.md#hud_close",
+      "generation": "exec-02352e90-db25-4a8a-943e-918ca8214da8.png",
+      "reference": {
+        "path": "references/hud_close.png",
+        "sha256": "51f173fb3d606cbdaee6327b7f614ea6643a7ff739ca57717f6698869a43b18f",
+        "baseline": "docs/ui/baseline/kit/frames-containers.webp",
+        "box": [
+          900,
+          1164,
+          962,
+          1230
+        ]
+      },
+      "game_files": [
+        "ui/icons/hud_close_1x.png",
+        "ui/icons/hud_close_2x.png"
+      ]
+    },
+    "hud_scroll": {
+      "path": "sources/hud_scroll.png",
+      "sha256": "98d9f794f2c4763c38edcda6248f9f1539802aeeb7c5ebe70923c4762d5d10c7",
+      "prompt": "prompt.md#hud_scroll",
+      "generation": "exec-1938771a-3b24-4fdc-b43c-349cdfefd544.png",
+      "reference": {
+        "path": "references/hud_scroll.png",
+        "sha256": "ea7852b7186c5258eef075f9f625d3afc5d75aa8ad4932bb502133e175cec75b",
+        "baseline": "docs/ui/baseline/kit/controls.webp",
+        "box": [
+          78,
+          618,
+          162,
+          700
+        ]
+      },
+      "game_files": [
+        "ui/icons/hud_scroll_1x.png",
+        "ui/icons/hud_scroll_2x.png"
+      ]
+    },
+    "hud_shell": {
+      "path": "sources/hud_shell.png",
+      "sha256": "d5906511870bb0d4031ebc3796b8c49a27559841899e8ecfbbff3564362e51c9",
+      "prompt": "prompt.md#hud_shell",
+      "generation": "exec-3feb9bbe-d77b-4913-bf7f-3fce347e26dc.png",
+      "reference": {
+        "path": "references/hud_shell.png",
+        "sha256": "828738ddf7d873c7054f65116b22a4bda1982ef8da5c4ee6554595eb226184b6",
+        "baseline": "docs/ui/baseline/screens/daily-boss.webp",
+        "box": [
+          58,
+          322,
+          134,
+          404
+        ]
+      },
+      "game_files": [
+        "ui/icons/hud_shell_1x.png",
+        "ui/icons/hud_shell_2x.png"
+      ]
+    },
+    "hud_lock": {
+      "path": "sources/hud_lock.png",
+      "sha256": "3fce153403537e79186ed0ca913977601a89e3f34e05b595d035918285056155",
+      "prompt": "prompt.md#hud_lock",
+      "generation": "exec-846a8e4a-192e-4ee3-af2a-e40fe4429d56.png",
+      "reference": {
+        "path": "references/hud_lock.png",
+        "sha256": "77e3f3328844d466bdedb4b913a2b714e84faee15e6ff20739f3b03a13f51638",
+        "baseline": "docs/ui/baseline/kit/controls.webp",
+        "box": [
+          892,
+          632,
+          940,
+          690
+        ]
+      },
+      "game_files": [
+        "ui/icons/hud_lock_1x.png",
+        "ui/icons/hud_lock_2x.png"
+      ]
+    },
+    "hud_new": {
+      "path": "sources/hud_new.png",
+      "sha256": "7df3b29d51ec7d9390f3b2f384f673ce974dce13f0d62d7b0667d2fb68a7abaf",
+      "prompt": "prompt.md#hud_new",
+      "generation": "exec-343ce08a-8d11-49dd-b778-0a9b73e220c3.png",
+      "reference": {
+        "path": "references/hud_new.png",
+        "sha256": "e3e50a217ec907e2f7f2609d910c6d473919a9255645f308127527489731f8d9",
+        "baseline": "docs/ui/baseline/screens/battle-path.webp",
+        "box": [
+          952,
+          508,
+          1004,
+          558
+        ]
+      },
+      "game_files": [
+        "ui/icons/hud_new_1x.png",
+        "ui/icons/hud_new_2x.png"
+      ]
+    },
+    "hud_counter": {
+      "path": "sources/hud_counter.png",
+      "sha256": "16b394a09724d156dd8c25bbb0fdab90b82f4d1e4e8fc2fe14152f6e4b684e5e",
+      "prompt": "prompt.md#hud_counter",
+      "generation": "exec-2aef7fdb-92a5-48c5-bdea-52014615577c.png",
+      "reference": {
+        "path": "references/hud_counter.png",
+        "sha256": "3907bce8f8f063dcf0157cc9c21837d4ecfce92fcb384938ed42a6ab2e29d30c",
+        "baseline": "docs/ui/baseline/kit/controls.webp",
+        "box": [
+          764,
+          590,
+          814,
+          642
+        ]
+      },
+      "game_files": [
+        "ui/icons/hud_counter_1x.png",
+        "ui/icons/hud_counter_2x.png"
+      ]
+    },
+    "hud_loading": {
+      "path": "sources/hud_loading.png",
+      "sha256": "0f248800efc53d6bd57c3e9d0a41ec11116b643efa3ded77fb66440efbba214b",
+      "prompt": "prompt.md#hud_loading",
+      "generation": "exec-9dbbedce-b444-4092-96db-52be6cea0bd5.png",
+      "reference": {
+        "path": "references/hud_loading.png",
+        "sha256": "deab5b15791379041fd1ff2329963c9e2ae51c2870b599b75703799504f100eb",
+        "baseline": "docs/ui/baseline/kit/controls.webp",
+        "box": [
+          906,
+          182,
+          960,
+          234
+        ]
+      },
+      "game_files": [],
+      "superseded_by": "assets/images/hud_loading/provenance.json (QA2, 06.12.2026: кольцо метки перерисовано)"
+    },
+    "hud_warning": {
+      "path": "sources/hud_warning.png",
+      "sha256": "55444021f1f9124d17e98b52a4262394ba9bb88313373df862db1df1ed4ab59c",
+      "prompt": "prompt.md#hud_warning",
+      "generation": "exec-a4550876-9ba0-4f6e-98c7-7e46b557bbe6.png",
+      "reference": {
+        "path": "references/hud_warning.png",
+        "sha256": "f5a1b49fc54faabc408ba2c7111b93ececc4bd91fce190fb3a2d714efeb4d27e",
+        "baseline": "docs/ui/baseline/kit/controls.webp",
+        "box": [
+          96,
+          464,
+          154,
+          512
+        ]
+      },
+      "game_files": [
+        "ui/icons/hud_warning_1x.png",
+        "ui/icons/hud_warning_2x.png"
+      ]
+    },
+    "hud_counter_blank": {
+      "path": "sources/hud_counter_blank.png",
+      "sha256": "7ea9d196deb8e13731a20f4e938c60aa332c1247f80d8ad0bcf37b09aa3a2b6b",
+      "prompt": "prompt.md#hud_counter_blank",
+      "generation": "exec-cb253d76-7b49-4d07-af8a-23ff59c308b5.png",
+      "date": "2026-11-28",
+      "reference": {
+        "path": "references/hud_counter.png",
+        "sha256": "3907bce8f8f063dcf0157cc9c21837d4ecfce92fcb384938ed42a6ab2e29d30c",
+        "baseline": "docs/ui/baseline/kit/controls.webp",
+        "box": [
+          764,
+          590,
+          814,
+          642
+        ]
+      },
+      "edit_target": "game/assets/ui/icons/hud_counter_2x.png",
+      "crop": [
+        3,
+        9,
+        1233,
+        1239
+      ],
+      "game_files": [
+        "ui/icons/hud_counter_blank_2x.png"
+      ]
+    },
+    "hud_stage_play": {
+      "path": "sources/hud_stage_play.png",
+      "sha256": "69a34b275acd147e4074dc642d78fa3d22eda0f23acd92df1be7f90e2f4e05cd",
+      "prompt": "prompt.md#hud_stage_play",
+      "generation": "exec-09c4e4c8-d1d8-4a3f-ab17-4bd8fecb01a4.png",
+      "method": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-28",
+      "reference": {
+        "path": "references/stage-controls-row-8.png",
+        "sha256": "64635f4a87baa13668e3fb0b155ea9e98a052945c285c08cf1bf1cc7cf7ee7f5",
+        "baseline": "docs/ui/baseline/kit/controls.webp",
+        "box": [
+          18,
+          1329,
+          968,
+          1500
+        ],
+        "region": "row_controls",
+        "row": 8
+      },
+      "crop": [
+        317,
+        255,
+        911,
+        1020
+      ],
+      "game_files": [
+        "ui/icons/hud_stage_play_1x.png",
+        "ui/icons/hud_stage_play_2x.png"
+      ]
+    },
+    "hud_stage_pause": {
+      "path": "sources/hud_stage_pause.png",
+      "sha256": "7736aa262f5c1e3530baa8f90b105abd647d300493d8993d5d01fde2385b17cb",
+      "prompt": "prompt.md#hud_stage_pause",
+      "generation": "exec-c468d954-e853-49a1-8cf5-1fc5cfa9f967.png",
+      "method": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-28",
+      "reference": {
+        "path": "references/stage-controls-row-8.png",
+        "sha256": "64635f4a87baa13668e3fb0b155ea9e98a052945c285c08cf1bf1cc7cf7ee7f5",
+        "baseline": "docs/ui/baseline/kit/controls.webp",
+        "box": [
+          18,
+          1329,
+          968,
+          1500
+        ],
+        "region": "row_controls",
+        "row": 8
+      },
+      "crop": [
+        468,
+        427,
+        786,
+        825
+      ],
+      "game_files": [
+        "ui/icons/hud_stage_pause_1x.png",
+        "ui/icons/hud_stage_pause_2x.png"
+      ]
+    },
+    "hud_stage_tick": {
+      "path": "sources/hud_stage_tick.png",
+      "sha256": "ffab80d7fe3df787e9f82a6bba8a702e4bae6a0bc72e2ec236a6035826e8eb02",
+      "prompt": "prompt.md#hud_stage_tick",
+      "generation": "exec-5a05adb4-d01c-4c13-8400-b8939bb79c0c.png",
+      "method": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-28",
+      "reference": {
+        "path": "references/stage-indicators-row-4.png",
+        "sha256": "a6cc2e3a89965681c700cbb354d42923518e63cc46825d93989789d72ddea58a",
+        "baseline": "docs/ui/baseline/kit/indicators.webp",
+        "box": [
+          5,
+          581,
+          1017,
+          691
+        ],
+        "region": "row_indicators",
+        "row": 4
+      },
+      "crop": [
+        494,
+        289,
+        758,
+        965
+      ],
+      "game_files": [
+        "ui/icons/hud_stage_tick_1x.png",
+        "ui/icons/hud_stage_tick_2x.png"
+      ],
+      "material_reference": {
+        "path": "references/stage-battle-material.png",
+        "sha256": "1805abe94a54afe4c954d8d308de23b90c0488b0d60924cea5d4171ec2644db7",
+        "baseline": "docs/ui/baseline/screens/battle-path.webp",
+        "box": [
+          340,
+          133,
+          663,
+          246
+        ],
+        "scale": 3
+      }
+    },
+    "hud_stage_wall": {
+      "path": "sources/hud_stage_wall.png",
+      "sha256": "cb27f02fe63cebec27e65544ac624804c828de393e9a1d2f3368727470204620",
+      "prompt": "prompt.md#hud_stage_wall",
+      "generation": "exec-d61c49e9-5bd2-48df-8576-c828713e527c.png",
+      "method": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-28",
+      "reference": {
+        "path": "references/stage-indicators-row-4.png",
+        "sha256": "a6cc2e3a89965681c700cbb354d42923518e63cc46825d93989789d72ddea58a",
+        "baseline": "docs/ui/baseline/kit/indicators.webp",
+        "box": [
+          5,
+          581,
+          1017,
+          691
+        ],
+        "region": "row_indicators",
+        "row": 4
+      },
+      "crop": [
+        384,
+        34,
+        871,
+        1194
+      ],
+      "game_files": [
+        "ui/icons/hud_stage_wall_1x.png",
+        "ui/icons/hud_stage_wall_2x.png"
+      ]
+    }
+  },
+  "baseline_crops": {
+    "stage_row": {
+      "baseline": "docs/ui/baseline/kit/indicators.webp",
+      "sha256": "509333a7f9955bc25a5f4df0f43ef7694c9dd2f10f5b74bbf8ec9da87238ed2a",
+      "region": "stage_plate/row_indicators",
+      "crop_xyxy": {
+        "skull": [614, 599, 669, 662],
+        "bronze_left": [489, 589, 529, 671],
+        "bronze_center": [596, 589, 610, 671],
+        "bronze_right": [670, 589, 692, 671],
+        "track_cross": [348, 616, 369, 645],
+        "track_link": [342, 616, 347, 645]
+      },
+      "prompt": "prompt.md#вырезки-ряда-4",
+      "method": "Кадрирование, маска контура и сборка атласа из существующего растра"
+    }
+  },
+  "files": {
+    "ui/icons/stage_skull.png": "d5d138ddc32a1b2701c377b4026ff875449630d03a42f30d4e88db9db43388bb",
+    "ui/materials/stage_bronze.png": "5d11ef50a0174b627abcb430e731ae75155cef5397391d593ef9061bcf49bf79",
+    "ui/materials/stage_track.png": "a2ceac00b02d84f0aeec28797e2dc32aa2514c2b269d44dd6057a39a8962b28e",
+    "ui/icons/hud_modes_1x.png": "5226c1ed39db4901ccd881cb4b9e99ee84147259f26be32542a25b664757ddfa",
+    "ui/icons/hud_modes_2x.png": "e2e9f925479a5adae71c5c460a7b7579cabc8619d23523369d843e935ed259ea",
+    "ui/icons/hud_chat_1x.png": "c54f0db07d225143426b49b4027875d046790631267011a7734b6bd0a04d0cc8",
+    "ui/icons/hud_chat_2x.png": "4581591e482d344fc48204d757c235bd98524910578a983c079fc4f96616aff4",
+    "ui/icons/hud_skill_seal_1x.png": "ff444a596b8886482407ee08971fd3922cf1a973229a968bbe2021bee81ba4aa",
+    "ui/icons/hud_skill_seal_2x.png": "754145f89bea08667c877a476ba6a329a66d0a371c1766d06b250fe3bc74b4c2",
+    "ui/icons/hud_limit_1x.png": "830f2f4b0675f3870fc241a0c504bd3dbf85e6cecd211669f80dee6b299e69cc",
+    "ui/icons/hud_limit_2x.png": "a9cc82f1ae778a302360539b281c35030d01c33c7017950d654f80176b05420c",
+    "ui/icons/hud_beginner_quests_1x.png": "1ad360b57c6f60c9ce4bfec5308e029f6fad26044b75d7a515b6308904944e4b",
+    "ui/icons/hud_beginner_quests_2x.png": "7bb33286cc6297d2e4b0b0e82fa5f3b593ec9550d07fce262fc74b1692c977da",
+    "ui/icons/hud_quests_1x.png": "e5c8a4ba1a9b24929fc459282b1713c3001ad8bdcbf675d4f1d426553cc203b4",
+    "ui/icons/hud_quests_2x.png": "411d38d276e0b2771c0770bd90bc9b89797de73f9f53df263e6edb1ea0b57a2f",
+    "ui/icons/hud_daily_boss_1x.png": "f9f1c640990cc656f47939b3dc2a45f79bf613dca0c6a6b712075b35b89c5402",
+    "ui/icons/hud_daily_boss_2x.png": "ba66d889b7142ac863d406025c7f0e3c170b145d0b5e62cf3ad8aada494bf164",
+    "ui/icons/hud_boost_1x.png": "c88e74b14b3ac2d902533fd93feba318ac5973b3f5a709d4b77a3c1b2cf20721",
+    "ui/icons/hud_boost_2x.png": "4e3aaf5669597b57afe7b11f9138ce892a794cbc2d193f245090b4b0e879da40",
+    "ui/icons/hud_map_1x.png": "e47324e8e5822819122695b331c977fd172f8215b7bcd6b2de9781ba871cfa3b",
+    "ui/icons/hud_map_2x.png": "715ee1f98fd8eb643c9e7af4d320f813102bb86d44856eb02b1fdcf62c0de574",
+    "ui/icons/hud_back_1x.png": "b9dfcfeca3bd3d7edc1f079a8821d2c98238c229fd214522e79626ed7c659bbb",
+    "ui/icons/hud_back_2x.png": "b10feaa013fe95336d2e1d9f1473af8ec5810a2e2bbdd884387bd6634a3b36b5",
+    "ui/icons/hud_close_1x.png": "fe0cf853bb09fb31a8db67e68e510b2d7bab29822ac3fa08aba26b105057667d",
+    "ui/icons/hud_close_2x.png": "4bdc21d200c2493aa0ce6c38b601c11abf868aff21e9c1288ca6c6f89a1ef3b4",
+    "ui/icons/hud_scroll_1x.png": "64075824f9327e45c467d8c547e21f4387704ea3fe99b6c77da55ff7db27d1c3",
+    "ui/icons/hud_scroll_2x.png": "397a25dc2c0ad84b435c0300078f3e90e6303fd8956808d315c77075467ab9c3",
+    "ui/icons/hud_shell_1x.png": "585b65307f7685e42f39284fa56ffe0b783ab0180612ad4c61d00723f69e02fb",
+    "ui/icons/hud_shell_2x.png": "6db66b9272e084a2ebd64fd1467c0b08a1abae38cdbbf991f71db4e3da2da571",
+    "ui/icons/hud_lock_1x.png": "31694fdd369c27965f353ecaad1942d812b0c5ff24cfbf7406f20e46ced05bea",
+    "ui/icons/hud_lock_2x.png": "90314908f45d5d447a67a038e52f315eed727074dd4d692173ec033bcaabbb13",
+    "ui/icons/hud_new_1x.png": "e8192bd534d0527974dc373a394d2a54dcd0e5b267ebc972cfa60bb1a0fa44ca",
+    "ui/icons/hud_new_2x.png": "930bd2fbc0a6979ae5406fd72f8d57aa0105aa10626d96cf25e27d3ec3bee466",
+    "ui/icons/hud_counter_1x.png": "39e98ce9705f2cceb17b2e14d8a1715d6601cee77ac929d970d69c193d992c1e",
+    "ui/icons/hud_counter_2x.png": "e25808e17032292e8d56d846b5470829291138fb5ecae2ebedceefc80707ab63",
+    "ui/icons/hud_warning_1x.png": "5491346d59b3c91bdd12c3ec8eed814aeaaea51e2a825dcd30392458739f4cc3",
+    "ui/icons/hud_warning_2x.png": "56e8d2a24993a2c20c33952693afd304d941d9ad3f0d6fdec5b26c8dc9914801",
+    "ui/icons/hud_counter_blank_2x.png": "8a86fc0d1ea8eebf7cc3cb3686fa71160d08fa53d006df1635130210e841eefc",
+    "ui/icons/hud_stage_play_1x.png": "a97bb98c1934750afdbcf3c273d1c429d2c04d92a6edb797b905ba95429218c5",
+    "ui/icons/hud_stage_play_2x.png": "98fe5cc89b97f5b3de2945856c9888fd929668e48d2881e4d1b88de4b28f96da",
+    "ui/icons/hud_stage_pause_1x.png": "a7ade352dfd626aef9a8e80a6809922a7efcd03bc9e65153f262085bd52801f9",
+    "ui/icons/hud_stage_pause_2x.png": "8e75ddc84f735994d0067ae83f1ad90c9bdcfdc047cb4db8cd22ee4f1dabcb05",
+    "ui/icons/hud_stage_tick_1x.png": "7837a42ee51f5f190e0339ff50a7e8b6166f5873f3ed1537adfb5756bf590325",
+    "ui/icons/hud_stage_tick_2x.png": "2506c9c96431c8200cd3c1e701d39c0577963c6f54c9555a872b348a8e9502c9",
+    "ui/icons/hud_stage_wall_1x.png": "f896775fa33a6dbf79b7a4810554c43ca9c8dc3a318af19ec634ead57c3c6d94",
+    "ui/icons/hud_stage_wall_2x.png": "a67bdb9af7f38851004c5b51b7537bb3cb9ffbc670f0bb57ea3605ad403a1953"
+  }
+}

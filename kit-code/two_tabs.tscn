@@ -1,0 +1,24 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://ui/kit/tab_bar_base.tscn" id="1_bar"]
+[ext_resource type="PackedScene" path="res://ui/kit/tab.tscn" id="2_tab"]
+
+[node name="TwoTabs" instance=ExtResource("1_bar")]
+custom_minimum_size = Vector2(0, 88)
+
+[node name="Row" parent="." index="0"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="First" parent="Row" instance=ExtResource("2_tab")]
+custom_minimum_size = Vector2(0, 88)
+layout_mode = 2
+icon_texture = null
+state = &"selected"
+
+[node name="Second" parent="Row" instance=ExtResource("2_tab")]
+custom_minimum_size = Vector2(0, 88)
+layout_mode = 2
+icon_texture = null

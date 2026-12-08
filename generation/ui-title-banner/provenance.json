@@ -1,0 +1,18 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-29",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/screens/return.webp"
+  ],
+  "sources": {
+    "title_banner": {
+      "path": "sources/title_banner.webp",
+      "sha256": "ed57b0571b7d5aae580ce697d1512dd7015807f06c756a6de9096133348311e4"
+    }
+  },
+  "files": {
+    "ui/materials/title_banner_2x.png": "a69f0410b1f4e256021f8c932d804e63eb3f2624a8bba58df854267c9e2e575e"
+  }
+}

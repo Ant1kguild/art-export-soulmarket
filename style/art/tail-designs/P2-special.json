@@ -1,0 +1,207 @@
+[
+  {
+    "id": "herald.dim_herald",
+    "model": "dim-herald",
+    "name_ru": "Тусклый вестник",
+    "zone": "dry_ford",
+    "body_plan": "floating",
+    "aspect": 1.0,
+    "body": "Медленный полупрозрачный узел дымной эссенции в форме капли с мутной серо-белой кожей, как старое стекло, и плотным ядром внутри. Размером с торс человека.",
+    "face": "Два круглых пустых глаза, светящихся изнутри, под ними маленький обвисший рот-щель.",
+    "limbs": "Бахрома из 8–10 длинных свисающих светящихся нитей-волокон под телом; две нити длиннее и работают как руки.",
+    "silhouette_feature": "Занавес свисающих нитей слева и справа от тела, больше 10 % силуэта.",
+    "not_this": [
+      "медуза",
+      "призрак в простыне"
+    ],
+    "palette": [
+      "тёмный дымный серый #4A4843",
+      "пепельный серый #7A786F",
+      "охристый край #B07F3A"
+    ],
+    "accent": {
+      "hex": "#E9F2F0",
+      "where": "ядро и глаза, холодное бело-зелёное свечение",
+      "accent_min_area": 0.04,
+      "glow": true
+    },
+    "pose": "Парит боком, нити свисают и чуть колышутся, глаза смотрят на героя.",
+    "distinct_from": "От Шелестящего вестника: нет крыльев, органы — нити. От Колючего вестника: нет шипов, форма мягкая. От Тягучего вестника: не капля с хвостом, а узел с бахромой нитей. Единственный вид с занавесом нитей.",
+    "distinct_positive": "Тело — мягкий узел с занавесом свисающих светящихся нитей; единственный холодный бело-зелёный свет на дымчатом сером теле.",
+    "art_brief_en": "essence creature: a dim half-translucent teardrop knot of smoky essence with two hollow glowing eyes, a slack mouth slit and a curtain of long drooping luminous threads; dark smoke grey and ochre edges, cold white-teal glow #E9F2F0 in eyes and core",
+    "kind": "special",
+    "race": "herald",
+    "size_class": "herald"
+  },
+  {
+    "id": "herald.rustling_herald",
+    "model": "rustling-herald",
+    "name_ru": "Шелестящий вестник",
+    "zone": "silent_fields",
+    "body_plan": "winged",
+    "aspect": 1.2,
+    "body": "Худое сутулое облако сухой эссенции вокруг бледного ядра, в центре смутно человекоподобное.",
+    "face": "Узкое бледное овальное лицо с двумя яркими глазами-щелями и тонким ртом.",
+    "limbs": "Два больших крыла-пучка из завитых сухих листьев за спиной, тонкие руки-веточки и тянущиеся клочья.",
+    "silhouette_feature": "Два крыла-пучка из листьев в стороны, больше 25 % силуэта.",
+    "not_this": [
+      "птица",
+      "мотылёк"
+    ],
+    "palette": [
+      "соломенное золото #A8903C",
+      "холодный сланцевый серый #5F6B70",
+      "сухая кость #B5AD8C"
+    ],
+    "accent": {
+      "hex": "#F4FBFF",
+      "where": "ядро и глаза, холодное бело-голубое свечение",
+      "accent_min_area": 0.04,
+      "glow": true
+    },
+    "pose": "Сутулится, крылья-листья раскинуты, руки-веточки тянутся вперёд.",
+    "distinct_from": "От Тусклого вестника: крылья из листьев вместо свисающих нитей. От Колючего вестника: листья мягкие и завитые, нет кристальных шипов. От Дремотного вестника: нет маски и круглого тела, фигура сутулая и вытянутая.",
+    "distinct_positive": "Сутулая фигура с двумя большими крыльями из сухих завитых листьев и тонкими руками-веточками; холодное свечение ядра.",
+    "art_brief_en": "essence creature: a lean hunched cloud of dry wind-blown essence with two big wings of curled dry leaves, thin twig arms, a pale oval face with slit eyes; straw gold and cold slate haze, cold white-blue glow #F4FBFF in eyes and core",
+    "kind": "special",
+    "race": "herald",
+    "size_class": "herald"
+  },
+  {
+    "id": "herald.thorned_herald",
+    "model": "thorned-herald",
+    "name_ru": "Колючий вестник",
+    "zone": "white_salt_flats",
+    "body_plan": "hunched",
+    "aspect": 1.0,
+    "body": "Плотный узловатый пучок эссенции, стоит прямо, вдоль спины кристаллический гребень; тело тёмное и матовое, светится только акцент.",
+    "face": "Маленькое плоское лицо между шипов, два узких ярких глаза и зазубренная щель рта.",
+    "limbs": "10–14 длинных острых кристальных шипов, расходящихся от тела; две толстые руки-шипа выставлены вперёд.",
+    "silhouette_feature": "Веер самых длинных шипов сверху и сзади, как корона, больше 15 % силуэта.",
+    "not_this": [
+      "морской ёж",
+      "кактус"
+    ],
+    "palette": [
+      "пыльный серо-соляной #8C857C",
+      "пыльная роза #A9737D",
+      "тёмное старое золото #6A5A38"
+    ],
+    "accent": {
+      "hex": "#FFD24A",
+      "where": "глаза и ядро, видное сквозь кристалл, тёплое золотое свечение",
+      "accent_min_area": 0.04,
+      "glow": true
+    },
+    "pose": "Стоит прямо, шипы встопорщены, руки-шипы выставлены вперёд.",
+    "distinct_from": "От Тусклого вестника: твёрдые шипы вместо мягких нитей, другой силуэт и тёплый золотой акцент. От Шелестящего вестника: кристаллы, а не листья, фигура прямая, а не сутулая. От Чёрного вестника: цветная живопись, а не контурная линия.",
+    "distinct_positive": "Прямой узел с веером длинных кристальных шипов-короной и двумя шипами-руками; единственное тёплое золотое свечение на бело-розовом теле.",
+    "art_brief_en": "essence creature: an upright knotted bundle of essence with a fan of long crystal thorns like a crown, two thorn arms, a small flat face with narrow eyes; dusky grey-rose crystal, warm gold glow #FFD24A in eyes and core",
+    "kind": "special",
+    "race": "herald",
+    "size_class": "herald"
+  },
+  {
+    "id": "herald.sluggish_herald",
+    "model": "sluggish-herald",
+    "name_ru": "Тягучий вестник",
+    "zone": "ringwood",
+    "body_plan": "crawler",
+    "aspect": 1.2,
+    "body": "Густая вязкая капля светящейся смолистой эссенции, тяжёлая внизу, провисающая на один бок.",
+    "face": "Два тяжёлых полузакрытых глаза высоко на капле и широкий низкий рот.",
+    "limbs": "Длинный толстый хвост из стекающей эссенции тянется сзади вправо; две короткие толстые ложноножки-руки.",
+    "silhouette_feature": "Волочащийся хвост, больше 15 % силуэта.",
+    "not_this": [
+      "слизень",
+      "безликая слизь"
+    ],
+    "palette": [
+      "глубокий зелёный #2F5A3A",
+      "тёмный мох #3C4A2E",
+      "смолистый коричневый #6E4F2A"
+    ],
+    "accent": {
+      "hex": "#FFB347",
+      "where": "глаза и ядро, яркий янтарь",
+      "accent_min_area": 0.04,
+      "glow": true
+    },
+    "pose": "Оседает на один бок, хвост волочится, ложноножки опираются о воздух.",
+    "distinct_from": "От Тусклого вестника: тяжёлая густая масса с хвостом, а не лёгкие нити. От Дремотного вестника: вязкая капля с хвостом, нет маски и тумана. От Колючего вестника: гладкая, без шипов.",
+    "distinct_positive": "Тяжёлая провисающая капля смолы с длинным волочащимся хвостом и короткими ложноножками; тёплый янтарный свет в глазах.",
+    "art_brief_en": "essence creature: a heavy viscous droplet of resin-like essence sagging to one side with a long dragging tail, heavy half-closed eyes and a wide mouth; deep green and resin brown, bright amber glow #FFB347 in eyes and core",
+    "kind": "special",
+    "race": "herald",
+    "size_class": "herald"
+  },
+  {
+    "id": "herald.drowsy_herald",
+    "model": "drowsy-herald",
+    "name_ru": "Дремотный вестник",
+    "zone": "lower_veins",
+    "body_plan": "floating",
+    "aspect": 1.0,
+    "body": "Мягкий дрейфующий шар фиолетово-белого тумана, круглый и спокойный.",
+    "face": "Бледное гладкое лицо-маска на передней части шара: закрытые тяжёлые глаза-веки со сонным светящимся полумесяцем между ними и крошечный вялый рот.",
+    "limbs": "Две длинные медленные тянущиеся руки из тумана с загнутыми пальцами и клочковатый хвост.",
+    "silhouette_feature": "Крупная маска и завитые туманные руки, больше 20 % силуэта.",
+    "not_this": [
+      "призрак в простыне",
+      "воздушный шарик"
+    ],
+    "palette": [
+      "глубокий фиолетовый #5E4F8A",
+      "сине-серый #4D5575",
+      "туманный серый #6F7488"
+    ],
+    "accent": {
+      "hex": "#F6F2FF",
+      "where": "сонный полумесяц под веками и ядро, светящийся лавандово-белый",
+      "accent_min_area": 0.04,
+      "glow": true
+    },
+    "pose": "Парит, чуть склонившись, длинные руки тянутся к герою.",
+    "distinct_from": "От Тусклого вестника: плотный круглый шар с лицом-маской, а не нити. От Тягучего вестника: туманный шар, нет хвоста-капли. От Шелестящего вестника: нет крыльев, фигура круглая и спокойная.",
+    "distinct_positive": "Круглый туманный шар с большой бледной маской спящего лица и длинными завитыми руками; лавандовый свет сонного полумесяца.",
+    "art_brief_en": "essence creature: a soft drifting cloud of violet mist with a large pale sleeping face, closed heavy eyelids with a crescent glow, long curling mist arms; deep violet and slate blue, lavender glow #F6F2FF",
+    "kind": "special",
+    "race": "herald",
+    "size_class": "herald",
+    "old_art_brief": "soft drifting orb with a sleepy glow; pale violet and bluish white"
+  },
+  {
+    "id": "herald.black_herald",
+    "model": "black-herald",
+    "name_ru": "Чёрный вестник",
+    "zone": "void_edge",
+    "body_plan": "hunched",
+    "aspect": 1.0,
+    "body": "Тёмный граненый узел эссенции с жёстким шипастым контуром, тяжёлый посередине, будто вырезан из фона. Заливка плоская #0D0D12, только светлая линия #E8E4FF.",
+    "face": "Две узкие глаза-прорези, вырезанные в контуре, и зазубренный рот-щель.",
+    "limbs": "Четыре угловатых шпоры и две руки-клинка.",
+    "silhouette_feature": "Веер шпор сверху и по бокам, больше 15 % силуэта.",
+    "not_this": [
+      "тень с мягким дымом",
+      "мультяшный чёрный контур"
+    ],
+    "palette": [
+      "чёрная заливка #0D0D12",
+      "край пустоты #5B4B8A",
+      "тёмный графит #2A2A35"
+    ],
+    "accent": {
+      "hex": "#E8E4FF",
+      "where": "сплошная светлая линия контура и прорези глаз",
+      "accent_min_area": 0.04,
+      "glow": false
+    },
+    "pose": "Парит, шпоры раскинуты, руки-клинки опущены вперёд.",
+    "distinct_from": "От Колючего вестника: плоский чёрный силуэт с линией, а не цветная живопись. От Тусклого вестника: жёсткий контур и шпоры, нет нитей и мягкости. От Шелестящего вестника: нет листьев, форма граненая.",
+    "distinct_positive": "Плоский чёрный граненый силуэт, нарисованный одной сплошной светлой линией, со шпорами и руками-клинками; глаза — прорези в контуре.",
+    "art_brief_en": "void creature: a dark faceted knot of essence cut out of the background, flat black fill #0D0D12 drawn only by a continuous pale line #E8E4FF, with slit eyes, spurs and blade arms",
+    "kind": "special",
+    "race": "herald",
+    "size_class": "herald"
+  }
+]

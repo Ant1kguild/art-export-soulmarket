@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/kit/progress_line_sheet.gd" id="2_script"]
+
+[node name="ProgressLineSheet" type="Control"]
+offset_right = 780.0
+offset_bottom = 780.0
+mouse_filter = 2
+theme = ExtResource("1_theme")
+script = ExtResource("2_script")

@@ -1,0 +1,38 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-12-06",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/prompts/brief-icons.md"
+  ],
+  "inputs": [
+    "assets/images/chest-painted/sources/chest.png",
+    "assets/images/ui-icons-core/sources/tab_inventory.png",
+    "assets/images/ui-consumables/sources/consumable_rune_ward.webp"
+  ],
+  "sources": {
+    "traveler-keys": {
+      "path": "sources/traveler-keys.webp",
+      "generation": "exec-4379ee62-8a70-4acc-88e4-605416b7c333.png",
+      "sha256": "2b2a3130d287e04c2ba93efd20a7ffb5b1ab5138be1538374f8e4e47000cdcfc"
+    },
+    "river-forest": {
+      "path": "sources/river-forest.webp",
+      "generation": "exec-c05cedc0-24fa-4403-8d02-5c36383250ec.png",
+      "sha256": "d7652fa0758dcf476d0a75e3ee54f1c391f6aa5d55ca45bc1d5cbff96cd4563b"
+    }
+  },
+  "files": {
+    "ui/icons/keys/traveler_key_fields_1x.png": "65403d43118a35a051f6f25b154e8760fbb4fc2eede4f9c67c7fb858f0c2656e",
+    "ui/icons/keys/traveler_key_fields_2x.png": "ab214406f779953b2ed23443b280835d3f403f58831bb7bd52937d2089fa1ac2",
+    "ui/icons/keys/traveler_key_forest_1x.png": "ee1bbd45aa493c727f99b2a825ff37d72ad6539bfcc2f09a3b76de1a54ac7250",
+    "ui/icons/keys/traveler_key_forest_2x.png": "c53397ef06751eb4a104efa6c65534b4c78e46a3a3344a41fa83f0aca8283bb7",
+    "ui/icons/keys/traveler_key_highland_1x.png": "879664b9487150d259f262df63e765ef8884cca609465fdb3d16c7ddbc427ca8",
+    "ui/icons/keys/traveler_key_highland_2x.png": "b71d43826c7a15be174582327f13be1066541d6690ec528294c51d390175c0ee",
+    "ui/icons/keys/traveler_key_river_1x.png": "0227fe632c36914cd4ef439b816608525c4ab04fe8e0640f9852ef41e2116f03",
+    "ui/icons/keys/traveler_key_river_2x.png": "509354191cc3019613a24d9128d781e2773eedefdc824e22013c1ba91748dc96",
+    "ui/icons/keys/traveler_key_salt_1x.png": "0020a11bcbd019584f401bc50fcdb44858cc7c81fded3fccaf4cd65f04a22dca",
+    "ui/icons/keys/traveler_key_salt_2x.png": "5637c21fe82023616d1554e9555098f0b9decd90d3f0ec7b3ff20082aacd6620"
+  }
+}

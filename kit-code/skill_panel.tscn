@@ -1,0 +1,40 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://ui/kit/window.tscn" id="window"]
+[ext_resource type="Script" path="res://ui/kit/skill_panel.gd" id="1_panel"]
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="2_theme"]
+[ext_resource type="PackedScene" path="res://ui/kit/skill_seal.tscn" id="4_seal"]
+
+[sub_resource type="StyleBoxEmpty" id="Empty"]
+
+[node name="SkillPanel" type="Control"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_panel")
+
+[node name="Drawer" type="Panel" parent="."]
+offset_left = 24.0
+offset_top = 1040.0
+offset_right = 756.0
+offset_bottom = 1472.0
+theme_override_styles/panel = SubResource("Empty")
+
+[node name="Window" parent="Drawer" instance=ExtResource("window")]
+layout_mode = 1
+focus_on_open = false
+full_screen = true
+show_header = true
+show_standard_actions = false
+
+[node name="Content" type="Control" parent="Drawer/Window"]
+layout_mode = 0
+mouse_filter = 2
+
+[node name="Grid" type="Control" parent="Drawer"]
+mouse_filter = 2
+
+[node name="SkillSeal" parent="." instance=ExtResource("4_seal")]
+visible = false
+

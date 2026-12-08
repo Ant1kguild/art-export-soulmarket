@@ -1,0 +1,26 @@
+{
+  "model": "OpenAI gpt-image (встроенная генерация изображений через Codex CLI; версию модели инструмент не сообщает)",
+  "date": "2026-12-06",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "game/assets/ui/icons/stage_skull.png",
+    "game/assets/ui/icons/currency_gold_2x.png"
+  ],
+  "sources": {
+    "boss_skull": {
+      "path": "sources/boss_skull.webp",
+      "sha256": "2e3933cd6e901ab26a41fe5c342031962747a4ded95d12b3b91bb9c0448d1a6a",
+      "job": "boss_skull"
+    }
+  },
+  "processing": "Лист 3072×1024 делится на три медальона 1024×1024, каждый обрезается по контуру и уменьшается Lanczos до 72×72 (@2x, 36 pt) и 36×36 (@1x). Состояния: `whole` — целый (прогноз «Отряд слабее»), `cracked` — тонкая трещина («Силы почти равны»), `split` — глубокая трещина с охряным светом («Отряд сильнее», «расколот» в офлайн-награде).",
+  "files": {
+    "ui/icons/boss_skull_whole_1x.png": "89fc5ef6e3b0be5a7f2488f20beafe8f9ef1712ec19eb2bf2f40c49cfb621f08",
+    "ui/icons/boss_skull_whole_2x.png": "8f9f3e82521ecb878a72cd9a58e96bfb5fae6ce1f71423c10571604c33e16032",
+    "ui/icons/boss_skull_cracked_1x.png": "aea05b5f9a10b8c6898c61ed6bd0ef9c81e110dde8f910202efa382563402db2",
+    "ui/icons/boss_skull_cracked_2x.png": "fbf0739fe419bf914f417b3c11622b414d8b0eac324eed747c4b42a580115717",
+    "ui/icons/boss_skull_split_1x.png": "473f1862595e27b703093fe3d43bb96c7fcbe45433c437df4049ed723b80266e",
+    "ui/icons/boss_skull_split_2x.png": "f55bb8c5af067d96cfcebf36e185f8f33184db579d3879758fce6ce184fc9d2a"
+  }
+}

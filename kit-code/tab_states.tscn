@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/kit/tab_states.gd" id="2_script"]
+[ext_resource type="PackedScene" path="res://ui/kit/tab_bar.tscn" id="3_bar"]
+
+[node name="TabStates" type="Control"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_theme")
+script = ExtResource("2_script")
+
+[node name="Canvas" type="VBoxContainer" parent="."]
+mouse_filter = 2
+
+[node name="Title" type="Label" parent="Canvas"]
+layout_mode = 2
+theme_type_variation = &"TitleSmall"
+text = "Вкладки / Tabs"
+horizontal_alignment = 1
+
+[node name="BarRu" parent="Canvas" instance=ExtResource("3_bar")]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="BarEn" parent="Canvas" instance=ExtResource("3_bar")]
+layout_mode = 2
+size_flags_horizontal = 4
+language = "en"
+
+[node name="StatesTitle" type="Label" parent="Canvas"]
+layout_mode = 2
+theme_type_variation = &"TitleSmall"
+text = "Состояния / States"
+horizontal_alignment = 1
+
+[node name="States" type="GridContainer" parent="Canvas"]
+layout_mode = 2
+mouse_filter = 2
+columns = 3

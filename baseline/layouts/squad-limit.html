@@ -1,0 +1,271 @@
+<title>Отряд и Предел Soulmarked</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Serif:wght@600;700&display=swap">
+<style>
+/* Layout: one column of contexts; each context = phone sketch beside its numbered legend, stacking on phones. */
+:root {
+  --bg: #f3f1ea; --fg: #1d2a2f; --muted: #5b6a6c; --line: #d6d2c4; --panel: #ffffff;
+  --accent: #a8741c; --ok: #4f7f3f;
+  --display: "Noto Serif", Georgia, serif; --body: "Noto Sans", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11191d; --fg: #e9e2cc; --muted: #9aa8a8; --line: #2c3b40; --panel: #172328; --accent: #e0a53a; --ok: #8cbf73; color-scheme: dark } }
+:root[data-theme="dark"] { --bg: #11191d; --fg: #e9e2cc; --muted: #9aa8a8; --line: #2c3b40; --panel: #172328; --accent: #e0a53a; --ok: #8cbf73; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); line-height: 1.5;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 24px 48px; }
+main { max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px; }
+h1, h2 { font-family: var(--display); text-wrap: balance; margin: 0; }
+h1 { font-size: 2rem; }
+h2 { font-size: 1.4rem; }
+p { margin: 0; max-width: 68ch; }
+.lead { display: flex; flex-direction: column; gap: 12px; }
+.muted { color: var(--muted); }
+.ctx { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 28px; align-items: start; border-top: 1px solid var(--line); padding-top: 24px; }
+@media (max-width: 760px) { .ctx { grid-template-columns: minmax(0, 1fr); } }
+.phone { width: 100%; max-width: 340px; aspect-ratio: 390 / 844; }
+.phone svg { width: 100%; height: 100%; display: block; }
+.legend { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.legend ol { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.legend li { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 10px; }
+.num { width: 24px; height: 24px; border-radius: 50%; background: var(--accent); color: #142329; font-weight: 700; font-size: 13px;
+  display: flex; align-items: center; justify-content: center; font-variant-numeric: tabular-nums; }
+.legend b { font-weight: 600; }
+.tag { display: inline-block; font-size: 12px; letter-spacing: .02em; padding: 1px 8px; border-radius: 10px; border: 1px solid var(--line); color: var(--muted); margin-left: 6px; white-space: nowrap; }
+.tag.ctxtag { border-color: var(--accent); color: var(--accent); }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 640px; font-size: 14px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; color: var(--muted); font-size: 13px; letter-spacing: .02em; }
+.gdd { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; }
+.gdd ul { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
+.key { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--muted); }
+.key span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 18px; height: 12px; border-radius: 3px; display: inline-block; }
+</style>
+
+<main>
+  <section class="lead">
+    <h1>Отряд и Предел: что и где</h1>
+    <p>Схемы двух экранов, куда игрок уходит из боя чаще всего: «Отряд» — найм и прокачка героев за золото, «Предел» — возвращение, которое превращает души пути в постоянную силу. Вид — направление В; здесь только расположение, размеры и правила показа.</p>
+    <p class="muted">Правила — GDD 03 (герои), 05 (Предел, души, реликвии), 12 (экраны). Бой не останавливается: открытая вкладка не уменьшает доход (12 К-19).</p>
+    <div class="key">
+      <span><i class="sw" style="background:#2f4348;border:1.5px solid #c9d3cf"></i>кнопка</span>
+      <span><i class="sw" style="background:transparent;border:1.5px dashed #9fb0ae"></i>справка</span>
+      <span><i class="sw" style="background:transparent;border:1.5px dashed #e0a53a"></i>появляется по ситуации</span>
+    </div>
+  </section>
+  <section class="ctx" id="squad"></section>
+  <section class="ctx" id="states"></section>
+  <section class="ctx" id="limit"></section>
+  <section class="ctx" id="confirm"></section>
+  <section class="gdd">
+    <h2>Решения и расхождения с GDD</h2>
+    <ul>
+      <li><b>03 §23:</b> фильтры «Все / В строю / Можно улучшить» заменены одним значком фильтра в шапке — строки сами показывают, что можно улучшить.</li>
+      <li><b>03 §3.4 П1:</b> кнопка шага одна, в шапке, листает ×1 → ×10 → ×25 → ×100 → «До способности» → «Макс». На кнопках строк — только цена.</li>
+      <li>Если корпус кнопки шага шире 100 pt, шапка получает второй ряд. Кнопка сохраняет правый край и высоту корпуса, список остаётся на месте.</li>
+      <li><b>Предложение:</b> удержание кнопки улучшения покупает шаг за шагом, пока хватает золота.</li>
+      <li><b>05 Пр-5:</b> «Предел 100» и «Стена прошлого пути: N» показываются не текстом на панели боя, а меткой на дорожке этапа и на значке Предела.</li>
+      <li><b>05 Вз-4:</b> экран подтверждения — картинка «что уйдёт / что останется» значками, а не списком; цифры — души и сила до и после.</li>
+    </ul>
+  </section>
+</main>
+
+<script>
+const C = { bg: "#1b2a30", scene: "#24363c", line: "#c9d3cf", info: "#9fb0ae", ctx: "#e0a53a", fill: "#2f4348", text: "#e9e2cc", dim: "#7f8f8e", hp: "#c2552b", tab: "#203035" };
+
+function el(name, attrs, text) {
+  const n = document.createElementNS("http://www.w3.org/2000/svg", name);
+  for (const k in attrs) n.setAttribute(k, attrs[k]);
+  if (text !== undefined) n.textContent = text;
+  return n;
+}
+
+// kind: btn | info | ctx ; shape: rect | circle | text
+function draw(svg, items) {
+  svg.appendChild(el("rect", { x: 0, y: 0, width: 390, height: 844, rx: 28, fill: C.bg }));
+  svg.appendChild(el("rect", { x: 0, y: 176, width: 390, height: 556, fill: C.scene }));
+  // enemy silhouette: a low wide stone mass, as in the concept
+  svg.appendChild(el("path", { d: "M80 520 Q90 380 160 360 Q195 330 235 350 Q310 360 315 520 Z", fill: "#3a4f54", stroke: C.dim, "stroke-width": 1.5 }));
+  svg.appendChild(el("text", { x: 195, y: 470, "text-anchor": "middle", fill: C.dim, "font-size": 13, "font-family": "Noto Sans, sans-serif" }, "враг — нажатие = удар"));
+  for (const it of items) {
+    const stroke = it.kind === "ctx" ? C.ctx : it.kind === "info" ? C.info : C.line;
+    const dash = it.kind === "btn" ? "" : "5 4";
+    const fill = it.fill || (it.kind === "btn" ? C.fill : "rgba(20,35,41,0.55)");
+    if (it.shape === "circle") {
+      svg.appendChild(el("circle", { cx: it.x + it.w / 2, cy: it.y + it.h / 2, r: it.w / 2, fill, stroke, "stroke-width": 1.8, "stroke-dasharray": dash }));
+    } else if (it.shape !== "text") {
+      svg.appendChild(el("rect", { x: it.x, y: it.y, width: it.w, height: it.h, rx: it.r ?? 10, fill, stroke, "stroke-width": 1.8, "stroke-dasharray": dash }));
+    }
+    if (it.bar) svg.appendChild(el("rect", { x: it.x + 3, y: it.y + 3, width: (it.w - 6) * it.bar, height: it.h - 6, rx: Math.max(2, (it.r ?? 10) - 3), fill: it.barColor || C.hp }));
+    if (it.label) {
+      const lines = it.label.split("\n");
+      lines.forEach((line, i) => svg.appendChild(el("text", {
+        x: it.x + it.w / 2, y: it.y + it.h / 2 + 5 + (i - (lines.length - 1) / 2) * 15, "text-anchor": "middle",
+        fill: it.color || C.text, "font-size": it.fs || 13, "font-weight": it.bold ? 700 : 600, "font-family": "Noto Sans, sans-serif" }, line)));
+    }
+    if (it.badge) {
+      svg.appendChild(el("circle", { cx: it.x + it.w - 4, cy: it.y + 4, r: 10, fill: "#e5463c" }));
+      svg.appendChild(el("text", { x: it.x + it.w - 4, y: it.y + 8.5, "text-anchor": "middle", fill: "#fff", "font-size": 12, "font-weight": 700, "font-family": "Noto Sans, sans-serif" }, it.badge));
+    }
+    if (it.n) {
+      const cx = it.nx ?? (it.x - 2), cy = it.ny ?? (it.y - 2);
+      svg.appendChild(el("circle", { cx, cy, r: 11, fill: C.ctx, stroke: "#142329", "stroke-width": 2 }));
+      svg.appendChild(el("text", { x: cx, y: cy + 4.5, "text-anchor": "middle", fill: "#142329", "font-size": 12, "font-weight": 700, "font-family": "Noto Sans, sans-serif" }, it.n));
+    }
+  }
+}
+
+const tabs = (active) => ["Отряд", "Реликвии", "Инвентарь", "Гильдия", "Ещё"].map((t, i) => ({
+  kind: "btn", x: 4 + i * 76.4, y: 760, w: 74, h: 76, r: 8, label: "▣\n" + t, fs: 12,
+  fill: i === active ? "#3a4f54" : C.tab, badge: i === 0 ? "2" : i === 4 ? "•" : undefined }));
+
+// The shared top bar is numbered on the first sketch only; the others number what is new there.
+const common = (stage, stageKind, numbered) => [
+  { n: numbered && 1, kind: "info", x: 16, y: 32, w: 112, h: 40, label: "◎ 12.4K" },
+  { n: numbered && 2, kind: "info", x: 136, y: 32, w: 96, h: 40, label: "❂ 340" },
+  { n: numbered && 3, kind: "btn", x: 240, y: 32, w: 134, h: 40, label: "◆ 25   ＋" },
+  { n: numbered && 4, kind: stageKind || "btn", x: 105, y: 80, w: 180, h: 36, label: stage },
+];
+
+
+const row = (y, o) => [
+  { kind: "btn", x: 12, y, w: 366, h: 64, r: 10, fill: o.fill || "rgba(20,35,41,0.92)" },
+  { kind: o.portraitKind || "info", x: 20, y: y + 6, w: 52, h: 52, r: 8, label: o.face || "◉", fill: o.frame || "#3a4f54", n: o.np, nx: 18, ny: y + 4 },
+  ...(o.elem ? [{ kind: "info", shape: "circle", x: 58, y: y + 40, w: 18, h: 18, label: "", fill: o.elem }] : []),
+  { kind: "info", shape: "text", x: 80, y: y + 8, w: 170, h: 20, label: o.name, color: o.dim ? "#7f8f8e" : "#e9e2cc", fs: 13 },
+  { kind: "info", shape: "text", x: 80, y: y + 34, w: 170, h: 20, label: o.sub, color: o.subColor || "#9fb0ae", fs: 11, n: o.ns, nx: 84, ny: y + 44 },
+  ...(o.pips !== undefined ? [{ kind: "info", x: 84, y: y + 54, w: 150, h: 4, r: 2, bar: o.pips, barColor: "#e0a53a", n: o.npp, nx: 238, ny: y + 56 }] : []),
+  { kind: o.btnKind || "btn", x: 262, y: y + 10, w: 108, h: 44, r: 10, label: o.btn, fill: o.btnFill || "#5a4520", color: o.btnColor, fs: 12, n: o.nb, nx: 368, ny: y + 10 },
+];
+// d — сдвиг панели вниз, h — её высота: панель кончается у вкладок (разбор UI 29.11.2026).
+const panelTop = (n, d = 48, h = 476) => [
+  { kind: "info", x: 16, y: 32, w: 112, h: 40, label: "◎ 12.4K" },
+  { kind: "btn", x: 240, y: 32, w: 134, h: 40, label: "◆ 25   ＋" },
+  { kind: "info", x: 105, y: 80, w: 180, h: 36, label: "124 ▸  ▪▪▪◆☠" },
+  { kind: "info", x: 40, y: 124, w: 310, h: 24, r: 6, bar: 0.65, label: "8.40M" },
+  { kind: "btn", x: 0, y: 236 + d, w: 390, h, r: 18, fill: "rgba(20,35,41,0.97)" },
+  { kind: "info", shape: "text", x: 16, y: 250 + d, w: 100, h: 24, label: "Отряд", fs: 16, bold: true, n: n && 1, nx: 20, ny: 250 + d },
+  { kind: "info", x: 112, y: 248 + d, w: 112, h: 30, r: 15, label: "⚔ 1.23B", fs: 12, n: n && 2, nx: 110, ny: 246 + d },
+  { kind: "btn", shape: "circle", x: 232, y: 246 + d, w: 34, h: 34, label: "⚲", n: n && 3, nx: 230, ny: 244 + d },
+  { kind: "btn", x: 274, y: 246 + d, w: 100, h: 34, r: 17, label: "⟳ ×10", fill: "#2f4348", color: "#e0a53a", n: n && 4, nx: 272, ny: 244 + d },
+];
+const ctxs = {
+  squad: {
+    title: "1. Отряд — середина пути",
+    text: "Вкладка открывается снизу на 60% экрана: враг и здоровье видны, бой идёт. Главное действие — улучшить героя: кнопка с ценой под большим пальцем справа.",
+    items: [
+      ...panelTop(true),
+      ...row(340, { face: "✋", name: "Меченый · 312", sub: "✋ 45.6M  → +1.1M", pips: 0.6, btn: "⇧ 4.80K", np: 5, ns: 6, npp: 7, nb: 8 }),
+      ...row(410, { name: "Варен · 45", sub: "⚔ 120K  → +9.4K", frame: "#4a3a6e", elem: "#f47a20", pips: 0.8, btn: "⇧ 1.25K" }),
+      ...row(480, { name: "Тала · 30", sub: "⚔ 41K  → +3.2K", frame: "#2f4f7a", elem: "#7cc6ee", pips: 0.2, btn: "⇧ 860", }),
+      ...row(550, { name: "Ойра · 24", sub: "⚔ 18K  → +1.6K · ✦ 1 ур.", frame: "#34553a", elem: "#b8b2a3", pips: 0.95, btn: "✦ 2.10K", btnFill: "#6a5020" }),
+      ...row(620, { name: "Брен · 12", sub: "⚔ 6.4K  → +520", frame: "#3a4f54", pips: 0.1, btn: "⇧ 3.40K", btnFill: "#2f4348", btnColor: "#7f8f8e" }),
+      ...row(690, { face: "?", name: "Следующий герой", sub: "◎ 12.4K / 18.0K", dim: true, pips: 0.69, btn: "Нанять\n◎ 18.0K", btnFill: "#2f4348", btnColor: "#7f8f8e", btnKind: "ctx", nb: 9 }),
+      ...tabs(0),
+    ],
+    legend: [
+      ["Шапка", "всегда", "Заголовок вкладки; панель перекрывает только низ сцены."],
+      ["Урон отряда", "всегда", "Сумма урона в секунду всех героев в строю. Нажатие — разбор по героям."],
+      ["Фильтр", "по нажатию", "Все, в строю, можно улучшить, ранены. По умолчанию — все."],
+      ["Шаг покупки", "всегда", "Одна кнопка листает ×1 → ×10 → ×25 → ×100 → «до способности» → «макс». Цены на всех строках пересчитываются сразу."],
+      ["Меченый", "первая строка", "Особая строка: уровень метки, удар касания вместо урона отряда, 7 способностей, предел 15 000."],
+      ["Сила и прибавка", "всегда", "Текущий урон и сколько добавит покупка — игрок видит, что выгоднее."],
+      ["До способности", "всегда", "Тонкая полоса до следующего порога (10, 25, 50, 75, 100, 125). Когда порог близко, кнопка показывает ✦ — следующая покупка откроет способность."],
+      ["Кнопка улучшения", "всегда", "Цена шага. Хватает золота — охра; не хватает — серый камень без охры, цена видна. Удержание — покупать подряд (предложение)."],
+      ["Следующий герой", "золото ≥ 10% цены", "Силуэт и полоса накопления; «Нанять» загорается, когда хватает (03 Н1)."],
+    ],
+  },
+  states: {
+    title: "2. Отряд — после возвращения и особые состояния",
+    text: "После возвращения уровни обнуляются, герои ждут нового найма за золото. Раненые и занятые герои видны, но урона не дают.",
+    items: [
+      ...panelTop(false),
+      ...row(340, { face: "✋", name: "Меченый · 1", sub: "✋ 8  → +2", pips: 0.0, btn: "⇧ 10" }),
+      ...row(410, { name: "Варен", sub: "ждёт найма", subColor: "#e0a53a", frame: "#4a3a6e", elem: "#f47a20", btn: "Нанять 50", np: 1, nb: 2 }),
+      ...row(480, { name: "Тала · 30", sub: "ранен · 6 ч", subColor: "#e5463c", frame: "#2f4f7a", elem: "#7cc6ee", btn: "✚ 8 ◆", btnFill: "#2f4348", btnKind: "ctx", ns: 3, nb: 4 }),
+      ...row(550, { name: "Ойра · 24", sub: "в шахте · 2 ч", subColor: "#9fb0ae", frame: "#34553a", elem: "#b8b2a3", btn: "⛏ 2:04", btnFill: "#2f4348", btnColor: "#9fb0ae", btnKind: "info", ns: 5 }),
+      ...row(620, { name: "Сорр", sub: "собирается · 34 / 50", frame: "#3a4f54", pips: 0.68, btn: "◇ осколки", btnFill: "#2f4348", btnColor: "#9fb0ae", btnKind: "info", ns: 6 }),
+      ...tabs(0),
+    ],
+    legend: [
+      ["Ждёт найма", "после возвращения", "Герой остался с рангом, печатями и звёздами, но уровень 0: нанимается заново за золото по своей цене (03 Н5)."],
+      ["Нанять", "ждёт найма", "Кнопка найма вместо улучшения; цена найма не растёт от возвращений."],
+      ["Ранен", "после проигрыша босса", "Срок до возвращения в строй; урона нет."],
+      ["Вылечить", "ранен", "Лечение за кристаллы по оставшимся часам (03 Д4)."],
+      ["Занят", "шахта, экспедиция, пост", "Значок места и остаток срока; урона нет."],
+      ["Собирается", "есть осколки", "Полоса осколков до сборки героя; нажатие — карточка с источниками."],
+    ],
+  },
+  limit: {
+    title: "3. Предел на экране боя",
+    text: "С этапа 100 враги несут души. Игрок должен видеть, сколько душ набрал путь и когда возвращаться выгодно — не открывая меню.",
+    items: [
+      { kind: "info", x: 16, y: 32, w: 112, h: 40, label: "◎ 4.20B" },
+      { n: 1, kind: "info", x: 136, y: 32, w: 96, h: 40, label: "❂ 340 +28", fs: 12 },
+      { kind: "btn", x: 240, y: 32, w: 134, h: 40, label: "◆ 25   ＋" },
+      { n: 2, kind: "info", x: 105, y: 80, w: 180, h: 36, label: "148 ▸ ▪▪◆☠ ┃150", fs: 12, nx: 103, ny: 78 },
+      { kind: "info", x: 40, y: 124, w: 310, h: 24, r: 6, bar: 0.9, label: "52.0B" },
+      { kind: "info", x: 110, y: 160, w: 170, h: 28, r: 14, label: "⚔ 9.10B   ✋ 310M", fs: 12 },
+      { kind: "btn", shape: "circle", x: 326, y: 200, w: 48, h: 48, label: "☰" },
+      { n: 3, kind: "ctx", shape: "circle", x: 322, y: 256, w: 56, h: 56, label: "⛰", badge: "!", nx: 320, ny: 254 },
+      { n: 4, kind: "ctx", x: 64, y: 610, w: 262, h: 48, r: 24, label: "Стена · вернуться: +28 ❂ → сила ×3.8", fs: 11, fill: "#2a3a40", nx: 62, ny: 608 },
+      { kind: "btn", shape: "circle", x: 16, y: 672, w: 56, h: 56, label: "💬", badge: "5" },
+      { kind: "btn", shape: "circle", x: 318, y: 672, w: 56, h: 56, label: "✦", badge: "2" },
+      ...tabs(-1),
+    ],
+    legend: [
+      ["Души", "с этапа 100", "Сохранённые и, мельче, души этого пути (+28). Нажатие — перенос душ за 12 кристаллов без возвращения (05 §5)."],
+      ["Стена прошлого пути", "после первого возвращения", "Отметка на дорожке этапа: где остановился прошлый путь. До первого возвращения — отметка «Предел 100»."],
+      ["Предел", "с этапа 100", "Значок режима загорается, когда возвращение открыто и выгодно. Нажатие — экран подтверждения."],
+      ["Подсказка у стены", "после двух провалов босса", "Сколько душ принесёт возвращение и во сколько раз вырастет сила. Нажатие — экран подтверждения."],
+    ],
+  },
+  confirm: {
+    title: "4. Возвращение — подтверждение",
+    text: "Окно на весь экран: главное решение игры. Сверху картинка брода с душами пути: медальон и крупное число справа, как чаша и +28 на эталоне. Затем цифры выгоды, значками — что уйдёт и что останется; две кнопки внизу под большим пальцем. Зоны пересчитаны по пропорциям эталона return.webp 29.11.2026.",
+    items: [
+      { kind: "btn", x: 0, y: 0, w: 390, h: 844, r: 28, fill: "rgba(20,35,41,0.97)" },
+      { kind: "info", shape: "text", x: 24, y: 8, w: 342, h: 42, label: "Возвращение", fs: 26, bold: true },
+      { n: 1, kind: "info", shape: "circle", x: 31, y: 176, w: 160, h: 160, label: "❂", fs: 40, nx: 34, ny: 180 },
+      { kind: "info", shape: "text", x: 199, y: 211, w: 167, h: 90, label: "+28", fs: 40, bold: true },
+      { n: 2, kind: "info", x: 24, y: 368, w: 342, h: 60, r: 12, label: "Сила отряда  ×3.8  →  ×30.9", fs: 18, bold: true, nx: 22, ny: 366 },
+      { n: 3, kind: "info", x: 40, y: 440, w: 310, h: 44, r: 12, label: "Новый путь начнётся с этапа 6", fs: 15, nx: 38, ny: 438 },
+      { n: 4, kind: "info", x: 24, y: 500, w: 146, h: 120, r: 12, label: "Уйдёт\n\n◎  ⇧  ✋", fs: 16, color: "#c9a28e", nx: 22, ny: 498 },
+      { n: 5, kind: "info", x: 178, y: 500, w: 188, h: 120, r: 12, label: "Останется\n\n♜  ✧  ◆  ❂", fs: 16, color: "#a9c79a", nx: 176, ny: 498 },
+      { n: 6, kind: "btn", x: 24, y: 644, w: 342, h: 56, r: 28, label: "Вернуться", fill: "#5a4520", fs: 20, bold: true, nx: 22, ny: 642 },
+      { n: 7, kind: "btn", x: 24, y: 708, w: 342, h: 48, r: 24, label: "Идти дальше", fill: "#2f4348", fs: 17, nx: 22, ny: 706 },
+      { kind: "btn", x: 24, y: 764, w: 342, h: 40, r: 20, label: "Перенести души · 12 💎", fill: "#2f4348", fs: 13 },
+    ],
+    legend: [
+      ["Души пути", "всегда", "Медальон с душой и крупное число справа — сколько душ станут сохранёнными. При нуле — знак предупреждения и подпись «души пути: 0» (05 Вз-5)."],
+      ["Сила до и после", "всегда", "Множитель душ к урону сейчас и на новом пути — главный довод вернуться."],
+      ["Старт нового пути", "всегда", "С какого этапа начнётся путь (реликвии «Дверь за грань», «Путевой камень»)."],
+      ["Что уйдёт", "всегда", "Значками в ряд: золото, уровни героев, уровень метки. Названия — подсказкой."],
+      ["Что останется", "всегда", "Значками в ряд: ранг и печати, реликвии, кристаллы, души. Названия — подсказкой."],
+      ["Вернуться", "когда открыто", "Главная кнопка под большим пальцем. Недоступна — причина вместо текста кнопки: «до Предела», «рано: 6 мин»."],
+      ["Идти дальше", "всегда", "Закрыть окно и остаться на пути. Ниже — вторичная кнопка переноса душ за кристаллы без сброса (05 §5)."],
+    ],
+  },
+};
+
+for (const [id, c] of Object.entries(ctxs)) {
+  const host = document.getElementById(id);
+  const phone = document.createElement("div");
+  phone.className = "phone";
+  const svg = el("svg", { viewBox: "0 0 390 844", role: "img", "aria-label": c.title });
+  draw(svg, c.items);
+  phone.appendChild(svg);
+  const legend = document.createElement("div");
+  legend.className = "legend";
+  legend.innerHTML = `<h2>${c.title}</h2><p class="muted">${c.text}</p>`;
+  const ol = document.createElement("ol");
+  c.legend.forEach(([name, when, what], i) => {
+    const li = document.createElement("li");
+    li.innerHTML = `<span class="num">${i + 1}</span><div><b>${name}</b><span class="tag${when.startsWith("всегда") ? "" : " ctxtag"}">${when}</span><br><span>${what}</span></div>`;
+    ol.appendChild(li);
+  });
+  legend.appendChild(ol);
+  host.append(phone, legend);
+}
+</script>

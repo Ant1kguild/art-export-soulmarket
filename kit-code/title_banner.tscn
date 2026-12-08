@@ -1,0 +1,40 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/kit/title_banner.gd" id="2_script"]
+[ext_resource type="Texture2D" path="res://assets/ui/materials/title_banner_2x.png" id="3_banner"]
+[ext_resource type="PackedScene" path="res://ui/kit/close_button.tscn" id="4_close"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/hud_back_2x.png" id="5_back"]
+
+[node name="TitleBanner" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 600.0
+offset_bottom = 52.0
+mouse_filter = 2
+theme = ExtResource("1_theme")
+script = ExtResource("2_script")
+
+[node name="Ribbon" type="NinePatchRect" parent="."]
+layout_mode = 0
+mouse_filter = 2
+texture = ExtResource("3_banner")
+patch_margin_left = 64
+patch_margin_right = 64
+
+[node name="Title" type="Label" parent="."]
+layout_mode = 0
+mouse_filter = 2
+theme_type_variation = &"WindowBannerTitle"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CloseButton" parent="." instance=ExtResource("4_close")]
+visible = false
+layout_mode = 0
+
+[node name="BackButton" parent="." instance=ExtResource("4_close")]
+visible = false
+layout_mode = 0
+glyph_texture = ExtResource("5_back")
+label_key = "kit.window.back"

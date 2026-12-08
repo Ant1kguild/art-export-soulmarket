@@ -1,0 +1,19 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-12-01",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/review/S05/reference/chest.png"
+  ],
+  "sources": {
+    "chest": {
+      "path": "sources/chest.png",
+      "sha256": "a10d13e68d43472ca6a8baac3944687718bc7e22d5f162e132899c04a3de4cbb"
+    }
+  },
+  "files": {
+    "art/chest-painted/chest.webp": "3a83d9a9f1beb96746899622c6913411473f38cc685539e35203fa3d178572a7"
+  },
+  "processing": "вырезка по контуру, прозрачный холст 512×512"
+}

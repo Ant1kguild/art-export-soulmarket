@@ -1,0 +1,29 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen), codex-cli 0.171.0",
+  "date": "2026-11-30",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/screens/S02/map.webp",
+    "docs/ui/baseline/kit/indicators.webp"
+  ],
+  "sources": {
+    "medallions": {
+      "path": "sources/medallions.webp",
+      "sha256": "a8060131d28c0890b99222ef5f22ebc34352d8c66153b489b2a31e0249a355d1"
+    },
+    "ring": {
+      "path": "sources/ring.webp",
+      "sha256": "c9f7d353440697b955f2ee2ee02851ba6c2af0fd007026cc18683fa989d660cf"
+    }
+  },
+  "files": {
+    "map/medallion_boss.png": "54d308ccf814cde0111ed60607a3959f951564ed9bbaaec5c27576f8ec7047b1",
+    "map/medallion_cleared.png": "bcc6b9a3839e5a759fd857c2f0258fe399582fb793b30980b8b95b05809db657",
+    "map/medallion_current.png": "98d1ec85084c8eee85573b188a33643522319c7a30ce903f788c41b956d0e168",
+    "map/medallion_great_boss.png": "1fe3d07115a784c20b8bfa8d7a24124c1c12c4d77fd65c10184bdc11da2a4d75",
+    "map/medallion_locked.png": "809430becd4c663604169e1bb03c546952a52d1493c2db1d1095b6b07e073026",
+    "map/medallion_normal.png": "f40bab6545e6a0f36a184d04ccc01d35d659660b773d782c8028b270469046d5",
+    "map/selection_ring.png": "11e43d3283799e5e118cf96246cb0b5fa88b4661fb45a8f3108c448da95aa1b9"
+  }
+}

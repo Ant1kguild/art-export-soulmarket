@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://ui/kit/option_field.gd" id="1_option"]
+
+[node name="OptionField" type="OptionButton"]
+size_flags_horizontal = 3
+theme_type_variation = &"OptionField"
+clip_text = true
+fit_to_longest_item = false
+script = ExtResource("1_option")

@@ -1,0 +1,75 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen), codex-cli 0.171.0",
+  "date": "2026-12-04",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "game/assets/art/dry-ford/landscape.webp",
+    "game/assets/map/tile_ash_hollow.webp",
+    "game/assets/ui/return/leave_ash_hollow.webp",
+    "game/assets/map/tile_silent_fields.webp",
+    "game/assets/map/tile_nameless_barrows.webp",
+    "game/assets/map/tile_frozen_pass.webp",
+    "game/assets/map/tile_lower_veins.webp",
+    "game/assets/map/tile_ringwood.webp",
+    "game/assets/map/tile_rot_mire.webp",
+    "game/assets/map/tile_white_salt_flats.webp",
+    "game/assets/backgrounds/fallback/hollow-eye-ridge/far.webp",
+    "game/assets/backgrounds/fallback/void-edge/far.webp"
+  ],
+  "sources": {
+    "ash_hollow": {
+      "path": "sources/ash_hollow.webp",
+      "sha256": "05ae9083c9ac5a8c721d9c49807646b8e5a3b31fa06c602579b94aebb67596b2"
+    },
+    "silent_fields": {
+      "path": "sources/silent_fields.webp",
+      "sha256": "a4c91079246c0216d7c5ab593f073f25c5ec30ea94ce49991b607f1bd5b0457e"
+    },
+    "nameless_barrows": {
+      "path": "sources/nameless_barrows.webp",
+      "sha256": "3ed42ca72707970387e9c5a94e732ba8ac21664091b945b9bb599e97e1762c4b"
+    },
+    "frozen_pass": {
+      "path": "sources/frozen_pass.webp",
+      "sha256": "892b4194ae305aba8a685cb0b8638ec75ee60b0adae7a9a2b655e9f8e72b2a8d"
+    },
+    "lower_veins": {
+      "path": "sources/lower_veins.webp",
+      "sha256": "510b71b0eedd72b4ef4c6f8f970877ed387f334d50d52b830235e5c2919d3407"
+    },
+    "ringwood": {
+      "path": "sources/ringwood.webp",
+      "sha256": "b37fc4759dae77b24c8a0280b9a4fcea33987a6b0db40694cecc3e4b8a385343"
+    },
+    "rot_mire": {
+      "path": "sources/rot_mire.webp",
+      "sha256": "db1d2541442460f0468ca70bc3783a800c9035ea6baa104d2d75c21ff37a6e77"
+    },
+    "white_salt_flats": {
+      "path": "sources/white_salt_flats.webp",
+      "sha256": "8505ba655f2486142533fefec24ec6eed1aa515d64cb37a0f21d5fe7654099e1"
+    },
+    "hollow_eye_ridge": {
+      "path": "sources/hollow_eye_ridge.webp",
+      "sha256": "d08221c25c991af4a93dfa87025b23ec2965dd5e532ffdc98a3a57c6390baf4b"
+    },
+    "void_edge": {
+      "path": "sources/void_edge.webp",
+      "sha256": "728b98e26dd06be3344e550de48b6bdaf12f576479c56c1bbf6008aa546653c6"
+    }
+  },
+  "files": {
+    "ui/return/leave_ash_hollow.webp": "63e9f6361b7dde72c1ff35921134babd4dec39219530238a29441d0615a6cc35",
+    "ui/return/leave_silent_fields.webp": "89e9f700a98852ee9d76be98e273d8b40d51ee7a2ea1ba9421280b6d934ff69f",
+    "ui/return/leave_nameless_barrows.webp": "745b8a30dcbdf0f6c26c298a026b65e1996b360e65bd891f4deb11fed482b10c",
+    "ui/return/leave_frozen_pass.webp": "1abeb339500cea82c1762ee0cbaf12962d55588dd5cb2a9b0e5fbf82b0ada07b",
+    "ui/return/leave_lower_veins.webp": "a373e873fae7a6efc94af8d8f5bbb8388d690e9118646c81a2fdaf5e3f7f1f9a",
+    "ui/return/leave_ringwood.webp": "fe058d51931df62fa3bff714be2a064f4048464fd946197eb1c325b1c335b042",
+    "ui/return/leave_rot_mire.webp": "c42e7c581917f5e83120d00c7a578cba9a98eb9f656666f674ac9496f012b66a",
+    "ui/return/leave_white_salt_flats.webp": "b61641d8de1078e3a0974ce377ae5f7cf9abc41eb4254e55d118c2c3dc673402",
+    "ui/return/leave_hollow_eye_ridge.webp": "5b334578a3cb6c01b81ff312d6f58083bf6687f4f7fb64f52deccd03227bbcd9",
+    "ui/return/leave_void_edge.webp": "1cfb24594185f0b8dc49909d1294d1858fd31225e2452613cfee819be2311301"
+  },
+  "note": "Семь картин зон добавлены 04.12.2026 (решение владельца, вариант Б); запрос — раздел «Остальные зоны» в prompt.md. Код уменьшает 1448×1086 до 1080×810, WebP quality 84. Гряда Пустых Глаз и Край Пустоты добавлены тем же днём (плитки зон нет, эталон — far.webp фона). Белые солончаки приглушены кодом: яркость и насыщенность неба, см. prompt.md."
+}

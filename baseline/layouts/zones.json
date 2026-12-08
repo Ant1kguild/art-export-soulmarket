@@ -1,0 +1,1524 @@
+{
+  "units": "pt",
+  "schemes": [
+    {
+      "id": "battle-ux-1",
+      "source": "battle-ux.html#path",
+      "width": 390,
+      "height": 844,
+      "state": {
+        "title": "1. Путь — обычный этап",
+        "context": "Игрок 90% времени здесь: смотрит и касается врага, иногда открывает «Отряд». На экране только то, что нужно для этого.",
+        "stage": "124",
+        "active_tab": "Отряд"
+      },
+      "zones": [
+        {
+          "id": "gold",
+          "x": 16,
+          "y": 32,
+          "width": 112,
+          "height": 40,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-1",
+            "legend": 1,
+            "name": "Золото",
+            "when": "всегда",
+            "description": "Число без подписи, значок монеты.",
+            "example": "◎ 12.4K"
+          }
+        },
+        {
+          "id": "souls",
+          "x": 136,
+          "y": 32,
+          "width": 96,
+          "height": 40,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-1",
+            "legend": 2,
+            "name": "Души",
+            "when": "с этапа 100",
+            "description": "Появляются с Пределом; до этого места не занимают.",
+            "example": "❂ 340"
+          }
+        },
+        {
+          "id": "crystals",
+          "x": 240,
+          "y": 32,
+          "width": 134,
+          "height": 40,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-1",
+            "legend": 3,
+            "name": "Кристаллы",
+            "when": "всегда",
+            "description": "Премиум-валюта: наборы и магазин героев, усиления, билеты режимов, сброс перезарядок. «+» открывает магазин.",
+            "example": "◆ 25   ＋"
+          }
+        },
+        {
+          "id": "stage",
+          "x": 105,
+          "y": 80,
+          "width": 180,
+          "height": 36,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-1",
+            "legend": 4,
+            "name": "Этап",
+            "when": "всегда",
+            "description": "«124», значок движения и дорожка до босса: пройденные насечки, текущая, череп. Нажатие — «вперёд/стоять» (▸/⏸), долгое нажатие — карта. Без имени зоны, стрелок и 10 точек.",
+            "example": "124 ▸  ▪▪▪◆☠"
+          }
+        },
+        {
+          "id": "enemy_health",
+          "x": 40,
+          "y": 124,
+          "width": 310,
+          "height": 24,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-1",
+            "legend": 5,
+            "name": "Здоровье врага",
+            "when": "всегда",
+            "description": "Длинная полоса над врагом, число внутри. Имени врага нет.",
+            "example": "8.40M"
+          }
+        },
+        {
+          "id": "power",
+          "x": 110,
+          "y": 160,
+          "width": 170,
+          "height": 28,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-1",
+            "legend": 6,
+            "name": "Сила отряда",
+            "when": "всегда, мелко",
+            "description": "Мечи — урон отряда в секунду, ладонь — удар касания. Справка, не кнопка: нажатие открывает разбор слоёв. Ширина под «999.9Q».",
+            "example": "⚔ 1.23B   ✋ 45.6M"
+          }
+        },
+        {
+          "id": "boost",
+          "x": 16,
+          "y": 200,
+          "width": 56,
+          "height": 56,
+          "kind": "ctx",
+          "shape": "circle",
+          "state": {
+            "scheme": "battle-ux-1",
+            "legend": 7,
+            "name": "Усиление",
+            "when": "пока действует",
+            "description": "Кольцо вокруг значка тает по мере срока.",
+            "example": "⇈"
+          }
+        },
+        {
+          "id": "modes",
+          "x": 318,
+          "y": 200,
+          "width": 56,
+          "height": 56,
+          "kind": "btn",
+          "shape": "circle",
+          "state": {
+            "scheme": "battle-ux-1",
+            "legend": 8,
+            "name": "Режимы",
+            "when": "всегда",
+            "description": "Одна кнопка — все режимы (задания, календарь, ежедневный босс, Предел…). Точка, если где-то есть награда.",
+            "example": "☰"
+          }
+        },
+        {
+          "id": "reward_mode",
+          "x": 318,
+          "y": 276,
+          "width": 56,
+          "height": 56,
+          "kind": "ctx",
+          "shape": "circle",
+          "state": {
+            "scheme": "battle-ux-1",
+            "legend": 9,
+            "name": "Режим с наградой",
+            "when": "до 2",
+            "description": "Отдельно на сцене только то, что можно забрать сейчас. Забрал — значок уходит в «Режимы».",
+            "example": "✉"
+          }
+        },
+        {
+          "id": "fly_numbers",
+          "x": 166,
+          "y": 285.5,
+          "width": 150,
+          "height": 72,
+          "kind": "info",
+          "shape": "text",
+          "state": {
+            "scheme": "battle-ux-1",
+            "when": "1. Путь — обычный этап",
+            "example": "1.25K\n5.10K"
+          }
+        },
+        {
+          "id": "chat",
+          "x": 16,
+          "y": 688,
+          "width": 56,
+          "height": 56,
+          "kind": "btn",
+          "shape": "circle",
+          "state": {
+            "scheme": "battle-ux-1",
+            "legend": 10,
+            "name": "Чат",
+            "when": "с гильдии или этапа 50",
+            "description": "Под левым большим пальцем, счётчик непрочитанных. Новое сообщение показывается строкой 6 секунд и тает.",
+            "example": "💬"
+          }
+        },
+        {
+          "id": "chat_line",
+          "x": 80,
+          "y": 696,
+          "width": 222,
+          "height": 40,
+          "kind": "ctx",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-1",
+            "when": "1. Путь — обычный этап",
+            "example": "Гильдия · Тала: идём на осаду?"
+          }
+        },
+        {
+          "id": "skills",
+          "x": 310,
+          "y": 684,
+          "width": 64,
+          "height": 64,
+          "kind": "btn",
+          "shape": "circle",
+          "state": {
+            "scheme": "battle-ux-1",
+            "legend": 11,
+            "name": "Навыки",
+            "when": "после первого навыка",
+            "description": "Одна печать под правым большим пальцем, число — сколько навыков готово. Нажатие открывает панель (схема 3).",
+            "example": "✦"
+          }
+        },
+        {
+          "id": "tab_squad",
+          "x": 4,
+          "y": 760,
+          "width": 74,
+          "height": 76,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-1",
+            "legend": 12,
+            "name": "Вкладки",
+            "when": "всегда",
+            "description": "5 мест с подписями. Метка «2» — есть золото на найм; точка на «Ещё» — уведомления.",
+            "example": "▣\nОтряд"
+          }
+        },
+        {
+          "id": "tab_relics",
+          "x": 80.4,
+          "y": 760,
+          "width": 74,
+          "height": 76,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-1",
+            "when": "1. Путь — обычный этап",
+            "example": "▣\nРеликвии"
+          }
+        },
+        {
+          "id": "tab_inventory",
+          "x": 156.8,
+          "y": 760,
+          "width": 74,
+          "height": 76,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-1",
+            "when": "1. Путь — обычный этап",
+            "example": "▣\nИнвентарь"
+          }
+        },
+        {
+          "id": "tab_guild",
+          "x": 233.20000000000002,
+          "y": 760,
+          "width": 74,
+          "height": 76,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-1",
+            "when": "1. Путь — обычный этап",
+            "example": "▣\nГильдия"
+          }
+        },
+        {
+          "id": "tab_more",
+          "x": 309.6,
+          "y": 760,
+          "width": 74,
+          "height": 76,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-1",
+            "when": "1. Путь — обычный этап",
+            "example": "▣\nЕщё"
+          }
+        }
+      ]
+    },
+    {
+      "id": "battle-ux-6",
+      "source": "battle-ux.html#mode",
+      "width": 390,
+      "height": 844,
+      "state": {
+        "title": "6. Ежедневный босс — бой за ранг героя",
+        "context": "Не босс этапа, а отдельный режим: победа повышает ранг одному герою отряда, поражение выводит героев из строя на часы (08 §5). Так же устроены босс события и арена. Режим на весь экран, вкладок пути нет; навыки видны всегда. Расходников нет: они только у арены (12 Р-2, решение владельца 29.11.2026).",
+        "stage": null,
+        "active_tab": null
+      },
+      "zones": [
+        {
+          "id": "back",
+          "x": 16,
+          "y": 32,
+          "width": 48,
+          "height": 40,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-6",
+            "legend": 1,
+            "name": "Назад и имя режима",
+            "when": "всегда",
+            "description": "Выход на путь. Имя босса и номер — без подробностей боя.",
+            "example": "←"
+          }
+        },
+        {
+          "id": "mode_title",
+          "x": 72,
+          "y": 32,
+          "width": 208,
+          "height": 40,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-6",
+            "when": "6. Ежедневный босс — бой за ранг героя",
+            "example": "Ежедневный босс · №37"
+          }
+        },
+        {
+          "id": "stake",
+          "x": 16,
+          "y": 178.6,
+          "width": 358,
+          "height": 32,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-6",
+            "when": "6. Ежедневный босс — бой за ранг героя",
+            "example": "▲ +1 ранг на выбор   ▼ 5 героев ранены · 10 ч"
+          }
+        },
+        {
+          "id": "attempts",
+          "x": 288,
+          "y": 32,
+          "width": 86,
+          "height": 40,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-6",
+            "legend": 2,
+            "name": "Попытки",
+            "when": "всегда",
+            "description": "Сколько попыток осталось сегодня: первая бесплатно, дальше за кристаллы (08 СД3).",
+            "example": "⚔ 1/5"
+          }
+        },
+        {
+          "id": "enemy_health",
+          "x": 40,
+          "y": 92,
+          "width": 310,
+          "height": 24,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-6",
+            "legend": 3,
+            "name": "Здоровье босса",
+            "when": "всегда",
+            "description": "Та же полоса, что на пути.",
+            "example": "2.10B"
+          }
+        },
+        {
+          "id": "armor",
+          "x": 40,
+          "y": 120,
+          "width": 310,
+          "height": 21.7,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-6",
+            "legend": 4,
+            "name": "Броня",
+            "when": "у бронированных",
+            "description": "Каждый удар метки снимает очко брони — поэтому касания здесь важнее, чем на пути (08 СД4).",
+            "example": "броня 490 / 1 400"
+          }
+        },
+        {
+          "id": "timer",
+          "x": 40,
+          "y": 147.7,
+          "width": 250,
+          "height": 20.9,
+          "kind": "ctx",
+          "shape": "rect",
+          "state": {
+            "scheme": "battle-ux-6",
+            "legend": 5,
+            "name": "Таймер",
+            "when": "всегда",
+            "description": "30 секунд и остаток; «Отсрочка» добавляет время.",
+            "example": ""
+          }
+        },
+        {
+          "id": "timer_text",
+          "x": 292,
+          "y": 148.2,
+          "width": 60,
+          "height": 20,
+          "kind": "ctx",
+          "shape": "text",
+          "state": {
+            "scheme": "battle-ux-6",
+            "when": "6. Ежедневный босс — бой за ранг героя",
+            "example": "24 с"
+          }
+        },
+        {
+          "id": "boss_ability_1",
+          "x": 40,
+          "y": 214.6,
+          "width": 36,
+          "height": 36,
+          "kind": "ctx",
+          "shape": "circle",
+          "state": {
+            "scheme": "battle-ux-6",
+            "legend": 6,
+            "name": "Способности босса",
+            "when": "когда действуют",
+            "description": "Усиление брони, уклонение, лечение — значок с остатком. «Развеивание» снимает такую способность.",
+            "example": "🛡"
+          }
+        },
+        {
+          "id": "boss_ability_2",
+          "x": 84,
+          "y": 214.6,
+          "width": 36,
+          "height": 36,
+          "kind": "ctx",
+          "shape": "circle",
+          "state": {
+            "scheme": "battle-ux-6",
+            "when": "6. Ежедневный босс — бой за ранг героя",
+            "example": "↯"
+          }
+        },
+        {
+          "id": "skill_1",
+          "x": 15,
+          "y": 756,
+          "width": 64,
+          "height": 64,
+          "kind": "btn",
+          "shape": "circle",
+          "state": {
+            "scheme": "battle-ux-6",
+            "legend": 7,
+            "name": "Навыки",
+            "when": "всегда в этом режиме",
+            "description": "Ряд без панели: готовые — ярко, действующий — с заливкой, на перезарядке — время. Закрытых нет.",
+            "example": "⚡"
+          }
+        },
+        {
+          "id": "skill_2",
+          "x": 89,
+          "y": 756,
+          "width": 64,
+          "height": 64,
+          "kind": "btn",
+          "shape": "circle",
+          "state": {
+            "scheme": "battle-ux-6",
+            "when": "6. Ежедневный босс — бой за ранг героя",
+            "example": "×2"
+          }
+        },
+        {
+          "id": "skill_3",
+          "x": 163,
+          "y": 756,
+          "width": 64,
+          "height": 64,
+          "kind": "info",
+          "shape": "circle",
+          "state": {
+            "scheme": "battle-ux-6",
+            "when": "6. Ежедневный босс — бой за ранг героя",
+            "example": "12м"
+          }
+        },
+        {
+          "id": "skill_4",
+          "x": 237,
+          "y": 756,
+          "width": 64,
+          "height": 64,
+          "kind": "btn",
+          "shape": "circle",
+          "state": {
+            "scheme": "battle-ux-6",
+            "when": "6. Ежедневный босс — бой за ранг героя",
+            "example": "◔"
+          }
+        },
+        {
+          "id": "skill_5",
+          "x": 311,
+          "y": 756,
+          "width": 64,
+          "height": 64,
+          "kind": "info",
+          "shape": "circle",
+          "state": {
+            "scheme": "battle-ux-6",
+            "when": "6. Ежедневный босс — бой за ранг героя",
+            "example": "52м"
+          }
+        }
+      ]
+    },
+    {
+      "id": "squad-limit-1",
+      "source": "squad-limit.html#squad",
+      "width": 390,
+      "height": 844,
+      "state": {
+        "title": "1. Отряд — середина пути",
+        "context": "Вкладка открывается снизу на 60% экрана: враг и здоровье видны, бой идёт. Главное действие — улучшить героя: кнопка с ценой под большим пальцем справа.",
+        "stage": "124",
+        "active_tab": "Отряд"
+      },
+      "zones": [
+        {
+          "id": "gold",
+          "x": 16,
+          "y": 32,
+          "width": 112,
+          "height": 40,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "◎ 12.4K"
+          }
+        },
+        {
+          "id": "crystals",
+          "x": 240,
+          "y": 32,
+          "width": 134,
+          "height": 40,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "◆ 25   ＋"
+          }
+        },
+        {
+          "id": "stage",
+          "x": 105,
+          "y": 80,
+          "width": 180,
+          "height": 36,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "124 ▸  ▪▪▪◆☠"
+          }
+        },
+        {
+          "id": "enemy_health",
+          "x": 40,
+          "y": 124,
+          "width": 310,
+          "height": 24,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "8.40M"
+          }
+        },
+        {
+          "id": "squad_panel",
+          "x": 0,
+          "y": 284,
+          "width": 390,
+          "height": 476,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": ""
+          }
+        },
+        {
+          "id": "squad_title",
+          "x": 16,
+          "y": 298,
+          "width": 100,
+          "height": 24,
+          "kind": "info",
+          "shape": "text",
+          "state": {
+            "scheme": "squad-limit-1",
+            "legend": 1,
+            "name": "Шапка",
+            "when": "всегда",
+            "description": "Заголовок вкладки; панель перекрывает только низ сцены.",
+            "example": "Отряд"
+          }
+        },
+        {
+          "id": "power",
+          "x": 112,
+          "y": 296,
+          "width": 112,
+          "height": 30,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "legend": 2,
+            "name": "Урон отряда",
+            "when": "всегда",
+            "description": "Сумма урона в секунду всех героев в строю. Нажатие — разбор по героям.",
+            "example": "⚔ 1.23B"
+          }
+        },
+        {
+          "id": "filter",
+          "x": 232,
+          "y": 294,
+          "width": 34,
+          "height": 34,
+          "kind": "btn",
+          "shape": "circle",
+          "state": {
+            "scheme": "squad-limit-1",
+            "legend": 3,
+            "name": "Фильтр",
+            "when": "по нажатию",
+            "description": "Все, в строю, можно улучшить, ранены. По умолчанию — все.",
+            "example": "⚲"
+          }
+        },
+        {
+          "id": "step",
+          "x": 274,
+          "y": 294,
+          "width": 100,
+          "height": 34,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "legend": 4,
+            "name": "Шаг покупки",
+            "when": "всегда",
+            "description": "Одна кнопка листает ×1 → ×10 → ×25 → ×100 → «до способности» → «макс». Цены на всех строках пересчитываются сразу.",
+            "example": "⟳ ×10"
+          }
+        },
+        {
+          "id": "row_1",
+          "x": 12,
+          "y": 340,
+          "width": 366,
+          "height": 64,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": ""
+          }
+        },
+        {
+          "id": "row_1_portrait",
+          "x": 20,
+          "y": 346,
+          "width": 52,
+          "height": 52,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "legend": 5,
+            "name": "Меченый",
+            "when": "первая строка",
+            "description": "Особая строка: уровень метки, удар касания вместо урона отряда, 7 способностей, предел 15 000.",
+            "example": "✋"
+          }
+        },
+        {
+          "id": "row_1_name",
+          "x": 80,
+          "y": 348,
+          "width": 170,
+          "height": 20,
+          "kind": "info",
+          "shape": "text",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "Меченый · 312"
+          }
+        },
+        {
+          "id": "row_1_sub",
+          "x": 80,
+          "y": 374,
+          "width": 170,
+          "height": 20,
+          "kind": "info",
+          "shape": "text",
+          "state": {
+            "scheme": "squad-limit-1",
+            "legend": 6,
+            "name": "Сила и прибавка",
+            "when": "всегда",
+            "description": "Текущий урон и сколько добавит покупка — игрок видит, что выгоднее.",
+            "example": "✋ 45.6M  → +1.1M"
+          }
+        },
+        {
+          "id": "row_1_pips",
+          "x": 84,
+          "y": 394,
+          "width": 150,
+          "height": 4,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "legend": 7,
+            "name": "До способности",
+            "when": "всегда",
+            "description": "Тонкая полоса до следующего порога (10, 25, 50, 75, 100, 125). Когда порог близко, кнопка показывает ✦ — следующая покупка откроет способность.",
+            "example": ""
+          }
+        },
+        {
+          "id": "row_1_button",
+          "x": 262,
+          "y": 350,
+          "width": 108,
+          "height": 44,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "legend": 8,
+            "name": "Кнопка улучшения",
+            "when": "всегда",
+            "description": "Цена шага. Хватает золота — охра; не хватает — серый камень без охры, цена видна. Удержание — покупать подряд (предложение).",
+            "example": "⇧ 4.80K"
+          }
+        },
+        {
+          "id": "row_2",
+          "x": 12,
+          "y": 410,
+          "width": 366,
+          "height": 64,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": ""
+          }
+        },
+        {
+          "id": "row_2_portrait",
+          "x": 20,
+          "y": 416,
+          "width": 52,
+          "height": 52,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "◉"
+          }
+        },
+        {
+          "id": "row_2_element",
+          "x": 58,
+          "y": 450,
+          "width": 18,
+          "height": 18,
+          "kind": "info",
+          "shape": "circle",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": ""
+          }
+        },
+        {
+          "id": "row_2_name",
+          "x": 80,
+          "y": 418,
+          "width": 170,
+          "height": 20,
+          "kind": "info",
+          "shape": "text",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "Варен · 45"
+          }
+        },
+        {
+          "id": "row_2_sub",
+          "x": 80,
+          "y": 444,
+          "width": 170,
+          "height": 20,
+          "kind": "info",
+          "shape": "text",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "⚔ 120K  → +9.4K"
+          }
+        },
+        {
+          "id": "row_2_pips",
+          "x": 84,
+          "y": 464,
+          "width": 150,
+          "height": 4,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": ""
+          }
+        },
+        {
+          "id": "row_2_button",
+          "x": 262,
+          "y": 420,
+          "width": 108,
+          "height": 44,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "⇧ 1.25K"
+          }
+        },
+        {
+          "id": "row_3",
+          "x": 12,
+          "y": 480,
+          "width": 366,
+          "height": 64,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": ""
+          }
+        },
+        {
+          "id": "row_3_portrait",
+          "x": 20,
+          "y": 486,
+          "width": 52,
+          "height": 52,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "◉"
+          }
+        },
+        {
+          "id": "row_3_element",
+          "x": 58,
+          "y": 520,
+          "width": 18,
+          "height": 18,
+          "kind": "info",
+          "shape": "circle",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": ""
+          }
+        },
+        {
+          "id": "row_3_name",
+          "x": 80,
+          "y": 488,
+          "width": 170,
+          "height": 20,
+          "kind": "info",
+          "shape": "text",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "Тала · 30"
+          }
+        },
+        {
+          "id": "row_3_sub",
+          "x": 80,
+          "y": 514,
+          "width": 170,
+          "height": 20,
+          "kind": "info",
+          "shape": "text",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "⚔ 41K  → +3.2K"
+          }
+        },
+        {
+          "id": "row_3_pips",
+          "x": 84,
+          "y": 534,
+          "width": 150,
+          "height": 4,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": ""
+          }
+        },
+        {
+          "id": "row_3_button",
+          "x": 262,
+          "y": 490,
+          "width": 108,
+          "height": 44,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "⇧ 860"
+          }
+        },
+        {
+          "id": "row_4",
+          "x": 12,
+          "y": 550,
+          "width": 366,
+          "height": 64,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": ""
+          }
+        },
+        {
+          "id": "row_4_portrait",
+          "x": 20,
+          "y": 556,
+          "width": 52,
+          "height": 52,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "◉"
+          }
+        },
+        {
+          "id": "row_4_element",
+          "x": 58,
+          "y": 590,
+          "width": 18,
+          "height": 18,
+          "kind": "info",
+          "shape": "circle",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": ""
+          }
+        },
+        {
+          "id": "row_4_name",
+          "x": 80,
+          "y": 558,
+          "width": 170,
+          "height": 20,
+          "kind": "info",
+          "shape": "text",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "Ойра · 24"
+          }
+        },
+        {
+          "id": "row_4_sub",
+          "x": 80,
+          "y": 584,
+          "width": 170,
+          "height": 20,
+          "kind": "info",
+          "shape": "text",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "⚔ 18K  → +1.6K · ✦ 1 ур."
+          }
+        },
+        {
+          "id": "row_4_pips",
+          "x": 84,
+          "y": 604,
+          "width": 150,
+          "height": 4,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": ""
+          }
+        },
+        {
+          "id": "row_4_button",
+          "x": 262,
+          "y": 560,
+          "width": 108,
+          "height": 44,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "✦ 2.10K"
+          }
+        },
+        {
+          "id": "row_5",
+          "x": 12,
+          "y": 620,
+          "width": 366,
+          "height": 64,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": ""
+          }
+        },
+        {
+          "id": "row_5_portrait",
+          "x": 20,
+          "y": 626,
+          "width": 52,
+          "height": 52,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "◉"
+          }
+        },
+        {
+          "id": "row_5_name",
+          "x": 80,
+          "y": 628,
+          "width": 170,
+          "height": 20,
+          "kind": "info",
+          "shape": "text",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "Брен · 12"
+          }
+        },
+        {
+          "id": "row_5_sub",
+          "x": 80,
+          "y": 654,
+          "width": 170,
+          "height": 20,
+          "kind": "info",
+          "shape": "text",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "⚔ 6.4K  → +520"
+          }
+        },
+        {
+          "id": "row_5_pips",
+          "x": 84,
+          "y": 674,
+          "width": 150,
+          "height": 4,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": ""
+          }
+        },
+        {
+          "id": "row_5_button",
+          "x": 262,
+          "y": 630,
+          "width": 108,
+          "height": 44,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "⇧ 3.40K"
+          }
+        },
+        {
+          "id": "row_6",
+          "x": 12,
+          "y": 690,
+          "width": 366,
+          "height": 64,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": ""
+          }
+        },
+        {
+          "id": "row_6_portrait",
+          "x": 20,
+          "y": 696,
+          "width": 52,
+          "height": 52,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "?"
+          }
+        },
+        {
+          "id": "row_6_name",
+          "x": 80,
+          "y": 698,
+          "width": 170,
+          "height": 20,
+          "kind": "info",
+          "shape": "text",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "Следующий герой"
+          }
+        },
+        {
+          "id": "row_6_sub",
+          "x": 80,
+          "y": 724,
+          "width": 170,
+          "height": 20,
+          "kind": "info",
+          "shape": "text",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "◎ 12.4K / 18.0K"
+          }
+        },
+        {
+          "id": "row_6_pips",
+          "x": 84,
+          "y": 744,
+          "width": 150,
+          "height": 4,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": ""
+          }
+        },
+        {
+          "id": "row_6_button",
+          "x": 262,
+          "y": 700,
+          "width": 108,
+          "height": 44,
+          "kind": "ctx",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "legend": 9,
+            "name": "Следующий герой",
+            "when": "золото ≥ 10% цены",
+            "description": "Силуэт и полоса накопления; «Нанять» загорается, когда хватает (03 Н1).",
+            "example": "Нанять\n◎ 18.0K"
+          }
+        },
+        {
+          "id": "tab_squad",
+          "x": 4,
+          "y": 760,
+          "width": 74,
+          "height": 76,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "▣\nОтряд"
+          }
+        },
+        {
+          "id": "tab_relics",
+          "x": 80.4,
+          "y": 760,
+          "width": 74,
+          "height": 76,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "▣\nРеликвии"
+          }
+        },
+        {
+          "id": "tab_inventory",
+          "x": 156.8,
+          "y": 760,
+          "width": 74,
+          "height": 76,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "▣\nИнвентарь"
+          }
+        },
+        {
+          "id": "tab_guild",
+          "x": 233.20000000000002,
+          "y": 760,
+          "width": 74,
+          "height": 76,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "▣\nГильдия"
+          }
+        },
+        {
+          "id": "tab_more",
+          "x": 309.6,
+          "y": 760,
+          "width": 74,
+          "height": 76,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-1",
+            "when": "1. Отряд — середина пути",
+            "example": "▣\nЕщё"
+          }
+        }
+      ]
+    },
+    {
+      "id": "squad-limit-4",
+      "source": "squad-limit.html#confirm",
+      "width": 390,
+      "height": 844,
+      "state": {
+        "title": "4. Возвращение — подтверждение",
+        "context": "Окно на весь экран: главное решение игры. Сверху картинка брода с душами пути: медальон и крупное число справа, как чаша и +28 на эталоне. Затем цифры выгоды, значками — что уйдёт и что останется; две кнопки внизу под большим пальцем. Зоны пересчитаны по пропорциям эталона return.webp 29.11.2026.",
+        "stage": null,
+        "active_tab": null
+      },
+      "zones": [
+        {
+          "id": "return_window",
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-4",
+            "when": "4. Возвращение — подтверждение",
+            "example": ""
+          }
+        },
+        {
+          "id": "return_title",
+          "x": 24,
+          "y": 8,
+          "width": 342,
+          "height": 42,
+          "kind": "info",
+          "shape": "text",
+          "state": {
+            "scheme": "squad-limit-4",
+            "when": "4. Возвращение — подтверждение",
+            "example": "Возвращение"
+          }
+        },
+        {
+          "id": "path_souls",
+          "x": 31,
+          "y": 176,
+          "width": 160,
+          "height": 160,
+          "kind": "info",
+          "shape": "circle",
+          "state": {
+            "scheme": "squad-limit-4",
+            "legend": 1,
+            "name": "Души пути",
+            "when": "всегда",
+            "description": "Медальон с душой и крупное число справа — сколько душ станут сохранёнными. При нуле — знак предупреждения и подпись «души пути: 0» (05 Вз-5).",
+            "example": "❂"
+          }
+        },
+        {
+          "id": "soul_amount",
+          "x": 199,
+          "y": 211,
+          "width": 167,
+          "height": 90,
+          "kind": "info",
+          "shape": "text",
+          "state": {
+            "scheme": "squad-limit-4",
+            "when": "4. Возвращение — подтверждение",
+            "example": "+28"
+          }
+        },
+        {
+          "id": "power_gain",
+          "x": 24,
+          "y": 368,
+          "width": 342,
+          "height": 60,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-4",
+            "legend": 2,
+            "name": "Сила до и после",
+            "when": "всегда",
+            "description": "Множитель душ к урону сейчас и на новом пути — главный довод вернуться.",
+            "example": "Сила отряда  ×3.8  →  ×30.9"
+          }
+        },
+        {
+          "id": "start_stage",
+          "x": 40,
+          "y": 440,
+          "width": 310,
+          "height": 44,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-4",
+            "legend": 3,
+            "name": "Старт нового пути",
+            "when": "всегда",
+            "description": "С какого этапа начнётся путь (реликвии «Дверь за грань», «Путевой камень»).",
+            "example": "Новый путь начнётся с этапа 6"
+          }
+        },
+        {
+          "id": "lost",
+          "x": 24,
+          "y": 500,
+          "width": 146,
+          "height": 120,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-4",
+            "legend": 4,
+            "name": "Что уйдёт",
+            "when": "всегда",
+            "description": "Значками в ряд: золото, уровни героев, уровень метки. Названия — подсказкой.",
+            "example": "Уйдёт\n\n◎  ⇧  ✋"
+          }
+        },
+        {
+          "id": "kept",
+          "x": 178,
+          "y": 500,
+          "width": 188,
+          "height": 120,
+          "kind": "info",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-4",
+            "legend": 5,
+            "name": "Что останется",
+            "when": "всегда",
+            "description": "Значками в ряд: ранг и печати, реликвии, кристаллы, души. Названия — подсказкой.",
+            "example": "Останется\n\n♜  ✧  ◆  ❂"
+          }
+        },
+        {
+          "id": "return_button",
+          "x": 24,
+          "y": 644,
+          "width": 342,
+          "height": 56,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-4",
+            "legend": 6,
+            "name": "Вернуться",
+            "when": "когда открыто",
+            "description": "Главная кнопка под большим пальцем. Недоступна — причина вместо текста кнопки: «до Предела», «рано: 6 мин».",
+            "example": "Вернуться"
+          }
+        },
+        {
+          "id": "continue_button",
+          "x": 24,
+          "y": 708,
+          "width": 342,
+          "height": 48,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-4",
+            "legend": 7,
+            "name": "Идти дальше",
+            "when": "всегда",
+            "description": "Закрыть окно и остаться на пути. Ниже — вторичная кнопка переноса душ за кристаллы без сброса (05 §5).",
+            "example": "Идти дальше"
+          }
+        },
+        {
+          "id": "transfer_text",
+          "x": 24,
+          "y": 764,
+          "width": 342,
+          "height": 40,
+          "kind": "btn",
+          "shape": "rect",
+          "state": {
+            "scheme": "squad-limit-4",
+            "when": "4. Возвращение — подтверждение",
+            "example": "Перенести души · 12 💎"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "generator": "Codex ImageGen (image_gen.imagegen)",
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-28",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/kit/controls.webp"
+  ],
+  "sources": {
+    "tab_notification_dot": {
+      "path": "sources/tab_notification_dot.webp",
+      "sha256": "5da93e9136a2d7f3c10180ad46d66915238626586b654b36c0029a9a40927a90",
+      "crop_box": [
+        264,
+        261,
+        975,
+        992
+      ]
+    }
+  },
+  "files": {
+    "ui/icons/tab_notification_dot_1x.png": "fc0055b99e05aee7c11fe791d052d2025f0b3c4499deb0fce5ad3c8119c614dc",
+    "ui/icons/tab_notification_dot_2x.png": "df3b39cb1ec6c9c0ea6158b81f419b44ad8ae594311124db0caf6ce36a3ffe43",
+    "ui/icons/tab_notification_dot_3x.png": "7661b26e26c5481c7d54d7644b6bd664283bb33da984968748a9cf674ece46c8"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-30",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/kit/controls.webp"
+  ],
+  "inputs": [
+    "game/assets/ui/icons/squad_gear_2x.png",
+    "game/assets/ui/icons/squad_relics_2x.png",
+    "game/assets/ui/icons/hud_lock_2x.png",
+    "game/assets/ui/icons/tab_inventory_2x.png"
+  ],
+  "sources": {
+    "equip_sheet": {
+      "path": "sources/equip_sheet.webp",
+      "sha256": "82d97a02e8d5f2da9788135f992453f23a263efd320949ee9fbef69561efc9c5",
+      "job": "equip_icons",
+      "generations": [
+        "exec-b096d8fd-d9ef-4974-bb21-fb0db3df0dea.png"
+      ]
+    }
+  },
+  "processing": "Нарезка — `python3 assets/images/ui-ability-icons/slice_icons.py` (общий скрипт S02): альфа ≤ 8 обнуляется (дымка фона), предмет обрезается по альфе > 24, вписывается с прозрачным полем и уменьшается LANCZOS. Рисунок не дорисовывается и не перекрашивается. Лист делится по связным областям альфы (склейка 12 px, чтобы шнурок и пара сапог оставались одним предметом), каждый предмет вписан в 60/124 px по своей наибольшей стороне.",
+  "files": {
+    "ui/icons/equip_helmet_1x.png": "c248d8164be9effdd9811473b3fa8934dfeb8847afa23b7f8555ec5d3eb264d1",
+    "ui/icons/equip_helmet_2x.png": "04652d208bc05f0d540bf6f3467f29578383818feeb06dff94765ce13b28f323",
+    "ui/icons/equip_armour_1x.png": "722a581bbd4ea7878374d7c53cb113d24b4d772288f77b06534bf733ad21224b",
+    "ui/icons/equip_armour_2x.png": "65184afbd15ba7ef4bf4aef0a5998009d3584648722d87e990fddb4a791fa43a",
+    "ui/icons/equip_weapon_1x.png": "c547ebfc018aff70cbb427caa48d29a177dccb8dfb6d9952eb070f57755941cc",
+    "ui/icons/equip_weapon_2x.png": "b54e8e27c69d8a52da8a06060f5e34439f413dd23e82a0e39c0efd576c3b6100",
+    "ui/icons/equip_boots_1x.png": "461bdd0333e5df9f8e42e38e67b1f7c6954e7296d31adb2d8d6f2b948938c7eb",
+    "ui/icons/equip_boots_2x.png": "d80b0fad7754e4a587eaf1b219a9d40cbf262d38195118c1bd14a2a93e69f6df",
+    "ui/icons/equip_ring_1x.png": "b271f501d69ee25c7a59c96dd589660a778480f3745efb44dc5256a32565f12b",
+    "ui/icons/equip_ring_2x.png": "153d4296823acead65c32c650a4f6bc5e38cdfcd9ca94672d462882aba8f09c6",
+    "ui/icons/equip_amulet_1x.png": "985e36b50999a9dc475b760a25a496df32fdbd2b0ca78e7ef9aaadc4ba48e646",
+    "ui/icons/equip_amulet_2x.png": "aeb463b50a00a46881069e9e0a089125dc21b4e5f4f38d92cfcf539bcbda3a67"
+  }
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>Ошибка</title>
+  <desc>state.danger</desc>
+  <path d="M14 4L32 22L50 4L60 14L42 32L60 50L50 60L32 42L14 60L4 50L22 32L4 14Z" fill="#E5463C" fill-rule="evenodd"/>
+</svg>

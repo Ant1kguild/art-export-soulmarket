@@ -1,0 +1,21 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-29",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/screens/squad.webp",
+    "docs/ui/baseline/kit/controls.webp"
+  ],
+  "sources": {
+    "price_coin": {
+      "path": "sources/price_coin.webp",
+      "sha256": "6ab605637a3f5ab8302874ecf16a4daec2bb1f40d45634797aff23349103b8c2"
+    }
+  },
+  "files": {
+    "ui/icons/price_coin_2x.png": "038d42b4b15a298d34cae843ccd3de5a4c3112114f87b840d6303ebdff11a689",
+    "ui/icons/price_coin_1x.png": "e824c9654ea2d209192063c3f9c6fa718dd2dbe3a3704c4d7fa36bf27ab21871"
+  },
+  "processing": "Третий разбор 29.11.2026: одна монета на весь кит — производная от currency_gold_2x (провенанс ui-icons-core) с тенью вниз-вправо: силуэт монеты 60 %, размытие 3 px, сдвиг (5, 7) px; уменьшение до 128 и 64 px. Рисунок Codex в sources/ сохранён как вариант, в игре не используется."
+}

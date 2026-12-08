@@ -1,0 +1,1511 @@
+{
+  "sheet_size": [
+    1024,
+    1536
+  ],
+  "rect_format": "x,y,width,height",
+  "regions": [
+    {
+      "kind": "sheet",
+      "component": "sheet_controls",
+      "state": "full",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        0,
+        0,
+        1024,
+        1536
+      ]
+    },
+    {
+      "kind": "sheet",
+      "component": "sheet_indicators",
+      "state": "full",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        0,
+        0,
+        1024,
+        1536
+      ]
+    },
+    {
+      "kind": "sheet",
+      "component": "sheet_frames_containers",
+      "state": "full",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        0,
+        0,
+        1024,
+        1536
+      ]
+    },
+    {
+      "kind": "sheet",
+      "component": "screen_battle_path",
+      "state": "full",
+      "sheet": "docs/ui/baseline/screens/battle-path.webp",
+      "rect": [
+        0,
+        0,
+        1024,
+        1536
+      ]
+    },
+    {
+      "kind": "sheet",
+      "component": "screen_squad",
+      "state": "full",
+      "sheet": "docs/ui/baseline/screens/squad.webp",
+      "rect": [
+        0,
+        0,
+        1024,
+        1536
+      ]
+    },
+    {
+      "kind": "sheet",
+      "component": "screen_return",
+      "state": "full",
+      "sheet": "docs/ui/baseline/screens/return.webp",
+      "rect": [
+        0,
+        0,
+        1024,
+        1536
+      ]
+    },
+    {
+      "kind": "sheet",
+      "component": "screen_daily_boss",
+      "state": "full",
+      "sheet": "docs/ui/baseline/screens/daily-boss.webp",
+      "rect": [
+        0,
+        0,
+        1024,
+        1536
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "button_primary",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        18,
+        102,
+        992,
+        175
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "button_secondary",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        18,
+        282,
+        992,
+        133
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "button_danger",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        18,
+        421,
+        976,
+        139
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "icon_button",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        18,
+        563,
+        968,
+        184
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "skill_seal",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        18,
+        749,
+        866,
+        221
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "step_button",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        18,
+        974,
+        990,
+        126
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "tab_bar",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        18,
+        1102,
+        990,
+        224
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "stage_plate",
+      "state": "row_controls",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        18,
+        1329,
+        950,
+        171
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "currency_chip",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        5,
+        111,
+        1012,
+        130
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "health_bar",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        5,
+        249,
+        1012,
+        105
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "boss_health",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        5,
+        369,
+        1012,
+        199
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "stage_plate",
+      "state": "row_indicators",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        5,
+        581,
+        1012,
+        110
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "progress_line",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        5,
+        704,
+        1012,
+        92
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "skill_panel",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        5,
+        809,
+        1012,
+        187
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "power_plate",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        5,
+        1016,
+        1012,
+        98
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "toast",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        5,
+        1127,
+        1012,
+        201
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "number_label",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        5,
+        1339,
+        1012,
+        170
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "rarity_frame",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        24,
+        100,
+        969,
+        699
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "card",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        27,
+        801,
+        284,
+        343
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "list_row",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        324,
+        803,
+        677,
+        341
+      ]
+    },
+    {
+      "kind": "row",
+      "component": "window",
+      "state": "row",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        18,
+        1153,
+        986,
+        376
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "button_primary",
+      "state": "normal",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        20,
+        139,
+        175,
+        103
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "button_primary",
+      "state": "pressed",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        199,
+        140,
+        165,
+        102
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "button_primary",
+      "state": "disabled",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        367,
+        140,
+        158,
+        102
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "button_primary",
+      "state": "focus",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        524,
+        130,
+        170,
+        114
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "button_primary",
+      "state": "locked",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        693,
+        140,
+        155,
+        102
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "button_primary",
+      "state": "loading",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        850,
+        140,
+        157,
+        102
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "button_secondary",
+      "state": "normal",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        27,
+        318,
+        253,
+        68
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "button_secondary",
+      "state": "pressed",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        289,
+        318,
+        227,
+        68
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "button_secondary",
+      "state": "disabled",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        526,
+        318,
+        239,
+        68
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "button_secondary",
+      "state": "focus",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        770,
+        309,
+        236,
+        78
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "button_danger",
+      "state": "normal",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        52,
+        455,
+        291,
+        77
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "button_danger",
+      "state": "pressed",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        372,
+        455,
+        287,
+        77
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "button_danger",
+      "state": "disabled",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        685,
+        455,
+        293,
+        77
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "icon_button",
+      "state": "normal",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        54,
+        594,
+        133,
+        128
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "icon_button",
+      "state": "pressed",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        215,
+        594,
+        133,
+        128
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "icon_button",
+      "state": "disabled",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        376,
+        594,
+        133,
+        128
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "icon_button",
+      "state": "new",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        528,
+        591,
+        136,
+        132
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "icon_button",
+      "state": "notification",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        685,
+        590,
+        136,
+        134
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "icon_button",
+      "state": "locked",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        841,
+        594,
+        135,
+        130
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "skill_seal",
+      "state": "normal",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        173,
+        784,
+        174,
+        163
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "skill_seal",
+      "state": "notification",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        397,
+        747,
+        228,
+        201
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "skill_seal",
+      "state": "empty",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        675,
+        784,
+        176,
+        163
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "step_button",
+      "state": "normal_one",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        36,
+        1007,
+        157,
+        63
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "step_button",
+      "state": "normal_ten",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        207,
+        1007,
+        155,
+        63
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "step_button",
+      "state": "normal_hundred",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        378,
+        1007,
+        155,
+        63
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "step_button",
+      "state": "normal_to_skill",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        546,
+        1007,
+        280,
+        63
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "step_button",
+      "state": "normal_max",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        838,
+        1007,
+        164,
+        63
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "tab",
+      "state": "selected_squad",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        23,
+        1136,
+        202,
+        155
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "tab",
+      "state": "normal_relics",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        226,
+        1138,
+        192,
+        153
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "tab",
+      "state": "normal_inventory",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        420,
+        1138,
+        207,
+        153
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "tab",
+      "state": "normal_guild",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        630,
+        1138,
+        192,
+        153
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "tab",
+      "state": "notification_more",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        823,
+        1138,
+        185,
+        153
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "stage_plate",
+      "state": "normal_forward",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        81,
+        1367,
+        401,
+        93
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "stage_plate",
+      "state": "selected_stand",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        544,
+        1367,
+        403,
+        93
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "currency_chip",
+      "state": "normal_gold",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        199,
+        119,
+        163,
+        79
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "currency_chip",
+      "state": "normal_souls",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        365,
+        119,
+        148,
+        79
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "currency_chip",
+      "state": "normal_crystals",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        516,
+        119,
+        184,
+        79
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "currency_chip",
+      "state": "normal_abyss_shards",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        704,
+        119,
+        137,
+        79
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "currency_chip",
+      "state": "normal_trade_coins",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        846,
+        119,
+        167,
+        79
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "health_bar",
+      "state": "normal_full",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        207,
+        262,
+        266,
+        63
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "health_bar",
+      "state": "normal_low",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        483,
+        262,
+        255,
+        63
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "health_bar",
+      "state": "empty",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        749,
+        262,
+        262,
+        63
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "boss_health",
+      "state": "normal_boss",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        206,
+        378,
+        354,
+        160
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "boss_health",
+      "state": "normal_great_boss",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        577,
+        367,
+        436,
+        171
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "stage_plate",
+      "state": "normal_path",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        200,
+        592,
+        278,
+        80
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "stage_plate",
+      "state": "normal_boss",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        485,
+        588,
+        212,
+        84
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "stage_plate",
+      "state": "normal_past_wall",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        703,
+        588,
+        311,
+        79
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "progress_line",
+      "state": "normal_quarter",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        215,
+        713,
+        257,
+        50
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "progress_line",
+      "state": "normal_seventy",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        480,
+        713,
+        261,
+        50
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "progress_line",
+      "state": "normal_full",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        749,
+        713,
+        263,
+        50
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "skill_panel",
+      "state": "normal_ready",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        224,
+        813,
+        173,
+        156
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "skill_panel",
+      "state": "selected_active",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        410,
+        813,
+        173,
+        156
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "skill_panel",
+      "state": "disabled_cooldown",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        597,
+        813,
+        176,
+        156
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "power_plate",
+      "state": "normal",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        205,
+        1017,
+        505,
+        94
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "power_plate",
+      "state": "normal_long_number",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        732,
+        1017,
+        282,
+        94
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "toast",
+      "state": "normal_reward",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        225,
+        1134,
+        382,
+        67
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "toast",
+      "state": "normal_success",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        614,
+        1134,
+        400,
+        67
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "toast",
+      "state": "normal_warning",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        225,
+        1198,
+        382,
+        64
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "toast",
+      "state": "normal_error",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        614,
+        1198,
+        400,
+        64
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "toast",
+      "state": "normal_information",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        225,
+        1261,
+        382,
+        64
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "number_label",
+      "state": "normal_hit",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        214,
+        1386,
+        176,
+        72
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "number_label",
+      "state": "normal_critical",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        389,
+        1347,
+        249,
+        149
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "number_label",
+      "state": "normal_gold",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        638,
+        1367,
+        182,
+        111
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "number_label",
+      "state": "normal_souls",
+      "sheet": "docs/ui/baseline/kit/indicators.webp",
+      "rect": [
+        839,
+        1370,
+        173,
+        109
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "rarity_frame",
+      "state": "normal_common",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        59,
+        103,
+        198,
+        178
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "rarity_frame",
+      "state": "normal_uncommon",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        287,
+        103,
+        213,
+        178
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "rarity_frame",
+      "state": "normal_rare",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        523,
+        100,
+        212,
+        181
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "rarity_frame",
+      "state": "normal_epic",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        759,
+        103,
+        211,
+        178
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "rarity_frame",
+      "state": "normal_heroic",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        52,
+        328,
+        210,
+        182
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "rarity_frame",
+      "state": "normal_legendary",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        289,
+        328,
+        207,
+        182
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "rarity_frame",
+      "state": "normal_mythic",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        516,
+        328,
+        228,
+        182
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "rarity_frame",
+      "state": "normal_celestial",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        752,
+        328,
+        232,
+        182
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "rarity_frame",
+      "state": "normal_primordial",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        131,
+        560,
+        231,
+        193
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "rarity_frame",
+      "state": "normal_ascended",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        384,
+        535,
+        239,
+        218
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "rarity_frame",
+      "state": "normal_galactic",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        643,
+        539,
+        252,
+        214
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "card",
+      "state": "normal",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        27,
+        805,
+        285,
+        338
+      ]
+    },
+    {
+      "kind": "state",
+      "component": "card",
+      "state": "loading",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [27, 805, 285, 338]
+    },
+    {
+      "kind": "state",
+      "component": "card",
+      "state": "empty",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [27, 805, 285, 338]
+    },
+    {
+      "kind": "sample",
+      "component": "list_row",
+      "state": "normal",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        325,
+        809,
+        673,
+        114
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "list_row",
+      "state": "normal_hire",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        325,
+        927,
+        673,
+        108
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "list_row",
+      "state": "normal_wounded",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        325,
+        1037,
+        673,
+        101
+      ]
+    },
+    {
+      "kind": "screen",
+      "component": "list_row",
+      "state": "normal_squad",
+      "sheet": "docs/ui/baseline/screens/squad.webp",
+      "rect": [
+        44,
+        662,
+        956,
+        133
+      ]
+    },
+    {
+      "kind": "sample",
+      "component": "window",
+      "state": "normal",
+      "sheet": "docs/ui/baseline/kit/frames-containers.webp",
+      "rect": [
+        18,
+        1153,
+        986,
+        376
+      ]
+    },
+    {
+      "kind": "mark",
+      "component": "state_marks",
+      "state": "locked",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        753,
+        153,
+        34,
+        38
+      ]
+    },
+    {
+      "kind": "mark",
+      "component": "state_marks",
+      "state": "new",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        607,
+        601,
+        38,
+        45
+      ]
+    },
+    {
+      "kind": "mark",
+      "component": "state_marks",
+      "state": "notification",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        766,
+        592,
+        48,
+        50
+      ]
+    },
+    {
+      "kind": "mark",
+      "component": "state_marks",
+      "state": "loading",
+      "sheet": "docs/ui/baseline/kit/controls.webp",
+      "rect": [
+        908,
+        183,
+        51,
+        47
+      ]
+    },
+    {
+      "kind": "screen",
+      "component": "element_badge",
+      "state": "normal_fire",
+      "sheet": "docs/ui/baseline/screens/squad.webp",
+      "rect": [
+        55,
+        668,
+        54,
+        55
+      ]
+    },
+    {
+      "kind": "screen",
+      "component": "element_badge",
+      "state": "normal_ice",
+      "sheet": "docs/ui/baseline/screens/squad.webp",
+      "rect": [
+        55,
+        798,
+        54,
+        55
+      ]
+    },
+    {
+      "kind": "screen",
+      "component": "element_badge",
+      "state": "normal_neutral",
+      "sheet": "docs/ui/baseline/screens/squad.webp",
+      "rect": [
+        55,
+        930,
+        54,
+        55
+      ]
+    },
+    {
+      "kind": "screen",
+      "component": "mode_bar",
+      "state": "normal",
+      "sheet": "docs/ui/baseline/screens/daily-boss.webp",
+      "rect": [
+        15,
+        0,
+        997,
+        110
+      ]
+    },
+    {
+      "kind": "screen",
+      "component": "stake_plate",
+      "state": "normal",
+      "sheet": "docs/ui/baseline/screens/daily-boss.webp",
+      "rect": [
+        465,
+        304,
+        539,
+        114
+      ]
+    },
+    {
+      "kind": "screen",
+      "component": "path_souls",
+      "state": "normal",
+      "sheet": "docs/ui/baseline/screens/return.webp",
+      "rect": [
+        170,
+        210,
+        745,
+        385
+      ]
+    },
+    {
+      "kind": "screen",
+      "component": "power_gain",
+      "state": "normal",
+      "sheet": "docs/ui/baseline/screens/return.webp",
+      "rect": [
+        36,
+        588,
+        952,
+        124
+      ]
+    },
+    {
+      "kind": "screen",
+      "component": "start_stage",
+      "state": "normal",
+      "sheet": "docs/ui/baseline/screens/return.webp",
+      "rect": [
+        56,
+        728,
+        904,
+        92
+      ]
+    },
+    {
+      "kind": "screen",
+      "component": "lost",
+      "state": "normal",
+      "sheet": "docs/ui/baseline/screens/return.webp",
+      "rect": [
+        14,
+        830,
+        458,
+        266
+      ]
+    },
+    {
+      "kind": "screen",
+      "component": "kept",
+      "state": "normal",
+      "sheet": "docs/ui/baseline/screens/return.webp",
+      "rect": [
+        486,
+        830,
+        524,
+        266
+      ]
+    },
+    {
+      "kind": "screen",
+      "component": "transfer_text",
+      "state": "normal",
+      "sheet": "docs/ui/baseline/screens/return.webp",
+      "rect": [
+        88,
+        1445,
+        848,
+        42
+      ]
+    }
+  ]
+}

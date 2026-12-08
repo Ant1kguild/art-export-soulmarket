@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://ui/kit/list_sample.tscn" id="1"]
+
+[node name="ListSampleEN" instance=ExtResource("1")]
+language = "en"

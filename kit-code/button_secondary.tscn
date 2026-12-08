@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/kit/kit_button.gd" id="2_script"]
+[ext_resource type="PackedScene" path="res://ui/kit/kit_button_content.tscn" id="3_content"]
+
+[node name="ButtonSecondary" type="Button"]
+theme = ExtResource("1_theme")
+theme_type_variation = &"SecondaryButton"
+mouse_default_cursor_shape = 2
+script = ExtResource("2_script")
+frame_height_pt = 44
+action_label = "kit.button.secondary.action"
+
+[node name="Body" type="Panel" parent="."]
+mouse_filter = 2
+
+[node name="FocusFrame" type="Panel" parent="."]
+visible = false
+mouse_filter = 2
+
+[node name="Content" parent="." instance=ExtResource("3_content")]

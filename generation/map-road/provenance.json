@@ -1,0 +1,18 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen), codex-cli 0.171.0",
+  "date": "2026-11-30",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/screens/S02/map.webp"
+  ],
+  "sources": {
+    "road": {
+      "path": "sources/road.webp",
+      "sha256": "05a037ed2753724c803b1bf58ae151352e967b1841f2b4c797c5559a15ad5110"
+    }
+  },
+  "files": {
+    "map/road.webp": "87d66b48322cf3f4c3b963e910a68dcd57e67d166c71004997ed9f45cc713ce7"
+  }
+}

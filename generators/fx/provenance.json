@@ -1,0 +1,362 @@
+{
+  "work": "S06-10",
+  "date": "2026-11-29",
+  "license": "Свой ресурс",
+  "generator": "assets/src/fx/generate_core_fx.py",
+  "seed": 610,
+  "webp_options": {
+    "format": "WEBP",
+    "lossless": true,
+    "exact": true,
+    "method": 6
+  },
+  "frame_size": [
+    128,
+    128
+  ],
+  "godot_verification_file": "review/godot_fx_verification.json",
+  "effects": {
+    "mark_hit": {
+      "frames": 8,
+      "grid": [
+        4,
+        2
+      ],
+      "duration_sec": 0.12,
+      "baked_hex": [
+        "#F2E8A0"
+      ]
+    },
+    "critical_hit": {
+      "frames": 10,
+      "grid": [
+        5,
+        2
+      ],
+      "duration_sec": 0.25,
+      "baked_hex": [
+        "#E5463C"
+      ]
+    },
+    "enemy_death": {
+      "role": "base_dissolve",
+      "frames": 12,
+      "grid": [
+        4,
+        3
+      ],
+      "duration_sec": 0.65,
+      "no_blood": true,
+      "baked_hex": [
+        "#EEE5C9",
+        "#B8B2A3"
+      ],
+      "reward_layers": {
+        "gold": "enemy_death_gold",
+        "souls": "enemy_death_soul"
+      }
+    },
+    "enemy_death_gold": {
+      "role": "reward_layer",
+      "reward_type": "gold",
+      "frames": 12,
+      "grid": [
+        4,
+        3
+      ],
+      "duration_sec": 0.65,
+      "no_blood": true,
+      "baked_hex": [
+        "#E0A53A"
+      ]
+    },
+    "enemy_death_soul": {
+      "role": "reward_layer",
+      "reward_type": "souls",
+      "frames": 12,
+      "grid": [
+        4,
+        3
+      ],
+      "duration_sec": 0.65,
+      "no_blood": true,
+      "baked_hex": [
+        "#CFE7FF"
+      ]
+    }
+  },
+  "budgets": {
+    "draw_calls_per_effect": 1,
+    "draw_calls_per_layer": 1,
+    "max_draw_calls_enemy_death": 3,
+    "triangles_per_effect": 2,
+    "triangles_per_layer": 2,
+    "max_triangles_enemy_death": 6,
+    "battle_draw_calls_limit": 80,
+    "atlas_vram_bytes": 3538944,
+    "atlas_disk_bytes": 145080,
+    "total_game_fx_disk_bytes": 293181,
+    "particle_pool_low_quality": 40,
+    "particle_pool_high_quality": 120
+  },
+  "source_artifacts": {
+    "core_fx.gdshader": "ef15cbf24b6a930bf1b0496dc9d758855aa15b432a39655d262e1d8b6a54b149",
+    "core_fx.gdshader.uid": "0ffcee14a9dadce344ca66072faa82b6e9c2433a4111b85f3c4c532a5162f9d5",
+    "frames/mark_hit_sheet.png": "5494b7fdd5e489e4659b20e7ff5c2d313ec92259db5569b918d255461e2a3c47",
+    "frames/critical_hit_sheet.png": "a459482fc6cd0f3be8d31d53c593d713ac3ad77a1514c485579b71480fa4a7e8",
+    "frames/enemy_death_sheet.png": "f0c8f540f5f1b9c750c85e5ce9352ba895a5b07d065d1b33617ac0542d4d47d0",
+    "frames/enemy_death_gold_sheet.png": "265450505b2727ed1842a15a6eca8b1d3012c099398fa35960d9ba58f342def8",
+    "frames/enemy_death_soul_sheet.png": "9e46ee0766c30bcc8154702d85449e8d3710e3c4891fa163ee1715391eedc246",
+    "review/fx_color_compare.png": "f4ae46011b698d3f3bf07f990712eecaaf815a9b3e32a2cb62d8b65f162bb68b"
+  },
+  "game_files": {
+    "fx/core_fx.gdshader": {
+      "bytes": 1295,
+      "sha256": "ef15cbf24b6a930bf1b0496dc9d758855aa15b432a39655d262e1d8b6a54b149"
+    },
+    "fx/core_fx.gdshader.uid": {
+      "bytes": 20,
+      "sha256": "0ffcee14a9dadce344ca66072faa82b6e9c2433a4111b85f3c4c532a5162f9d5"
+    },
+    "fx/critical_hit_00.webp": {
+      "bytes": 1724,
+      "sha256": "317d036908064d06e4f68741b2eb17ae44c5d4b38d760cfdba24b5eb6bb76d9a"
+    },
+    "fx/critical_hit_01.webp": {
+      "bytes": 4444,
+      "sha256": "f27c4af86f4372163d614fb41825e75eb2a78a81e1c1ed621dbd6000a196a876"
+    },
+    "fx/critical_hit_02.webp": {
+      "bytes": 7028,
+      "sha256": "287064b3e45743d78fb1c9ddc954b8971f70b8784aee746791cb166c4770cca6"
+    },
+    "fx/critical_hit_03.webp": {
+      "bytes": 8082,
+      "sha256": "e7df4d1ba009f8c2bea1ac7e3330270f4835714c61f703c4375c17b593792000"
+    },
+    "fx/critical_hit_04.webp": {
+      "bytes": 10280,
+      "sha256": "61bf8c51e4684cdad2f19b17058edb876bd46ed2a50364301b7aacb287a72d71"
+    },
+    "fx/critical_hit_05.webp": {
+      "bytes": 7810,
+      "sha256": "f79498b35e287d1011c18f4f1d1306b196f6f9fe0616401604b3dd5458b5894a"
+    },
+    "fx/critical_hit_06.webp": {
+      "bytes": 6510,
+      "sha256": "09bcc844df27917ce8271b9070f301e87456513de0326a904005296f328498c5"
+    },
+    "fx/critical_hit_07.webp": {
+      "bytes": 3204,
+      "sha256": "a3562f9bd48318140cd9bea30821e74c64fcef30ed564102d6a39acbfda38837"
+    },
+    "fx/critical_hit_08.webp": {
+      "bytes": 2698,
+      "sha256": "78f989c4bfcfa8ffef83fe31a30ca6c1e10e13adcd0637f377e71dfab3f2d993"
+    },
+    "fx/critical_hit_09.webp": {
+      "bytes": 1868,
+      "sha256": "8e8b720aca3909dedd853414f06844c75cfeaa86916fa5b11955e4c10842ca7e"
+    },
+    "fx/critical_hit_atlas.webp": {
+      "bytes": 53218,
+      "sha256": "f43e05a4fa56d9a63e29a9466d349db8b1d15395371be85ffab7e7e70b2e48da"
+    },
+    "fx/enemy_death_00.webp": {
+      "bytes": 1166,
+      "sha256": "62b950817f2c992598e1d13e8b193f9e66ef1ff733660f0f712b1cbf3d1b86a8"
+    },
+    "fx/enemy_death_01.webp": {
+      "bytes": 1654,
+      "sha256": "f322e785ced7e27d6b020ea7f0a23808c3a58ec444e4bc1e848e2fe95aba804a"
+    },
+    "fx/enemy_death_02.webp": {
+      "bytes": 3750,
+      "sha256": "b1c40fe456b260c64bbfdeb7349444c293c67ae4a68b1f306c5d04139e7ccdb0"
+    },
+    "fx/enemy_death_03.webp": {
+      "bytes": 7820,
+      "sha256": "0c32d3470a2da8d0a2a5a1d055714dc8bdace8f45028606e498a2f75218e5d0b"
+    },
+    "fx/enemy_death_04.webp": {
+      "bytes": 7970,
+      "sha256": "1bbfcd289cb097c4d50241855781e801f5db95ea4438ef34682b58a03dd68898"
+    },
+    "fx/enemy_death_05.webp": {
+      "bytes": 6780,
+      "sha256": "47fc8c5e5f6d895ae4c5bdb380ad9d01bac610a2fbd74bf60b8b6b87373c0ef1"
+    },
+    "fx/enemy_death_06.webp": {
+      "bytes": 3960,
+      "sha256": "49624b436c5c9d7a9250cfd168732fee21620de6358553d342e3738872f99ec1"
+    },
+    "fx/enemy_death_07.webp": {
+      "bytes": 2512,
+      "sha256": "cf896708a535c35b59a681df6c9d45453a606ed618b73de0a965dca4234180cc"
+    },
+    "fx/enemy_death_08.webp": {
+      "bytes": 732,
+      "sha256": "b64a8863144878ae77457b2bade24ad49965098175f020548981d528a057c14a"
+    },
+    "fx/enemy_death_09.webp": {
+      "bytes": 198,
+      "sha256": "0b6ae6e699fb90a5957ddc709a3289ab401fd87e30cbb80fbb07bf0c2d910e80"
+    },
+    "fx/enemy_death_10.webp": {
+      "bytes": 178,
+      "sha256": "4688464d9ae6c9827052457d7371a349a00f363c2756a9fab9f45655122e54b2"
+    },
+    "fx/enemy_death_11.webp": {
+      "bytes": 164,
+      "sha256": "dc45274dd520852119f6c2e0448fab0d95fd866269116a93ba078e94292a03b9"
+    },
+    "fx/enemy_death_atlas.webp": {
+      "bytes": 39976,
+      "sha256": "80f18f560ad0b0aa8e5f92859f32779cae931c84c57ab27b45d78fe92f90294d"
+    },
+    "fx/enemy_death_gold_00.webp": {
+      "bytes": 40,
+      "sha256": "870b1e0cdc6c05e8e41db7f365ce5927b83b4917d061aa47efae33491aa5ca5a"
+    },
+    "fx/enemy_death_gold_01.webp": {
+      "bytes": 390,
+      "sha256": "b7d9ac32891c5cf3467d01fd6391540441d31c63c51ba8f75e987e070bdac8b6"
+    },
+    "fx/enemy_death_gold_02.webp": {
+      "bytes": 940,
+      "sha256": "8353e091bf9dbd5ad9fff12d42e302341499ae58772c90626a59cf2de8db4a57"
+    },
+    "fx/enemy_death_gold_03.webp": {
+      "bytes": 1334,
+      "sha256": "a6e1ec202951291ce7353b4281f1a16a60391ecfad5113f6ff595d52da99f02b"
+    },
+    "fx/enemy_death_gold_04.webp": {
+      "bytes": 1378,
+      "sha256": "0a338fdfef0406f4563e57eddaaf0cf9229e53480b4a4f76bb97283b851c28c8"
+    },
+    "fx/enemy_death_gold_05.webp": {
+      "bytes": 1242,
+      "sha256": "63fe2afd754658d5a226ffc72e785bb100dde8337ee83b6926284ef1b9612543"
+    },
+    "fx/enemy_death_gold_06.webp": {
+      "bytes": 976,
+      "sha256": "035b1bc308176ec9c3fa9dfcd6eabcc5f71436a2742e28775f549d41c7f94b47"
+    },
+    "fx/enemy_death_gold_07.webp": {
+      "bytes": 336,
+      "sha256": "2d23cc89f17f71f6f37945e412454d54f51241b4ad8f1e0180c7481112df37de"
+    },
+    "fx/enemy_death_gold_08.webp": {
+      "bytes": 316,
+      "sha256": "64fa4d1e8aa570ccdf5bf4bf0befca396228f7ed68062e0a34d643972d7900eb"
+    },
+    "fx/enemy_death_gold_09.webp": {
+      "bytes": 308,
+      "sha256": "7ef5cfdf544479070768e8f6813b3c4cef210dfda197747be29a5fd55d7073bd"
+    },
+    "fx/enemy_death_gold_10.webp": {
+      "bytes": 296,
+      "sha256": "18559cad7db5b27ecbf0963cd72c2f04dcff17fd7db462f68c86b93150496b7e"
+    },
+    "fx/enemy_death_gold_11.webp": {
+      "bytes": 286,
+      "sha256": "5aeb92a2e5755e08842a972482cfd3747f8d71dfd88c382b3a194491fb4ee0d3"
+    },
+    "fx/enemy_death_gold_atlas.webp": {
+      "bytes": 7404,
+      "sha256": "9f733f7d76c222ac3012f2d05e92e36ad8c5f1504b008f1956c2b30bb2d7872d"
+    },
+    "fx/enemy_death_soul_00.webp": {
+      "bytes": 40,
+      "sha256": "870b1e0cdc6c05e8e41db7f365ce5927b83b4917d061aa47efae33491aa5ca5a"
+    },
+    "fx/enemy_death_soul_01.webp": {
+      "bytes": 416,
+      "sha256": "1c24b2fe78da4795ee953f5df7bbc41334856082eabaa5c4a7599d39f1f88087"
+    },
+    "fx/enemy_death_soul_02.webp": {
+      "bytes": 844,
+      "sha256": "dbdbe53bc69df4c6ee0c292afd4734447b9ca106497cf72be0e6fe0bfab81790"
+    },
+    "fx/enemy_death_soul_03.webp": {
+      "bytes": 1316,
+      "sha256": "9f804f6185ec7a2f5091d7d71176d6479ca7da39a0c1d3fe8c54b9289297cd31"
+    },
+    "fx/enemy_death_soul_04.webp": {
+      "bytes": 2394,
+      "sha256": "c38b080e3f3385d7bc52dcf0d007f5f7d2c35c3fcb8faf8033d0bcf58060e9a4"
+    },
+    "fx/enemy_death_soul_05.webp": {
+      "bytes": 2362,
+      "sha256": "0b534f2d096e5c90486e3bf257fe7406311a796e1cb4ff78e73bb601bc1aa72c"
+    },
+    "fx/enemy_death_soul_06.webp": {
+      "bytes": 2570,
+      "sha256": "730e21367913d61de9814b7b670f965ae822fe9dd96ed412ebbaa1dda8cd5f32"
+    },
+    "fx/enemy_death_soul_07.webp": {
+      "bytes": 2372,
+      "sha256": "1bc7f826daa335057c74230b620004d7a06496feaa5db28bec6607e2e35d559a"
+    },
+    "fx/enemy_death_soul_08.webp": {
+      "bytes": 1806,
+      "sha256": "e8f6efd7756f7029c935d86c061f5641123ce8163097729540e5fc50fe775556"
+    },
+    "fx/enemy_death_soul_09.webp": {
+      "bytes": 444,
+      "sha256": "a4f493343293b4d3de0f025304269be3edd986fc8c2eb2baaece76f2bc799dae"
+    },
+    "fx/enemy_death_soul_10.webp": {
+      "bytes": 432,
+      "sha256": "d4f67eaa207cef9c9f405ef5d4e42e01698a611794a6a9ec2d91631b9bbaee1a"
+    },
+    "fx/enemy_death_soul_11.webp": {
+      "bytes": 430,
+      "sha256": "b2e3cd428bb9740354eed6c728413d27b19a9853e7b50113fa5a7e66af58da47"
+    },
+    "fx/enemy_death_soul_atlas.webp": {
+      "bytes": 15836,
+      "sha256": "a347e8d1d28b3e5a0a3c726de3138ecfdbaef6016cb32d56b9e42f84118d8a8f"
+    },
+    "fx/fx_manifest.json": {
+      "bytes": 5222,
+      "sha256": "2a8280e635bb098845a6391f5f114326583f42d150ac58295c539a812bfa0058"
+    },
+    "fx/mark_hit_00.webp": {
+      "bytes": 1212,
+      "sha256": "b0c730c716a4cb1c50b0857c4f92521acee42f0ae1b66feb4afe06a693d62c83"
+    },
+    "fx/mark_hit_01.webp": {
+      "bytes": 3080,
+      "sha256": "b32fb98d0b54efead54534158d28a93ed7b3e4a8f8c9993755aac301bd8b1722"
+    },
+    "fx/mark_hit_02.webp": {
+      "bytes": 5090,
+      "sha256": "8afd32e96f9358217e2c169539a7929f99bcbc8dc4c60da4e1f41d0301762173"
+    },
+    "fx/mark_hit_03.webp": {
+      "bytes": 6454,
+      "sha256": "70ccf90e8f4075c6d5bc6ba02233ce1b8d9001e98e937a0b70ca940699eff158"
+    },
+    "fx/mark_hit_04.webp": {
+      "bytes": 4096,
+      "sha256": "157eecce780b49b3b180010eac32a4b02c780749dc9331ab0299df76dfc64637"
+    },
+    "fx/mark_hit_05.webp": {
+      "bytes": 3760,
+      "sha256": "cec70cff947de29eba5355c0ac05de0a28d5f6b58de98aa9a431164c0d71656d"
+    },
+    "fx/mark_hit_06.webp": {
+      "bytes": 2410,
+      "sha256": "ecb4817184a20163a79fa36338d0203b56b41b2f5be394bd4e58e6b2b794461d"
+    },
+    "fx/mark_hit_07.webp": {
+      "bytes": 1662,
+      "sha256": "69033ca696891f0866ba4985555b33f943aeef1eff857033e3303355f161c029"
+    },
+    "fx/mark_hit_atlas.webp": {
+      "bytes": 28646,
+      "sha256": "1b983c2d58d1e969ef0ef6a535d053602193f390c74f85915c5acb583cb73f1c"
+    }
+  }
+}

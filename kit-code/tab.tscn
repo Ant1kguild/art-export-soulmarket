@@ -1,0 +1,81 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/kit/tab.gd" id="2_script"]
+[ext_resource type="PackedScene" path="res://ui/kit/state_marks.tscn" id="3_marks"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/hud_counter_blank_2x.png" id="4_dot"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/tab_squad_2x.png" id="5_squad"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/message_success_2x.png" id="6_selected"]
+
+[sub_resource type="AtlasTexture" id="SquadGlyph"]
+atlas = ExtResource("5_squad")
+region = Rect2(4, 32, 120, 63)
+filter_clip = true
+
+[node name="Tab" type="TextureButton"]
+custom_minimum_size = Vector2(0, 152)
+size_flags_horizontal = 3
+mouse_default_cursor_shape = 2
+theme = ExtResource("1_theme")
+script = ExtResource("2_script")
+icon_texture = SubResource("SquadGlyph")
+
+[node name="Frame" type="Panel" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+theme_type_variation = &"TabNormal"
+
+[node name="Content" type="Control" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Icon" type="TextureRect" parent="Content"]
+anchor_left = 0.5
+anchor_right = 0.5
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Label" type="Label" parent="Content"]
+anchor_right = 1.0
+grow_vertical = 2
+mouse_filter = 2
+theme_type_variation = &"TabLabel"
+text = "kit.tab.squad"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StateMarks" parent="Content" instance=ExtResource("3_marks")]
+visible = false
+anchor_left = 1.0
+anchor_right = 1.0
+mark = &"CounterBadge"
+
+[node name="Dot" type="TextureRect" parent="Content"]
+visible = false
+anchor_left = 1.0
+anchor_right = 1.0
+mouse_filter = 2
+texture = ExtResource("4_dot")
+expand_mode = 1
+
+[node name="SelectionHint" type="TextureRect" parent="Content"]
+visible = false
+mouse_filter = 2
+texture = ExtResource("6_selected")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="FocusFrame" type="Panel" parent="."]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+theme_type_variation = &"TabFocusOutline"
+
+[node name="Count" parent="Content/StateMarks/CounterBadge" index="0"]
+theme_type_variation = &"TabCounterLabel"
+
+[editable path="Content/StateMarks"]

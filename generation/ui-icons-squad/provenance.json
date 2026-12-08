@@ -1,0 +1,112 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-27",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/screens/squad.webp",
+    "docs/ui/baseline/screens/return.webp"
+  ],
+  "sources": {
+    "ability": {
+      "path": "sources/ability.png",
+      "sha256": "4ba6037c5b43cadc4abb3c07841c078fabbcbeed81f7627b38fa790fe700a333",
+      "prompt": "prompt.md#ability"
+    },
+    "depth": {
+      "path": "sources/depth.png",
+      "sha256": "9e1a2d68c0e1426241642b37c020ead1aebbe6167fb99f8e40dc463ab5f55771",
+      "prompt": "prompt.md#depth"
+    },
+    "filter": {
+      "path": "sources/filter.png",
+      "sha256": "d60c5802bd48fe24df6b54f9a67d5712ae5f4ec0db4ad363e076001570907068",
+      "prompt": "prompt.md#filter"
+    },
+    "gear": {
+      "path": "sources/gear.png",
+      "sha256": "3e2b8f2991b99f3b2f303b6484bfe5eb906636eceeda345c9ce09119c6040301",
+      "prompt": "prompt.md#gear"
+    },
+    "gold": {
+      "path": "sources/gold.png",
+      "sha256": "63a1c67b50e7a96cf49fdb03d811e1ca726f5a9e3ce01fc533ef6f28b18c52c0",
+      "prompt": "prompt.md#gold"
+    },
+    "heal": {
+      "path": "sources/heal.png",
+      "sha256": "e7fe0e1ad9a0f11f97fef37b30336f22e495db8399928aa76adb6a01f5818300",
+      "prompt": "prompt.md#heal"
+    },
+    "hero_levels": {
+      "path": "sources/hero_levels.png",
+      "sha256": "e29c9b19b05203d9fadc91781de3c35614e8c96a0c3815772764bfa3ca14a8b9",
+      "prompt": "prompt.md#hero_levels"
+    },
+    "mark_level": {
+      "path": "sources/mark_level.png",
+      "sha256": "889c0bcfef2ec0965c596b0cfc4028a257071971002c8faa0c9e681657466bcf",
+      "prompt": "prompt.md#mark_level"
+    },
+    "party": {
+      "path": "sources/party.png",
+      "sha256": "cfe124b9afb70b965698600314fb324e68a89f80b652e9b4edb86db24d43656f",
+      "prompt": "prompt.md#party"
+    },
+    "ranks": {
+      "path": "sources/ranks.png",
+      "sha256": "0ef43db48d1f86eb16239a424014660b30c8503138e647bd6df459c7834fc145",
+      "prompt": "prompt.md#ranks"
+    },
+    "relics": {
+      "path": "sources/relics.png",
+      "sha256": "9c9cfc135284d0f8b532b49d866d58c6baf2cf8a89e007a41a1a5134c3ece8d3",
+      "prompt": "prompt.md#relics"
+    },
+    "stars": {
+      "path": "sources/stars.png",
+      "sha256": "df897ab8e549525749eab60ec550da36b035897b4720d06eb8a88f66784729f9",
+      "prompt": "prompt.md#stars"
+    },
+    "upgrade": {
+      "path": "sources/upgrade.png",
+      "sha256": "7ec3e40378fcd835e5eed7d830f048948a70d7da66da56f988ea48ac5aaa1616",
+      "prompt": "prompt.md#upgrade"
+    },
+    "wounded": {
+      "path": "sources/wounded.png",
+      "sha256": "3c3abfa75ae3f850949328eb6f81b04fca28ef1e1a3a0c603174a1ca8e13f782",
+      "prompt": "prompt.md#wounded"
+    }
+  },
+  "files": {
+    "ui/icons/squad_ability_1x.png": "ed707d62d9c19ecf73963ee02c7f09f7928e316aa3f5a3127bef61b1d8226405",
+    "ui/icons/squad_ability_2x.png": "04856f62bef3a0fc078da9e4ae5e310291fa7c6694bc3529acfdb401d146e4d8",
+    "ui/icons/squad_depth_1x.png": "99a45ebea4abd70e3bd0263354c68a6ec4ddb57574509088e942932b48d01643",
+    "ui/icons/squad_depth_2x.png": "f48b5446305ee4c3529518d85784a4fe51d4c69797daeeafa62f9693e2eedba7",
+    "ui/icons/squad_filter_1x.png": "ac28291438b6e4f99c05d5b1f8799d23498671fd6fc4a4cba192c4de63c26e1d",
+    "ui/icons/squad_filter_2x.png": "c0b23c72b5f34cf54ba9fb4fb01adadfcd69012b4fc9359751d929da2f04962a",
+    "ui/icons/squad_gear_1x.png": "93435aaf06e33d5b76b1f19b738c0adf2812c3c0e33af030a1e363eec9c164cc",
+    "ui/icons/squad_gear_2x.png": "e7ca69ca432b104e37dfe5a7b8847d5bca1269f8aa08d8a67beb1c46fcaf66f5",
+    "ui/icons/squad_gold_1x.png": "a969c957eb7c0c1d86c166bba41653a1d1210606dc6a6007a3bda7339aba977a",
+    "ui/icons/squad_gold_2x.png": "482c20869a99ef3c4b62bc4f8587ebabfc7fa278978c1ffea5614d51baeb9c1f",
+    "ui/icons/squad_heal_1x.png": "c1ceb28fc1ee43b2ef4e10f9fb992d9f893ff73c7875292549335b1c368f380f",
+    "ui/icons/squad_heal_2x.png": "1b1e6d390bd03f7b58a93149e295dc52cfe0cab999bf56298006f552cea82f87",
+    "ui/icons/squad_hero_levels_1x.png": "a3c9db676885ef26f1f1e0d9be7750368dcc18260b87f398624a1198cb88c378",
+    "ui/icons/squad_hero_levels_2x.png": "361703a232eb362d8523fa9b873d10a22b75c250629d7772c993d2a11ee3c21b",
+    "ui/icons/squad_mark_level_1x.png": "968905e7066ea02c4f3d1d5c9c6d85e4d4c264e40e8ec752f0e698be26f4d0cc",
+    "ui/icons/squad_mark_level_2x.png": "7bf45d35b61a2f41faef189ee3e178868f7d05eeb46ceadbd83a325c912a8c0c",
+    "ui/icons/squad_party_1x.png": "c3a1a024a80b3037c0834fb9852aa31ab4be57acf469cf2e315f8b37466b04d3",
+    "ui/icons/squad_party_2x.png": "9347005279b333406ac917d7efdde819377bbc8b96a6cbdfffb4ea86c9e6a1de",
+    "ui/icons/squad_ranks_1x.png": "0c34e97a858af541742277dc864ed20c9b0189dacb5c42db36dc8ae8ceda8c89",
+    "ui/icons/squad_ranks_2x.png": "7194da308c29fa607cc6dbe3a8dc89184801685f49a735c1b64a0698f5e17205",
+    "ui/icons/squad_relics_1x.png": "3f074e8562033482d3b18f4158a80c9f28b0119fa43c9f0f99b9e84f1f975291",
+    "ui/icons/squad_relics_2x.png": "116f7357d8956f7a956fb549a58e63ed67b114a07c926134cd742e7e4756062e",
+    "ui/icons/squad_stars_1x.png": "52232a3d9fcd7af15ab4be304b74ab506af640b7fa9f76f2e1e7a6d9d14e6d1e",
+    "ui/icons/squad_stars_2x.png": "2fe7ebe19e95adf3fbcaee15013fd2b6d26c8851c7bbfe476254dbb386fdc3c6",
+    "ui/icons/squad_upgrade_1x.png": "1fd9c8ea25067de09261b67a8ddfaf613310d3f6df8e325545654fcf4440a5ba",
+    "ui/icons/squad_upgrade_2x.png": "25cf144e64ee5f46c5620957f38a0d63b55417c5d6c9c9a062270b42897f05e3",
+    "ui/icons/squad_wounded_1x.png": "6464b7709fe2b5b5f74a1ed65071787ecd7663ce83772b6ed3952711fb2a4846",
+    "ui/icons/squad_wounded_2x.png": "cff5e052696ad4d29fc35fde69b215b6ddaa6a7724abde651af6118e9f806ad2"
+  }
+}

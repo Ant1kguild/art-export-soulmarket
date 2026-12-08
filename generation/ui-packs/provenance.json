@@ -1,0 +1,299 @@
+{
+  "model": "OpenAI Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-12-07",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/prompts/brief-icons.md"
+  ],
+  "inputs": [
+    "game/assets/ui/icons/currency_crystals_2x.png",
+    "game/assets/ui/icons/currency_rank_dust_2x.png",
+    "game/assets/ui/icons/currency_hero_shards_2x.png",
+    "game/assets/ui/icons/chests/crystal_chest_2x.png",
+    "game/assets/ui/frames/common.webp",
+    "game/assets/ui/frames/epic.webp"
+  ],
+  "sources": {
+    "cover_crystals_handful": {
+      "path": "sources/cover_crystals_handful.webp",
+      "sha256": "70dc7f80bf98b06ffba710a3866ec0dd30eda42715102312662fe9cafb714982",
+      "crop": [
+        128,
+        112,
+        1280,
+        800
+      ],
+      "game_files": [
+        "ui/packs/cover_packcrystalshandful_1x.png",
+        "ui/packs/cover_packcrystalshandful_2x.png"
+      ]
+    },
+    "cover_crystals_bundle": {
+      "path": "sources/cover_crystals_bundle.webp",
+      "sha256": "0b0a5eb8bd6ab1ba263a145cfa4fb1c60c972fc90560c36b8face86a5eab09fc",
+      "crop": [
+        128,
+        112,
+        1280,
+        800
+      ],
+      "game_files": [
+        "ui/packs/cover_packcrystalsbundle_1x.png",
+        "ui/packs/cover_packcrystalsbundle_2x.png"
+      ]
+    },
+    "cover_crystals_satchel": {
+      "path": "sources/cover_crystals_satchel.webp",
+      "sha256": "07908053ac6fbf8649e608c5c209c70d0e931b48e98a8f1397f2f10dfde48eb5",
+      "crop": [
+        128,
+        112,
+        1280,
+        800
+      ],
+      "game_files": [
+        "ui/packs/cover_packcrystalssatchel_1x.png",
+        "ui/packs/cover_packcrystalssatchel_2x.png"
+      ]
+    },
+    "cover_crystals_coffer": {
+      "path": "sources/cover_crystals_coffer.webp",
+      "sha256": "e8c353d0bcec4cbb6d088b6ee8da187d26a6b99216cbe5ffbb55538c768bb9f1",
+      "crop": [
+        128,
+        112,
+        1280,
+        800
+      ],
+      "game_files": [
+        "ui/packs/cover_packcrystalscoffer_1x.png",
+        "ui/packs/cover_packcrystalscoffer_2x.png"
+      ]
+    },
+    "cover_crystals_treasury": {
+      "path": "sources/cover_crystals_treasury.webp",
+      "sha256": "285b25287edd2418cbb21370afadfafc41ce30345cf5d0805589ef7eb9cb3716",
+      "crop": [
+        38,
+        56,
+        1460,
+        912
+      ],
+      "game_files": [
+        "ui/packs/cover_packcrystalstreasury_1x.png",
+        "ui/packs/cover_packcrystalstreasury_2x.png"
+      ]
+    },
+    "cover_crystals_grand": {
+      "path": "sources/cover_crystals_grand.webp",
+      "sha256": "8f1f8b3756038b655ae94f8c3e74e4be3f7e8dc5e8b2e37b48c68d4df775a8fa",
+      "crop": [
+        128,
+        112,
+        1280,
+        800
+      ],
+      "game_files": [
+        "ui/packs/cover_packcrystalsgrand_1x.png",
+        "ui/packs/cover_packcrystalsgrand_2x.png"
+      ]
+    },
+    "cover_dust_4": {
+      "path": "sources/cover_dust_4.webp",
+      "sha256": "6d59e79ce4c85f869899d9da05ce446f04212492567a744cd067e8e398347fee",
+      "crop": [
+        128,
+        112,
+        1280,
+        800
+      ],
+      "game_files": [
+        "ui/packs/cover_packdust4_1x.png",
+        "ui/packs/cover_packdust4_2x.png"
+      ]
+    },
+    "cover_dust_16": {
+      "path": "sources/cover_dust_16.webp",
+      "sha256": "4aa5ab7242d54092bdab454733b552eb314be1da3edc8f41b0f395c16f7d9843",
+      "crop": [
+        128,
+        112,
+        1280,
+        800
+      ],
+      "game_files": [
+        "ui/packs/cover_packdust16_1x.png",
+        "ui/packs/cover_packdust16_2x.png"
+      ]
+    },
+    "cover_dust_80": {
+      "path": "sources/cover_dust_80.webp",
+      "sha256": "ebcc22e51dd284ae39c0c9375818d06c5d4b4d79a26c3eddf2a424c2d06f68a6",
+      "crop": [
+        128,
+        112,
+        1280,
+        800
+      ],
+      "game_files": [
+        "ui/packs/cover_packdust80_1x.png",
+        "ui/packs/cover_packdust80_2x.png"
+      ]
+    },
+    "cover_dust_400": {
+      "path": "sources/cover_dust_400.webp",
+      "sha256": "7d98e9ef4666bc745beb5b71531762ca4ef80939b4f3482229542ecda4c5d8f2",
+      "crop": [
+        128,
+        112,
+        1280,
+        800
+      ],
+      "game_files": [
+        "ui/packs/cover_packdust400_1x.png",
+        "ui/packs/cover_packdust400_2x.png"
+      ]
+    },
+    "cover_dust_1600": {
+      "path": "sources/cover_dust_1600.webp",
+      "sha256": "791fb9b427d8bbfe71118a2d2bd0efd3d7a1fe7e1098bbe1c242a3934bec886e",
+      "crop": [
+        128,
+        112,
+        1280,
+        800
+      ],
+      "game_files": [
+        "ui/packs/cover_packdust1600_1x.png",
+        "ui/packs/cover_packdust1600_2x.png"
+      ]
+    },
+    "cover_altar_1": {
+      "path": "sources/cover_altar_1.webp",
+      "sha256": "15b1ed2ecdd6d33496a7eba79332d5b494f4e16dd7bc449695721cfa976fa598",
+      "crop": [
+        128,
+        112,
+        1280,
+        800
+      ],
+      "game_files": [
+        "ui/packs/cover_packaltar1_1x.png",
+        "ui/packs/cover_packaltar1_2x.png"
+      ]
+    },
+    "cover_altar_2": {
+      "path": "sources/cover_altar_2.webp",
+      "sha256": "33ad9e0dc799bf03c5bdcc5f2bfd9b3740719da188b8167e43b3e96086737c6e",
+      "crop": [
+        128,
+        112,
+        1280,
+        800
+      ],
+      "game_files": [
+        "ui/packs/cover_packaltar2_1x.png",
+        "ui/packs/cover_packaltar2_2x.png"
+      ]
+    },
+    "token_back": {
+      "path": "sources/token_back.webp",
+      "sha256": "ed6d356f1c5fdb3ed8d29139da957f6ff6901effbebe537216196fe8156f36d0",
+      "game_files": [
+        "ui/packs/token_back_1x.png",
+        "ui/packs/token_back_2x.png"
+      ]
+    },
+    "token_face_common": {
+      "path": "sources/token_face_common.webp",
+      "sha256": "c1b4b2174e6bdecb9e979d2be72cab87862450895e02ef5eefe557522e03cbe2",
+      "game_files": [
+        "ui/packs/token_face_common_1x.png",
+        "ui/packs/token_face_common_2x.png"
+      ]
+    },
+    "token_face_high": {
+      "path": "sources/token_face_high.webp",
+      "sha256": "667c5708066796b629c5ddb9ada8c7835e3d1220992d0862cdb5d542b196a800",
+      "game_files": [
+        "ui/packs/token_face_high_1x.png",
+        "ui/packs/token_face_high_2x.png"
+      ]
+    },
+    "token_face_hero": {
+      "path": "sources/token_face_hero.webp",
+      "sha256": "b867997cfeb290e910b55b56acbbe03b299947e663a01d85242a4b21b063946e",
+      "game_files": [
+        "ui/packs/token_face_hero_1x.png",
+        "ui/packs/token_face_hero_2x.png"
+      ]
+    },
+    "badge_best_value": {
+      "path": "sources/badge_best_value.webp",
+      "sha256": "11805e0ba2323d3098f80c3b5d3e2d97707eec02d0c6b285e0f63eaef1fe7999",
+      "game_files": [
+        "ui/icons/badge_best_value_1x.png",
+        "ui/icons/badge_best_value_2x.png"
+      ]
+    },
+    "badge_select": {
+      "path": "sources/badge_select.webp",
+      "sha256": "ce6fcc1675efd4239fc968413c4c46e4d783e0ff8f5ef24adea328b5cd20b684",
+      "game_files": [
+        "ui/icons/badge_select_1x.png",
+        "ui/icons/badge_select_2x.png"
+      ]
+    },
+    "badge_guarantee": {
+      "path": "sources/badge_guarantee.webp",
+      "sha256": "0f976419d5f799a16482e563906d31af2db1b2062a6a17cd8bfd8da47cbd4374",
+      "game_files": [
+        "ui/icons/badge_guarantee_1x.png",
+        "ui/icons/badge_guarantee_2x.png"
+      ]
+    }
+  },
+  "files": {
+    "ui/packs/cover_packcrystalshandful_2x.png": "9eeefa00ff8a52dfb9c287ab68cc1a6217da380d6db880f90ace2ceb15b84237",
+    "ui/packs/cover_packcrystalshandful_1x.png": "ad39c9df52c4da3745c3e400b0d29d37d0e1a2f329cbefed665f219287f38d63",
+    "ui/packs/cover_packcrystalsbundle_2x.png": "44ee3d33e7257c94d24680e431c3e4204469e6e84d2ce8dd5b468d1cd8744a09",
+    "ui/packs/cover_packcrystalsbundle_1x.png": "cb6cbedf9726f92429262e2d87f00ee4168cec9167536be370a851dbb7d57786",
+    "ui/packs/cover_packcrystalssatchel_2x.png": "1aeb686769d1073272971331f8a246a65470d0376efac09f7f411227ea3acb59",
+    "ui/packs/cover_packcrystalssatchel_1x.png": "95fec8626def6740594b73dd0dd7e0ce289104602b3e26618d413d6a541dcddc",
+    "ui/packs/cover_packcrystalscoffer_2x.png": "7ee7c23c1e5aa88c78028b2b5c184772dfa69d9cfa9e2fa1106757a4bbfe1e45",
+    "ui/packs/cover_packcrystalscoffer_1x.png": "0d85e3c356cc21987537f5a491afd8d2397e135f4be97c97576d911d9ff202cf",
+    "ui/packs/cover_packcrystalstreasury_2x.png": "1218643fedbc7c159deadca8f257ab65322ba6380cc7571b6ae9c260b689fe9a",
+    "ui/packs/cover_packcrystalstreasury_1x.png": "db9d3df733846f12ff017af9e15cf10eba9fd6c267aeb070bf747eb3dedb9c7d",
+    "ui/packs/cover_packcrystalsgrand_2x.png": "b2f8830fa920083e99e8c2d46131b1b6c4742b6f425e0327ac159697c74b507c",
+    "ui/packs/cover_packcrystalsgrand_1x.png": "22790e50c4255596ffd54dab6da4981102b62747fcd0568c28dc84cfe0300a5c",
+    "ui/packs/cover_packdust4_2x.png": "250118cd04388478068a7bbda2a2a96d86b71fe34e7a76f5ba06c00dd1610465",
+    "ui/packs/cover_packdust4_1x.png": "343dadfe6f87c774f4aa49cf9e0f3e87eb6e8246b89b915dc5a3a537f818567c",
+    "ui/packs/cover_packdust16_2x.png": "7b7fe7f770180c6097c0c0ddbaee39ff2d87bb0ff5a9bc5c6b4a0d287840a7a8",
+    "ui/packs/cover_packdust16_1x.png": "de058ab4a4cfa93834b547019c40d861adc625693140cf3725fe4e38a729660a",
+    "ui/packs/cover_packdust80_2x.png": "8d889ba8676bfc744a8edf1569731eb94831dfd2638fe3563760b45ae84eb1f6",
+    "ui/packs/cover_packdust80_1x.png": "d82cc1fefed6e2bd05e19cb4128dbe0cccacac21dd7d3be18a6834acf97599dc",
+    "ui/packs/cover_packdust400_2x.png": "2354a1d92e54a82704a53b9f480edcc979a207ea3396c5aa5ba37acc46b96737",
+    "ui/packs/cover_packdust400_1x.png": "d8cca8d3f8d6420c811469d08360ed4e70275c4b8a208caa4275cfb15e87e0b3",
+    "ui/packs/cover_packdust1600_2x.png": "8e033d870f6361a17a1c987152da0a64bd73c068c97a1211fd120240e6730dfb",
+    "ui/packs/cover_packdust1600_1x.png": "815bd08badec0ec845c2ab244951fd88c4176275444b2085d3712379098abf71",
+    "ui/packs/cover_packaltar1_2x.png": "f11ffa97890a4b83009d02a0f2054479dd2d341c6e069c8b77c460c5d1a79ef4",
+    "ui/packs/cover_packaltar1_1x.png": "12c5a43b74042bf9df88f5de5c6c00ce52a0492ef32463e356a45a23cf6b7bb7",
+    "ui/packs/cover_packaltar2_2x.png": "31ee591f492394769048bfd780ded653a39d377258bb30577aa15f0e4ab6be47",
+    "ui/packs/cover_packaltar2_1x.png": "1b971820336683ded2dbf18027a92c84d9dc7b25c6642ee6c33cee5570e1c208",
+    "ui/packs/token_back_2x.png": "2ff66f83e00c0ca4b4ad97efdb84f4c5e7631113a09e93b2afa01549805a455c",
+    "ui/packs/token_back_1x.png": "ba527f1cff54c774195cbf2841f788acf0082ff44ace57a7bd03eef530a081c4",
+    "ui/packs/token_face_common_2x.png": "5bbdaeefc24e6bceaa4a1cc5e2dd6e92362c6b9e2bd12ce66964b97ab40fd254",
+    "ui/packs/token_face_common_1x.png": "b60d2ad785513023c58e10d2d0dd49fb8663bd449f44a7d4094e474bbf1d9a58",
+    "ui/packs/token_face_high_2x.png": "9d307525f22613467c421a21bc540b2685279e7e38fcb2ed87f22d91793e7c3e",
+    "ui/packs/token_face_high_1x.png": "b17ade6159b3869656b2971ffbf1f9cf824c3acdea4ba644165efe705a8a2acd",
+    "ui/packs/token_face_hero_2x.png": "43a57d3eba2aabb6b1cf4f8f643c9659d4bfb0262a0749d3b6771d9503c8de9f",
+    "ui/packs/token_face_hero_1x.png": "fc07a38ac0a83868282bbd88a37e1cbf8e26f6462dd0a7ad718c7341d3c027d5",
+    "ui/icons/badge_best_value_2x.png": "69bd7ef236c6972d613adbe2129d08d0f47a60e5f7098c373978860000dddfcb",
+    "ui/icons/badge_best_value_1x.png": "295b37b4f5169b97df7dbbd7600fbfa9d32331aef42e9d8f0ea72e5abc55d4c8",
+    "ui/icons/badge_select_2x.png": "005353528aced2322c05547d08a798cb1070f320c27ccb4b876dd0e53dbf2d3e",
+    "ui/icons/badge_select_1x.png": "51522c640cc10aef1950c6c062b207d4e9f990921305017a6c5bda81f88b12f8",
+    "ui/icons/badge_guarantee_2x.png": "871ac93ecbd388d12c9851f346022782d2bdebcc8d41a59cfc30f988005e4cde",
+    "ui/icons/badge_guarantee_1x.png": "87be44b50ca20c3a4dad9ee386c1aa0d9e08ecd7d47990a9633f20c2b51ec387"
+  }
+}

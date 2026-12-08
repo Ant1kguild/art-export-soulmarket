@@ -1,0 +1,20 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen), codex-cli 0.171.0",
+  "date": "2026-12-04",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "game/assets/ui/icons/currency_souls_2x.png",
+    "game/assets/ui/icons/currency_gold_2x.png"
+  ],
+  "sources": {
+    "currency_glory": {
+      "path": "sources/currency_glory.webp",
+      "sha256": "4752a43f2e467fbdf75d9127a9d98f493dfe8de7a54b68665f393568d0d79420"
+    }
+  },
+  "files": {
+    "ui/icons/currency_glory_1x.png": "6db3fbc772e07da4e871c36855880326158816403f55455c1b990bbce6bf7609",
+    "ui/icons/currency_glory_2x.png": "75c8c7eff27303100c61ea39478e54f64e9fef8ecfb22dd4a3eefc0098f9c9ea"
+  }
+}

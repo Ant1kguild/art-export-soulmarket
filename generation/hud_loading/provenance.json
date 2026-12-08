@@ -1,0 +1,21 @@
+{
+  "model": "OpenAI gpt-image (встроенная генерация изображений через Codex CLI; версию модели инструмент не сообщает)",
+  "date": "2026-12-06",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "game/assets/ui/icons/hud_loading_2x.png (прежняя дуга, как описание заменяемого)"
+  ],
+  "sources": {
+    "hud_loading": {
+      "path": "sources/hud_loading.webp",
+      "sha256": "589c56892e8cb1d5da374e48cc230f783ad3db70f3312f5cda7f45699698a25c",
+      "job": "hud_loading2"
+    }
+  },
+  "processing": "Источник 1024×1024 с альфой. Альфа расширена на ~14 px размытием с усилением (кольцо ≈1,5 раза толще), чтобы читалось в 20 pt и в сером; цвет в ореоле достроен из соседних пикселей. Затем Lanczos до 128×128 (@2x, 64 pt) и 64×64 (@1x). Вращение — кодом, 0,9 с/оборот.",
+  "files": {
+    "ui/icons/hud_loading_1x.png": "e32ad7cea1461c19f08ed832dbeb08815b4e891daffe66711889db2750a6a79c",
+    "ui/icons/hud_loading_2x.png": "be5812a65933073a80e2c194c76c1eed4624692b517a2195e10b26ce20eeeb11"
+  }
+}

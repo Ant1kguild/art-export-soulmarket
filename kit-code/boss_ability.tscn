@@ -1,0 +1,34 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/kit/boss_ability.gd" id="2_script"]
+[ext_resource type="Texture2D" path="res://assets/ui/materials/stone_socket_2x.png" id="3_socket"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/boss_ability_shield.png" id="4_shield"]
+[ext_resource type="PackedScene" path="res://ui/kit/state_marks.tscn" id="5_marks"]
+
+[node name="BossAbility" type="TextureRect"]
+custom_minimum_size = Vector2(72, 72)
+offset_right = 72.0
+offset_bottom = 72.0
+mouse_filter = 1
+theme = ExtResource("1_theme")
+texture = ExtResource("3_socket")
+expand_mode = 1
+stretch_mode = 5
+script = ExtResource("2_script")
+
+[node name="Icon" type="TextureRect" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 12.0
+offset_top = 12.0
+offset_right = -12.0
+offset_bottom = -12.0
+mouse_filter = 2
+texture = ExtResource("4_shield")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Remaining" parent="." instance=ExtResource("5_marks")]
+visible = false
+mark = &"CounterBadge"

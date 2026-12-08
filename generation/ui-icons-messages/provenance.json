@@ -1,0 +1,187 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-28",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/kit/indicators.webp"
+  ],
+  "sources": {
+    "message_success": {
+      "path": "sources/message_success.png",
+      "sha256": "dbecf58086c92b318f4004efe007864653a351ddf5e8d8713bb392269ff1e5b7",
+      "prompt": "prompt.md#message_success",
+      "generation": "exec-ad157790-3f47-42b8-83ce-290cebe86717.png",
+      "reference": {
+        "baseline": "docs/ui/baseline/kit/indicators.webp",
+        "state": "normal_success",
+        "rect": [
+          614,
+          1134,
+          400,
+          67
+        ],
+        "sha256": "cda4ac3b7469aafac63758b59729fd781832279e4ce791a0ee619ec603a3cf4f"
+      },
+      "crop": [
+        269,
+        102,
+        1260,
+        936
+      ],
+      "game_files": [
+        "ui/icons/message_success_1x.png",
+        "ui/icons/message_success_2x.png"
+      ]
+    },
+    "message_error": {
+      "path": "sources/message_error.png",
+      "sha256": "6ce030207aba43798ce0415c00d673c8b395583f75a324802de5f3f00499bf58",
+      "prompt": "prompt.md#message_error",
+      "generation": "exec-4941843d-41ab-429e-83de-7e6bdd10297c.png",
+      "reference": {
+        "baseline": "docs/ui/baseline/kit/indicators.webp",
+        "state": "normal_error",
+        "rect": [
+          614,
+          1198,
+          400,
+          64
+        ],
+        "sha256": "0572bbe7ed4076d1b0e8b0b5a2c42efb60973657a99283072f4e6d7481a46fc6"
+      },
+      "crop": [
+        135,
+        141,
+        1124,
+        1131
+      ],
+      "game_files": [
+        "ui/icons/message_error_1x.png",
+        "ui/icons/message_error_2x.png"
+      ]
+    },
+    "message_info": {
+      "path": "sources/message_info.png",
+      "sha256": "cb0647d3439fe6dfbf0289ba6f018fc584b4b4797587cd2cde4173dda32f194b",
+      "prompt": "prompt.md#message_info",
+      "generation": "exec-ac15683e-79c2-414e-ae6b-ec299a11e375.png",
+      "reference": {
+        "baseline": "docs/ui/baseline/kit/indicators.webp",
+        "state": "normal_information",
+        "rect": [
+          225,
+          1261,
+          382,
+          64
+        ],
+        "sha256": "1ca6879b7745649c75d1e35a9807ea7af452af09fa170a0126153fd712adc084"
+      },
+      "crop": [
+        125,
+        103,
+        1126,
+        1133
+      ],
+      "game_files": [
+        "ui/icons/message_info_1x.png",
+        "ui/icons/message_info_2x.png"
+      ]
+    },
+    "number_crit_shards": {
+      "path": "sources/number_crit_shards.png",
+      "sha256": "8b8e3ad3a0abb67cefc7d3a111fbc0170690d095909458cc3f8811d72c77e1ec",
+      "prompt": "prompt.md#number_crit_shards",
+      "generation": "exec-c126be96-d6b4-416a-9a6e-7861cb87f139.png",
+      "reference": {
+        "baseline": "docs/ui/baseline/kit/indicators.webp",
+        "state": "normal_critical",
+        "rect": [
+          389,
+          1347,
+          249,
+          149
+        ],
+        "sha256": "935af1d6bf8bf407213113d2bda0338269a7487d4adb2ac5482933252b831efd"
+      },
+      "crop": [
+        3,
+        0,
+        1764,
+        887
+      ],
+      "game_files": [
+        "ui/icons/number_crit_shards_1x.png",
+        "ui/icons/number_crit_shards_2x.png"
+      ]
+    },
+    "number_gold_trail": {
+      "path": "sources/number_gold_trail.png",
+      "sha256": "7051d66e99e1a01592713d8ba0c50fdf58913e41e2c996176c8d9f6aeb4066e1",
+      "prompt": "prompt.md#number_gold_trail",
+      "generation": "exec-10dba069-1050-495f-9b86-9b7d1744522b.png",
+      "reference": {
+        "baseline": "docs/ui/baseline/kit/indicators.webp",
+        "state": "normal_gold",
+        "rect": [
+          638,
+          1367,
+          182,
+          111
+        ],
+        "sha256": "1a0c46bc3eb6732c821562a7524f47bc8574b9c6f7624b730084a636651a9b43"
+      },
+      "crop": [
+        317,
+        43,
+        2037,
+        641
+      ],
+      "game_files": [
+        "ui/icons/number_gold_trail_1x.png",
+        "ui/icons/number_gold_trail_2x.png"
+      ]
+    },
+    "number_soul_trail": {
+      "path": "sources/number_soul_trail.png",
+      "sha256": "db139650d07e5f1687c8497ffcef0153767bfd85d78f17b016a9996e9f9cd481",
+      "prompt": "prompt.md#number_soul_trail",
+      "generation": "exec-6d3369fb-301e-46f7-a6b6-9b1a4b608ad7.png",
+      "reference": {
+        "baseline": "docs/ui/baseline/kit/indicators.webp",
+        "state": "normal_souls",
+        "rect": [
+          839,
+          1370,
+          173,
+          109
+        ],
+        "sha256": "30863b1558e4ce0f10b2da31f246db12b8a5842891a964fd5f3aa024fec93704"
+      },
+      "crop": [
+        330,
+        41,
+        1681,
+        811
+      ],
+      "game_files": [
+        "ui/icons/number_soul_trail_1x.png",
+        "ui/icons/number_soul_trail_2x.png"
+      ]
+    }
+  },
+  "files": {
+    "ui/icons/message_success_1x.png": "18768358bb5c831539bc6e64def679872ce892aee7548d1dbc613da0b5ad86ff",
+    "ui/icons/message_success_2x.png": "1c58c917d946c67c69a849617938a9b5dc50d0e5bdee72e86b4e5c743e9b3cbe",
+    "ui/icons/message_error_1x.png": "1cf6ee8766a707bba24ca565c62bd89430de8af4a3aa5cd78b98524d03f01e32",
+    "ui/icons/message_error_2x.png": "275b315d8f05981da1109c2a9e16e3abc4b87acbd9fd12a97ee5481a8daf833f",
+    "ui/icons/message_info_1x.png": "a509cdbb70d8aeb1176594fe45473816098d67244a28c147f882370f25fdb3ce",
+    "ui/icons/message_info_2x.png": "8686cde9be832b6c3cf5d9c67f22e2538c90ad2d20df34a1cf9e0a3f8b8009df",
+    "ui/icons/number_crit_shards_1x.png": "b281674fffcf07feb49879b667483889163b70b643e7ba97082e3c5a20454b55",
+    "ui/icons/number_crit_shards_2x.png": "e74aa4905b93fe31a2ff2ab652ebe45681ed18520ec917832dfb4d0b745a8f8c",
+    "ui/icons/number_gold_trail_1x.png": "c787ced05e643ec612581eff5ed4b2db4c7051f2d2bbbb218863af0b5d42e760",
+    "ui/icons/number_gold_trail_2x.png": "fdadc7be469b7cac7667f0f3ef5bebd8e4bce281d7d09790bfcedd6704b8728f",
+    "ui/icons/number_soul_trail_1x.png": "8bfb39121b5ed7d15ed0797038348181ba046eb7337474cb7b781a42d96a0318",
+    "ui/icons/number_soul_trail_2x.png": "1cc4f325f60219abf99dff479e173379ee53508f154c6456eeec0e88a5581bd5"
+  }
+}

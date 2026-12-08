@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://ui/kit/button_secondary.tscn" id="1_button"]
+[ext_resource type="Script" path="res://ui/kit/chip.gd" id="2_script"]
+
+[node name="Chip" instance=ExtResource("1_button")]
+script = ExtResource("2_script")
+frame_height_pt = 36
+compact_label = true
+content_inset_pt = 12.0

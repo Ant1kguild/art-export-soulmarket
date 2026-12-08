@@ -1,0 +1,9 @@
+{
+  "source": "assets/models/hollow-eye-ridge/provenance.json",
+  "files": {
+    "backgrounds/hollow-eye-ridge/far.webp": "8bfe30e053142f07e71a73f2ae77387f2f8982c5e1aacf74f2277012bda35d23",
+    "backgrounds/hollow-eye-ridge/mid.webp": "284cf35efad30bd658789423ec15271dff05c1c64f89e7b2f7186415ee5d0d0c",
+    "backgrounds/hollow-eye-ridge/near.webp": "4821779041bcb1395b1efdfeb404f54c34f4e241542b5d54b4211f90252d168e",
+    "backgrounds/hollow-eye-ridge/atlas.json": "5e2f2b37bba5a962a4bcafc2b68609ee797766e65e7fc1a95055ac50570fca3d"
+  }
+}

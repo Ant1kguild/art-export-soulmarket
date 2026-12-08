@@ -1,0 +1,25 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://ui/kit/tab_bar_base.tscn" id="bar"]
+[ext_resource type="PackedScene" path="res://ui/kit/tab.tscn" id="tab"]
+
+[node name="RelicTabs" instance=ExtResource("bar")]
+custom_minimum_size = Vector2(0, 96)
+label_keys = PackedStringArray("relics.tab.regular", "relics.tab.special")
+
+[node name="Row" parent="." index="0"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Regular" parent="Row" instance=ExtResource("tab")]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+icon_texture = null
+state = &"selected"
+
+[node name="Special" parent="Row" instance=ExtResource("tab")]
+custom_minimum_size = Vector2(0, 96)
+layout_mode = 2
+icon_texture = null

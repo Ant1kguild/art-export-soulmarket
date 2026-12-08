@@ -1,0 +1,144 @@
+{
+  "id": "S02-baseline-screens",
+  "sprint": "S02",
+  "work": 5,
+  "model": "Antigravity ImageGen (generate_image, Gemini Image Generation), OpenAI gpt-image, Stable Diffusion v1.5",
+  "postprocess": "Pillow 12.1.1. Экраны 1–4: центральный вырез 636×1376 и уменьшение Lanczos до 390×844, WebP quality=92, method=6. Боевые состояния: центрированный ImageOps.fit с Lanczos, сборка с вырезами фигур из эскиза и элементами интерфейса, WebP lossless, method=6.",
+  "date": "2026-11-30",
+  "prompt": "docs/ui/baseline/screens/S02/prompt.md",
+  "resolution": "390x844",
+  "refs": [
+    "docs/ui/baseline/screens/battle-path.webp",
+    "docs/ui/baseline/screens/squad.webp",
+    "docs/ui/baseline/screens/daily-boss.webp",
+    "docs/ui/baseline/screens/return.webp",
+    "docs/ui/baseline/kit/controls.webp",
+    "docs/ui/baseline/kit/indicators.webp",
+    "docs/ui/baseline/kit/frames-containers.webp"
+  ],
+  "specs": [
+    "docs/ui/screens/S02-core.md",
+    "docs/ui/screens/S02-windows.md",
+    "docs/sprints/S02-core-screens.md"
+  ],
+  "files": {
+    "hero_card.webp": "ba8c9f45b92c7c53d0028a55ec53c5c916183f86137c921fc70a70b9098f5d2d",
+    "map.webp": "7861312a22e357b34fe45a62ad8f791d2eb9bde6fe17c69bf28458b33630f99f",
+    "offline_income.webp": "44b7bbaabbe1907e834887f188a22a0b0766e9b22b626df91bffe3e9ed6ba8f1",
+    "currency_sources.webp": "aa7018b13cb07de1c658747fc1f0a24933835015a0c86b3e3555f90e03cd9bfc",
+    "boss.webp": "0ff6de85dee9a88500738d47bfc20e0e4d16a8bd1d41389e9af8ef90588df132",
+    "boss_fail.webp": "52e748b4b2f25a345216230aa8ff27f23c31391ef9d4534ee4e7df1eb9d64c02"
+  },
+  "sha256": {
+    "hero_card.webp": "ba8c9f45b92c7c53d0028a55ec53c5c916183f86137c921fc70a70b9098f5d2d",
+    "map.webp": "7861312a22e357b34fe45a62ad8f791d2eb9bde6fe17c69bf28458b33630f99f",
+    "offline_income.webp": "44b7bbaabbe1907e834887f188a22a0b0766e9b22b626df91bffe3e9ed6ba8f1",
+    "currency_sources.webp": "aa7018b13cb07de1c658747fc1f0a24933835015a0c86b3e3555f90e03cd9bfc",
+    "boss.webp": "0ff6de85dee9a88500738d47bfc20e0e4d16a8bd1d41389e9af8ef90588df132",
+    "boss_fail.webp": "52e748b4b2f25a345216230aa8ff27f23c31391ef9d4534ee4e7df1eb9d64c02"
+  },
+  "screens": {
+    "hero_card.webp": {
+      "screen_id": "hero.card",
+      "title": "Карточка героя (Варен · Старый Наёмник, Ур. 45 / 500)",
+      "model": "Antigravity ImageGen (generate_image, Gemini Image Generation)",
+      "date": "2026-11-30",
+      "seed": 1795991907234,
+      "iterations": 1,
+      "size": [390, 844],
+      "sha256": "ba8c9f45b92c7c53d0028a55ec53c5c916183f86137c921fc70a70b9098f5d2d"
+    },
+    "map.webp": {
+      "screen_id": "map",
+      "title": "Карта мира · Цикл I (блоки по 5 этапов)",
+      "model": "Antigravity ImageGen (generate_image, Gemini Image Generation)",
+      "date": "2026-11-30",
+      "seed": 1795991922259,
+      "iterations": 2,
+      "size": [390, 844],
+      "sha256": "7861312a22e357b34fe45a62ad8f791d2eb9bde6fe17c69bf28458b33630f99f"
+    },
+    "offline_income.webp": {
+      "screen_id": "w.offline_income",
+      "title": "Окно офлайн-дохода («С возвращением», Этап 50, 24 ч из 168 ч, +85.4T / +170T)",
+      "model": "Antigravity ImageGen (generate_image, Gemini Image Generation)",
+      "date": "2026-11-30",
+      "seed": 1795991907225,
+      "iterations": 1,
+      "size": [390, 844],
+      "sha256": "44b7bbaabbe1907e834887f188a22a0b0766e9b22b626df91bffe3e9ed6ba8f1"
+    },
+    "currency_sources.webp": {
+      "screen_id": "w.currency_sources",
+      "title": "Лист «Кристаллы: где взять» (платежи выключены, 5 бесплатных источников)",
+      "model": "Antigravity ImageGen (generate_image, Gemini Image Generation)",
+      "date": "2026-11-30",
+      "seed": 1795991892560,
+      "iterations": 1,
+      "size": [390, 844],
+      "sha256": "aa7018b13cb07de1c658747fc1f0a24933835015a0c86b3e3555f90e03cd9bfc"
+    },
+    "boss.webp": {
+      "screen_id": "battle (state: boss)",
+      "title": "Поле боя · Босс этапа (таймер 30 с, плашка реликвий −1.5% и +4 с)",
+      "model": "OpenAI gpt-image → Stable Diffusion v1.5",
+      "date": "2026-11-30",
+      "seed": 2026113125,
+      "iterations": 2,
+      "size": [390, 844],
+      "sha256": "0ff6de85dee9a88500738d47bfc20e0e4d16a8bd1d41389e9af8ef90588df132",
+      "stage": 125,
+      "zone": "ash_hollow",
+      "enemy": "body_hunters.velshaddin",
+      "hud_sha256": "8e4eb29fc5008f0add1fc2bb33f640af3b113e5f63549fb28ad72654923532dc",
+      "draft_reference": "0bc8c741839863cd7496478730ff7bc6a51c7888:docs/ui/baseline/screens/S02/boss.webp",
+      "draft_prompt": "Нарисуй оригинальную игровую иллюстрацию для Soulmarked, вертикальный фон боя без HUD, в пропорциях 390:844. Приложенный боевой экран задаёт только манеру живописи, уровень детализации и освещение. Нужна цельная картина на всю площадь, без рамки, без надписей, без любых элементов интерфейса. \nМесто — Пепельная низина. Широкая сухая впадина после прохода древней армии, дальние невысокие холмы и слоистые дымные облака. Тонкий след красного дыма в долине, редкие сломанные древки, выцветшие старые золотистые знамёна по краям. Сухая серая земля в пепле с редкими пятнами земли цвета запёкшейся крови. Верхние 34% кадра — простор для будущих панелей, преимущественно матовое холодное небо. Внизу — сухая земля с тенями. \nВ центре один Вел’Шаддин, младший Узурпатор, человеческая фигура плотного сложения с широкими плечами, властно поднял одну руку в приглашающем к повиновению жесте. Тяжёлый пепельно-серый тканый капюшон, приглушённо подсвеченное человеческое лицо в глубокой тени, внушительная цепь из крупных звеньев старого золота поперёк груди, тёмные грубые ткани, затёртый багряный подбой, перевязи из шнура, тяжёлые складки. Ясный, весомый силуэт; капюшон начинается примерно на 40% высоты изображения, обе ступни примерно на 75%. Одежда тканевая, без брони. Свет падает слева сверху и цепляет верхние грани ткани и цепи. Художественное направление приложенного эталона: выразительные крупные матовые плоскости цвета, ручной полусухой живописный мазок, сдержанное тёмное фэнтези для мобильной игры, атмосферная перспектива, различимый силуэт даже при ширине экрана 390 px. Иллюстрация без реки, каменных големов, спецэффектов, цифр и букв.",
+      "draft_c2pa": "urn:c2pa:6f52b721-1697-42f9-ac1a-fab600f6cc58",
+      "draft_sha256": "65728852079258ec81e0afe7dbbbf1b0be99991842f24b5e5dcb67cd8856c63e",
+      "background_sha256": "45fe01c3ff1258bbc6a72c1281c4c5dd734538b8a96bd1cd8d595cbf4bf7d97b"
+    },
+    "boss_fail.webp": {
+      "screen_id": "battle (state: boss_fail)",
+      "title": "Поле боя · Провал босса (откат на этап 124, «Стоять», «Вызвать босса»)",
+      "model": "OpenAI gpt-image → Stable Diffusion v1.5",
+      "date": "2026-11-30",
+      "seed": 2026113124,
+      "iterations": 2,
+      "size": [390, 844],
+      "sha256": "52e748b4b2f25a345216230aa8ff27f23c31391ef9d4534ee4e7df1eb9d64c02",
+      "stage": 124,
+      "zone": "ash_hollow",
+      "enemy": "body_hunters.ash_spearman",
+      "hud_sha256": "30d127815d449684d7a18150411e5050041a6bf17bf648f92f4e5ee2d02e0322",
+      "draft_reference": "C2PA urn:c2pa:6f52b721-1697-42f9-ac1a-fab600f6cc58",
+      "draft_prompt": "Редактируй приложенную вертикальную игровую иллюстрацию Soulmarked. Сохрани ту же Пепельную низину, линию холмов, расположение потрёпанных золотых знамён, красноватый шлейф дыма и следы армий на сухой пепельной земле. Тот же размер кадра, тот же дневной свет слева, выразительный полусухой живописный мазок и крупные матовые грани цвета. Смени только противника: на этапе 124 вместо широкоплечего Узурпатора стоит один обычный Пепельный копейщик из Ловцов тел. Взрослая сухощавая фигура в лёгком доспехе из кожи поверх пепельно-серой ткани, неглубокий облегающий капюшон, потёртые шнуры. Его особый признак — одно высокое длинное копьё, на древке которого короткое рваное узкое знамя приглушённого старого золота с выцветшей багряной полосой. Держит копьё слегка наклонённым в сторону. Поставь фигуру на среднем плане по центру, меньше и стройнее босса. Верх головы примерно на 48% высоты, обе ноги полностью видны на 75% высоты, кончик копья ниже верхней трети кадра. Неброская, настороженная поза стоящего дозорного. Убери золотую цепь, парадную мантию и жест правителя. За обеими ногами видна пыльная земля. Верхние 33% и нижние 19% кадра остаются средой для будущего интерфейса. Один противник. Это фоновая живопись на полный вылет ширины экрана 390:844, без цифр, букв, игровых панелей, воды и рамки.",
+      "draft_c2pa": "urn:c2pa:496cf63d-1264-44e4-b8de-56e6eae847b6",
+      "draft_sha256": "b2b359feb3a92330b866ff974f6847edd6f70419d60b70d13562cef71351c0d6",
+      "background_sha256": "ad6c939b572e4a17fec95c75971471bcbab25ab2ec5bf4d28a029785287b52d4"
+    }
+  },
+  "battle_generation": {
+    "draft_model": "OpenAI gpt-image (image_gen.imagegen)",
+    "draft_seed": null,
+    "draft_seed_note": "Сервис не возвращает seed первого прохода. В screens указан seed финального img2img.",
+    "final_model": "second-state/stable-diffusion-v1-5-GGUF",
+    "revision": "031b5f5df991f511b3f5fa8fed6d99048ababb69",
+    "weights": "stable-diffusion-v1-5-pruned-emaonly-Q4_0.gguf",
+    "weights_sha256": "b8944e9fe0b69b36ae1b5bb0185b3a7b8ef14347fe0fa9af6c64c4829022261f",
+    "engine": "stable-diffusion.cpp b3319c0",
+    "img2img_input_size": "512x1104",
+    "img2img": {
+      "width": 512,
+      "height": 1088,
+      "sampler": "euler",
+      "scheduler": "discrete",
+      "steps": 20,
+      "strength": 0.16,
+      "cfg_scale": 4,
+      "rng": "cpu",
+      "backend": "cpu",
+      "threads": 6
+    },
+    "hud_revision": "0bc8c741839863cd7496478730ff7bc6a51c7888"
+  }
+}

@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://ui/kit/currency_chip_sheet.tscn" id="1_sheet"]
+
+[node name="CurrencyChipSheetBlank" instance=ExtResource("1_sheet")]
+text_visible = false

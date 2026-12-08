@@ -1,0 +1,46 @@
+{
+  "work": "S06-10",
+  "date": "2026-11-29",
+  "preview_image": {
+    "file": "godot_fx_preview.png",
+    "sha256": "9928393d0c6550ee6c598983d70a2631ec25a4b50409151cddd44a5116313a80"
+  },
+  "preview_provenance": {
+    "file": "godot_fx_preview.png.provenance.json",
+    "sha256": "f1efcb0332808ba7dbfadc7fa75f2343927fa59ffaa55ca02288bae55b849195"
+  },
+  "godot_gpu_checks": {
+    "mark_hit_peak": {
+      "expected_hex": "#F2E8A0",
+      "exact_pixels": 416
+    },
+    "critical_hit_peak": {
+      "expected_hex": "#E5463C",
+      "exact_pixels": 708,
+      "white_blowout_pixels": 0
+    },
+    "enemy_death_base_only": {
+      "expected_hex": "#EEE5C9",
+      "exact_pixels": 270,
+      "gold_leak_pixels": 0,
+      "soul_leak_pixels": 0
+    },
+    "enemy_death_plus_gold": {
+      "expected_hex": "#E0A53A",
+      "exact_pixels": 258,
+      "soul_leak_pixels": 0
+    },
+    "enemy_death_plus_soul": {
+      "expected_hex": "#CFE7FF",
+      "exact_pixels": 522,
+      "gold_leak_pixels": 0
+    },
+    "enemy_death_blood_pixels": 0,
+    "shader_dissolve_1_0": {
+      "backplate_hex": "#263B42",
+      "pure_backplate_pixels": 16384,
+      "leaked_effect_pixels": 0,
+      "passed": true
+    }
+  }
+}

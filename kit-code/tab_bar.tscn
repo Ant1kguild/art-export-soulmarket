@@ -1,0 +1,63 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://ui/kit/tab_bar_base.tscn" id="1_bar"]
+[ext_resource type="PackedScene" path="res://ui/kit/tab.tscn" id="3_tab"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/tab_relics_2x.png" id="5_relics"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/tab_inventory_2x.png" id="6_inventory"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/tab_guild_2x.png" id="7_guild"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/tab_more_2x.png" id="8_more"]
+
+[sub_resource type="AtlasTexture" id="RelicsGlyph"]
+atlas = ExtResource("5_relics")
+region = Rect2(13, 4, 101, 120)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="InventoryGlyph"]
+atlas = ExtResource("6_inventory")
+region = Rect2(6, 4, 116, 120)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="GuildGlyph"]
+atlas = ExtResource("7_guild")
+region = Rect2(4, 12, 120, 104)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="MoreGlyph"]
+atlas = ExtResource("8_more")
+region = Rect2(4, 14, 120, 100)
+filter_clip = true
+
+[node name="TabBar" instance=ExtResource("1_bar")]
+label_keys = PackedStringArray("kit.tab.squad", "kit.tab.relics", "kit.tab.inventory", "kit.tab.guild", "kit.tab.more")
+
+[node name="Row" parent="." index="0"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Squad" parent="Row" instance=ExtResource("3_tab")]
+layout_mode = 2
+state = &"selected"
+counter_value = 2
+
+[node name="Relics" parent="Row" instance=ExtResource("3_tab")]
+layout_mode = 2
+icon_texture = SubResource("RelicsGlyph")
+icon_height_ratio = 0.49673
+
+[node name="Inventory" parent="Row" instance=ExtResource("3_tab")]
+layout_mode = 2
+icon_texture = SubResource("InventoryGlyph")
+icon_height_ratio = 0.47059
+
+[node name="Guild" parent="Row" instance=ExtResource("3_tab")]
+layout_mode = 2
+icon_texture = SubResource("GuildGlyph")
+icon_height_ratio = 0.49673
+
+[node name="More" parent="Row" instance=ExtResource("3_tab")]
+layout_mode = 2
+icon_texture = SubResource("MoreGlyph")
+icon_height_ratio = 0.35294
+notification_dot = true

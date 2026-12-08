@@ -1,0 +1,42 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-30",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/screens/S02/boss.webp"
+  ],
+  "inputs": [
+    "game/assets/ui/icons/squad_heal_2x.png",
+    "game/assets/ui/icons/squad_relics_2x.png",
+    "game/assets/ui/icons/skill_golden_hour.png",
+    "game/assets/ui/icons/currency_souls_2x.png"
+  ],
+  "sources": {
+    "relic_health": {
+      "path": "sources/relic_health.webp",
+      "sha256": "0baa2f4fda87815a972c0c82c838f78897d68caf3930772c3027688ff2008c45",
+      "job": "relic_icons",
+      "generations": [
+        "exec-4035cb9b-c1be-4281-aaa3-8c08db06c9f0.png",
+        "exec-82b7e3ed-8a54-43df-aab4-1fa8c4ac363f.png"
+      ]
+    },
+    "relic_time": {
+      "path": "sources/relic_time.webp",
+      "sha256": "2f7be1e24541dc149c24914e0faa045ad9455b34f41c43120d5bebd202a11778",
+      "job": "relic_icons",
+      "generations": [
+        "exec-4035cb9b-c1be-4281-aaa3-8c08db06c9f0.png",
+        "exec-82b7e3ed-8a54-43df-aab4-1fa8c4ac363f.png"
+      ]
+    }
+  },
+  "processing": "Нарезка — `python3 assets/images/ui-ability-icons/slice_icons.py` (общий скрипт S02): альфа ≤ 8 обнуляется (дымка фона), предмет обрезается по альфе > 24, вписывается с прозрачным полем и уменьшается LANCZOS. Рисунок не дорисовывается и не перекрашивается. Предмет вписан в 60/124 px.",
+  "files": {
+    "ui/icons/relic_health_1x.png": "7836233858b3e8a6b8373821eb7a216d730d7ae3483dab3b4d41ea13472a4ae1",
+    "ui/icons/relic_health_2x.png": "f56d53ef92ba6fbfceab1df016540efd20feb6300a7543f80903be13ecf44f0e",
+    "ui/icons/relic_time_1x.png": "583d89451013183eea1af6025acca8548ac940c3e05dadc53715e5f6d3463142",
+    "ui/icons/relic_time_2x.png": "ca266802da9a690749749aa840894885126b59b5cacd5e171842542d8f6700ad"
+  }
+}

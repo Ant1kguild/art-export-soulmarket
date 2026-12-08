@@ -1,0 +1,233 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-27",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/kit/controls.webp",
+    "docs/ui/baseline/kit/indicators.webp",
+    "docs/ui/baseline/screens/battle-path.webp",
+    "docs/ui/baseline/screens/squad.webp"
+  ],
+  "sources": {
+    "currency_gold": {
+      "path": "sources/currency_gold.png",
+      "sha256": "eea75d7879d259a310ebecd6c6b8e8ea901e7246b10e5e39692472491eed9d20",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-27",
+      "license": "Свой ресурс",
+      "prompt": "prompt.md#currencies",
+      "refs": [
+        "docs/ui/baseline/kit/indicators.webp"
+      ]
+    },
+    "currency_souls": {
+      "path": "sources/currency_souls.png",
+      "sha256": "52a765ac86f5dc4b6ce0a7e68d0596383bd3aa0eec60c157da5a36de4c201bcd",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-27",
+      "license": "Свой ресурс",
+      "prompt": "prompt.md#currencies",
+      "refs": [
+        "docs/ui/baseline/kit/indicators.webp"
+      ]
+    },
+    "currency_crystals": {
+      "path": "sources/currency_crystals.png",
+      "sha256": "67a3e88473f6802a51103cdbc5f6001049a88dfb13ce5dc729d147a7aae2a7e4",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-27",
+      "license": "Свой ресурс",
+      "prompt": "prompt.md#currencies",
+      "refs": [
+        "docs/ui/baseline/kit/indicators.webp"
+      ]
+    },
+    "currency_abyss_shards": {
+      "path": "sources/currency_abyss_shards.png",
+      "sha256": "ca91d19fe0d14da57f362c5061f49e8dca46787011577f177cc52ce6826150ac",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-27",
+      "license": "Свой ресурс",
+      "prompt": "prompt.md#abyss",
+      "refs": [
+        "docs/ui/baseline/kit/indicators.webp"
+      ]
+    },
+    "currency_market_coins": {
+      "path": "sources/currency_market_coins.png",
+      "sha256": "275d73d4c4ec979b7b0414f021bf881ba53947f6cb9f080e8b9dd1b64f94923e",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-27",
+      "license": "Свой ресурс",
+      "prompt": "prompt.md#currencies",
+      "refs": [
+        "docs/ui/baseline/kit/indicators.webp"
+      ]
+    },
+    "tab_squad": {
+      "path": "sources/tab_squad.png",
+      "sha256": "5f5693674e84df57b9b662b8c5c613f182267b3b5b01f4fdf915f19040b05ffe",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-27",
+      "license": "Свой ресурс",
+      "prompt": "prompt.md#squad",
+      "refs": [
+        "docs/ui/baseline/kit/controls.webp"
+      ]
+    },
+    "tab_relics": {
+      "path": "sources/tab_relics.png",
+      "sha256": "89d3550896ef44d63db571f931121a4afdb11120d55274bfa959d64be327a4f0",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-27",
+      "license": "Свой ресурс",
+      "prompt": "prompt.md#tabs-refine",
+      "refs": [
+        "docs/ui/baseline/kit/controls.webp"
+      ]
+    },
+    "tab_inventory": {
+      "path": "sources/tab_inventory.png",
+      "sha256": "634caaef2ebd38e7a6cf13fc929b991c7f659ec5f8e6e315fe998dbed1301f49",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-27",
+      "license": "Свой ресурс",
+      "prompt": "prompt.md#tabs-refine",
+      "refs": [
+        "docs/ui/baseline/kit/controls.webp"
+      ]
+    },
+    "tab_guild": {
+      "path": "sources/tab_guild.png",
+      "sha256": "b9609cfe2b0e7267df3b86ad2014fa068157c901de3d1a2e40dc8af61f785012",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-27",
+      "license": "Свой ресурс",
+      "prompt": "prompt.md#guild",
+      "refs": [
+        "docs/ui/baseline/kit/controls.webp"
+      ]
+    },
+    "tab_more": {
+      "path": "sources/tab_more.png",
+      "sha256": "0264eeb893048a9ae52e866ccda02a059ddc91ad16cd41db492b0504f0399f1d",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-27",
+      "license": "Свой ресурс",
+      "prompt": "prompt.md#tabs-refine",
+      "refs": [
+        "docs/ui/baseline/kit/controls.webp"
+      ]
+    },
+    "combat_swords": {
+      "path": "sources/combat_swords.png",
+      "sha256": "0dacbd4d05759a1959b9854c92632be13960a6566513d01a2b832a8354e4c021",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-27",
+      "license": "Свой ресурс",
+      "prompt": "prompt.md#combat",
+      "refs": [
+        "docs/ui/baseline/kit/indicators.webp",
+        "docs/ui/baseline/screens/squad.webp",
+        "docs/ui/baseline/screens/battle-path.webp"
+      ]
+    },
+    "combat_marked_palm": {
+      "path": "sources/combat_marked_palm.png",
+      "sha256": "4e898da343d031fc092bdb756aac7302dfedd5247e92f085c1883651a8c0d2e2",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-27",
+      "license": "Свой ресурс",
+      "prompt": "prompt.md#combat-refine",
+      "refs": [
+        "docs/ui/baseline/kit/indicators.webp",
+        "docs/ui/baseline/screens/squad.webp",
+        "docs/ui/baseline/screens/battle-path.webp"
+      ]
+    },
+    "element_fire": {
+      "path": "sources/element_fire.png",
+      "sha256": "19998be0f8fa2f2d0b45be1093f3d0e2761df912e2fb411dfbd07fca7dbff894",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-27",
+      "license": "Свой ресурс",
+      "prompt": "prompt.md#combat",
+      "refs": [
+        "docs/ui/baseline/kit/indicators.webp",
+        "docs/ui/baseline/screens/squad.webp",
+        "docs/ui/baseline/screens/battle-path.webp"
+      ]
+    },
+    "element_ice": {
+      "path": "sources/element_ice.png",
+      "sha256": "d672117bae23d656af63b868d4947a0df17fc62ee286fd0a25e8702d33a43a31",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-27",
+      "license": "Свой ресурс",
+      "prompt": "prompt.md#combat-refine",
+      "refs": [
+        "docs/ui/baseline/kit/indicators.webp",
+        "docs/ui/baseline/screens/squad.webp",
+        "docs/ui/baseline/screens/battle-path.webp"
+      ]
+    },
+    "element_neutral": {
+      "path": "sources/element_neutral.png",
+      "sha256": "de887875d288b10fc1f5ec109fbf7867249d87e744619daa28feddc0da13412c",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-27",
+      "license": "Свой ресурс",
+      "prompt": "prompt.md#combat-refine",
+      "refs": [
+        "docs/ui/baseline/kit/indicators.webp",
+        "docs/ui/baseline/screens/squad.webp",
+        "docs/ui/baseline/screens/battle-path.webp"
+      ],
+      "replaced": "Игровые element_neutral_{1x,2x}.png заменены 30.11.2026 рисунком из assets/images/ui-icons-s02 (провенанс там)."
+    },
+    "element_weakness": {
+      "path": "sources/element_weakness.png",
+      "sha256": "d0c0e8387fc6f2a697e2bd1c4237f005a4c014ad14f61301d040081acf6f9b9c",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-11-27",
+      "license": "Свой ресурс",
+      "prompt": "prompt.md#weakness-refine",
+      "refs": [
+        "docs/ui/baseline/kit/indicators.webp"
+      ]
+    }
+  },
+  "files": {
+    "ui/icons/currency_gold_1x.png": "a84cb1d3cc92bbeeba6d3950966650bdec53f6ac4971d7155b1d5eb94d925083",
+    "ui/icons/currency_gold_2x.png": "bb1aa10c539fe65e7401d5cfa8a7e3338b4da97af2c6d8da4c90c04808a5e3f5",
+    "ui/icons/currency_souls_1x.png": "3b10ec6399370d3e7b772d8a60f963e53b622e6d3b53c8bbacc7e1e5c6a1f861",
+    "ui/icons/currency_souls_2x.png": "6c5251181dc415bc7d52ef8d830504d40e4faf4b0961352a7cf92b4c846afd50",
+    "ui/icons/currency_crystals_1x.png": "a2aa0a58ebca2b60101a569f7ca5aab9d068d236e89f4d1ccbeb8a799a5d303a",
+    "ui/icons/currency_crystals_2x.png": "4a50d94ea6b87e53d2b5120f4a036084ddbf7ff54b6b69c1a28c5b711425efb9",
+    "ui/icons/currency_abyss_shards_1x.png": "5a92050bc11ff565d1c124c4ccc816653c0d5d68a2c00d1de3f17a96a780504c",
+    "ui/icons/currency_abyss_shards_2x.png": "fe9d7cfc9148e026eda7c492f2263ad660ec6ba7dd13d7385b5f99ae2a3426ab",
+    "ui/icons/currency_market_coins_1x.png": "a1b91975f0f0118fda3d28e113953c14934e4b1c9520eea19e11c9036e4bd6ac",
+    "ui/icons/currency_market_coins_2x.png": "f2d8c9b9574d09b29efc00757df41e9385471cacb2c8cb63c93b53cdeb16c90d",
+    "ui/icons/tab_squad_1x.png": "4fa2d3a0b4f676aa5377d48b5bac841b30a8ba06ce623c87246db4f9814f3f98",
+    "ui/icons/tab_squad_2x.png": "e51b8bea5ba2bdeadfed9989bb73ed95c1bd903e6eed70cbf67b1285d896dd76",
+    "ui/icons/tab_relics_1x.png": "09594dd1702edb8ab5a97d3d5355a29e2d559cb4f5c1ae25281ba1d21de1054f",
+    "ui/icons/tab_relics_2x.png": "b818b6aaca8578d075caa46a0dd46f2f04ac3b05db0246237513d93fc01ae242",
+    "ui/icons/tab_inventory_1x.png": "0238b95838af40c71bee44570010e1e78033a792fa54a8aa7b7e130cf4bbac45",
+    "ui/icons/tab_inventory_2x.png": "d3512bdc7130fc0c0dda9c91e54119943e87ded4c9b05cfe629d410dd25e4ac0",
+    "ui/icons/tab_guild_1x.png": "03f7c15745f7be067791b4621cabdf48346683fa9e883007eeac81266ddbe24b",
+    "ui/icons/tab_guild_2x.png": "6bd834726a34e7ba9999d52b25f4834f5ede178d2f7b3ace1983aed98b799336",
+    "ui/icons/tab_more_1x.png": "23a848b2a88d3f26d9facd8751dab25976052e738419c7023355bcfffc915cf3",
+    "ui/icons/tab_more_2x.png": "b42d22c609d2066e57d9983a5ba7851de1f55c9e1e7822168172c30a2d1f23b1",
+    "ui/icons/combat_swords_1x.png": "d672ae518bf45f953e00d4fbc8a6deb232f23eb91334d1bd53b45ee858b25053",
+    "ui/icons/combat_swords_2x.png": "d1d0b8c6b31030e7f5e770f4e4daf00bee7a6218ae6d4fdd92302ac7c0b9be7e",
+    "ui/icons/combat_marked_palm_1x.png": "2ddd6e9c10c17332c65f4b969f13840923c9df8a7b7494156d7bfedf0ef0a0cb",
+    "ui/icons/combat_marked_palm_2x.png": "5fd1efa011a9195b4fa7a9dd0812baa1a2e17da5db5e3ed9ea71bfb9666944c3",
+    "ui/icons/element_fire_1x.png": "374711a13a6bfbf45a8ebef88f9c1ad88f309e5c68151fae562f1b0ce73dc5d0",
+    "ui/icons/element_fire_2x.png": "7436521f9b4e12f40ff8e3ade1d94c6aa97ed3bf022aec62b83e24ad75827bed",
+    "ui/icons/element_ice_1x.png": "e4d9b36c5070065f7ff3a69244cde23f4ef793d5f72812a9498465a5f37e8cce",
+    "ui/icons/element_ice_2x.png": "cac1b3e494b9222ad68d5b977b3a60e4d4ff921769955ae3f7639af54e8fb82c",
+    "ui/icons/element_weakness_1x.png": "8a041437f7ab1d6197cb223c59a7b340506624ef20233c9e149c4f65857b267d",
+    "ui/icons/element_weakness_2x.png": "dabd65ec55b33e9d29983b0f3f906fca2b73f88af52819beb2ec3c3df3b9fcef"
+  }
+}

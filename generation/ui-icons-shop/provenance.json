@@ -1,0 +1,444 @@
+{
+  "model": "OpenAI ImageGen (image_gen.imagegen)",
+  "date": "2026-12-05",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/kit/indicators.webp",
+    "docs/ui/baseline/kit/controls.webp",
+    "docs/ui/baseline/prompts/brief-icons.md",
+    "docs/ui/baseline/kit/frames-containers.webp"
+  ],
+  "inputs": [
+    "assets/images/ui-icons-core/sources/currency_crystals.png",
+    "assets/images/ui-icons-growth/sources/currency_hero_shards.webp",
+    "assets/images/ui-price-marks/sources/price_coin.webp",
+    "game/assets/ui/icons/currency_glory_2x.png"
+  ],
+  "processing": "Каждый билет сгенерирован отдельно по трём общим эталонам. Из одного WebP собраны обе плотности: обрезка по альфе выше 7/255, уменьшение фильтром Lanczos до 60 или 120 px по длинной стороне и центрирование на прозрачном холсте 64 или 128 px. Знаки VIP и рамки наборов собраны в двух плотностях по размерам из раздела «Игровые PNG» в prompt.md.",
+  "sources": {
+    "currency_draft_entry": {
+      "path": "sources/currency_draft_entry.webp",
+      "sha256": "b2e4c3e36ac544c14c86e590a96ef27d03d27ea7f5c83234cde94b119ded637c",
+      "prompt": "prompt.md#билет-драфта",
+      "game_files": [
+        "ui/icons/currency_draft_entry_1x.png",
+        "ui/icons/currency_draft_entry_2x.png"
+      ]
+    },
+    "currency_draft_solo": {
+      "path": "sources/currency_draft_solo.webp",
+      "sha256": "a25fc3102ac600cc8cf63d3189c13af3b00202f2263fd137a0057a584fc4f3dd",
+      "prompt": "prompt.md#личный-драфт",
+      "game_files": [
+        "ui/icons/currency_draft_solo_1x.png",
+        "ui/icons/currency_draft_solo_2x.png"
+      ]
+    },
+    "currency_arena_attempt": {
+      "path": "sources/currency_arena_attempt.webp",
+      "sha256": "9e2b2a1dbd1742ccc203813cfc27452e6a5014769b665b79e4c63a53ff943e9c",
+      "prompt": "prompt.md#попытка-арены",
+      "game_files": [
+        "ui/icons/currency_arena_attempt_1x.png",
+        "ui/icons/currency_arena_attempt_2x.png"
+      ]
+    },
+    "currency_league_entry": {
+      "path": "sources/currency_league_entry.webp",
+      "sha256": "83ca5f1ae390798173f79eaf43ca506e6103204641130bdad2a8c85003b5376e",
+      "prompt": "prompt.md#взнос-лиги",
+      "game_files": [
+        "ui/icons/currency_league_entry_1x.png",
+        "ui/icons/currency_league_entry_2x.png"
+      ]
+    },
+    "currency_guild_arena": {
+      "path": "sources/currency_guild_arena.webp",
+      "sha256": "374c291a55f81cff658d15783087c2b8b6b0f5ecaecc4efa93f39bda0f88c447",
+      "prompt": "prompt.md#попытка-арены-гильдий",
+      "game_files": [
+        "ui/icons/currency_guild_arena_1x.png",
+        "ui/icons/currency_guild_arena_2x.png"
+      ]
+    },
+    "currency_essence_raid": {
+      "path": "sources/currency_essence_raid.webp",
+      "sha256": "33a78fcaebbd19b62f4f364a215e33308f86c74a759fb10245d8a75768ce0810",
+      "prompt": "prompt.md#налёт-на-шахту",
+      "game_files": [
+        "ui/icons/currency_essence_raid_1x.png",
+        "ui/icons/currency_essence_raid_2x.png"
+      ]
+    },
+    "currency_citadel_march": {
+      "path": "sources/currency_citadel_march.webp",
+      "sha256": "da2d81a635a80127f2778239cb6c262427a60d86095158869541a936af7152d4",
+      "prompt": "prompt.md#поход-цитадели",
+      "game_files": [
+        "ui/icons/currency_citadel_march_1x.png",
+        "ui/icons/currency_citadel_march_2x.png"
+      ]
+    },
+    "currency_siege_attempt": {
+      "path": "sources/currency_siege_attempt.webp",
+      "sha256": "acc1985e422df721d0acae64111fed14037cdb188ec0eb80840a253bee8aeabb",
+      "prompt": "prompt.md#попытка-осады",
+      "game_files": [
+        "ui/icons/currency_siege_attempt_1x.png",
+        "ui/icons/currency_siege_attempt_2x.png"
+      ]
+    },
+    "currency_pantheon_energy": {
+      "path": "sources/currency_pantheon_energy.webp",
+      "sha256": "ace28149cb90e0bf44f31b79274f881c333aa33827031f21ece97332d8ae8266",
+      "prompt": "prompt.md#энергия-пантеона",
+      "game_files": [
+        "ui/icons/currency_pantheon_energy_1x.png",
+        "ui/icons/currency_pantheon_energy_2x.png"
+      ]
+    },
+    "currency_hunt_attempt": {
+      "path": "sources/currency_hunt_attempt.webp",
+      "sha256": "7041b814975bff1b9bf60f1ec87a33259c68d983611ccad6e2791afa0d109935",
+      "prompt": "prompt.md#попытка-охоты",
+      "game_files": [
+        "ui/icons/currency_hunt_attempt_1x.png",
+        "ui/icons/currency_hunt_attempt_2x.png"
+      ]
+    },
+    "currency_tower_climb": {
+      "path": "sources/currency_tower_climb.webp",
+      "sha256": "590349c25520ed5edd671bd1b020857d20ac10564c4128b4d31516ad24bff262",
+      "prompt": "prompt.md#билет-восхождения",
+      "game_files": [
+        "ui/icons/currency_tower_climb_1x.png",
+        "ui/icons/currency_tower_climb_2x.png"
+      ]
+    },
+    "currency_monster_wave": {
+      "path": "sources/currency_monster_wave.webp",
+      "sha256": "51fbac87df8748f365efb45355727ea3875f49df11311b6ce20401b09ffae059",
+      "prompt": "prompt.md#билет-волны",
+      "game_files": [
+        "ui/icons/currency_monster_wave_1x.png",
+        "ui/icons/currency_monster_wave_2x.png"
+      ]
+    },
+    "currency_stone_pyramid": {
+      "path": "sources/currency_stone_pyramid.webp",
+      "sha256": "b0d803882d6d94e4141b20c0981901ac1c510525cfea9017d851afae4d4c6870",
+      "prompt": "prompt.md#билет-пирамиды",
+      "game_files": [
+        "ui/icons/currency_stone_pyramid_1x.png",
+        "ui/icons/currency_stone_pyramid_2x.png"
+      ]
+    },
+    "currency_event_boss": {
+      "path": "sources/currency_event_boss.webp",
+      "sha256": "e21280c483e7df85c32696bbff06476a67b2c47fb360a58a20e6b927a841dbd1",
+      "prompt": "prompt.md#вход-к-боссу-события",
+      "game_files": [
+        "ui/icons/currency_event_boss_1x.png",
+        "ui/icons/currency_event_boss_2x.png"
+      ]
+    },
+    "currency_altar_attempt": {
+      "path": "sources/currency_altar_attempt.webp",
+      "sha256": "d5a8cae3589a295189e4dfe8132920279c6edc5a853cb108f1a192c0840503ae",
+      "prompt": "prompt.md#попытка-алтаря",
+      "game_files": [
+        "ui/icons/currency_altar_attempt_1x.png",
+        "ui/icons/currency_altar_attempt_2x.png"
+      ]
+    },
+    "currency_offline_x2": {
+      "path": "sources/currency_offline_x2.webp",
+      "sha256": "ab54b498e70e88595c208be1981f18d7ead2e85fa4e683cae16dfad50bc7b989",
+      "prompt": "prompt.md#удвоение-офлайна",
+      "game_files": [
+        "ui/icons/currency_offline_x2_1x.png",
+        "ui/icons/currency_offline_x2_2x.png"
+      ]
+    },
+    "currency_season_tokens": {
+      "path": "sources/currency_season_tokens.webp",
+      "sha256": "fbc92545b9c0012c04cc8ce0a0348ff9728cc5d1aba074ad9856ef9993f03b81",
+      "game_files": [
+        "ui/icons/currency_season_tokens_1x.png",
+        "ui/icons/currency_season_tokens_2x.png"
+      ]
+    },
+    "currency_reputation": {
+      "path": "sources/currency_reputation.webp",
+      "sha256": "0ee6ad936dd16338b85ccf0ec59a4332ea6a1fa224acd90f3df79081ed6e93fb",
+      "game_files": [
+        "ui/icons/currency_reputation_1x.png",
+        "ui/icons/currency_reputation_2x.png"
+      ]
+    },
+    "currency_research_points": {
+      "path": "sources/currency_research_points.webp",
+      "sha256": "0bc14a330e7fbaadbb8421b763f57746883aea5758c0dbbef1a7372eb55a8457",
+      "game_files": [
+        "ui/icons/currency_research_points_1x.png",
+        "ui/icons/currency_research_points_2x.png"
+      ]
+    },
+    "currency_rally_horn": {
+      "path": "sources/currency_rally_horn.webp",
+      "sha256": "298f73e11ed517c6c925b0086ecacd6ed3c9d9d4f7e292917a1d7c9b604b5b2e",
+      "game_files": [
+        "ui/icons/currency_rally_horn_1x.png",
+        "ui/icons/currency_rally_horn_2x.png"
+      ]
+    },
+    "currency_guild_bell": {
+      "path": "sources/currency_guild_bell.webp",
+      "sha256": "76fea675851ce7eb47f2742018bc31ca9dd254f41c6aa0776bde7527381daade",
+      "game_files": [
+        "ui/icons/currency_guild_bell_1x.png",
+        "ui/icons/currency_guild_bell_2x.png"
+      ]
+    },
+    "currency_pantheon_energy_balance": {
+      "path": "sources/currency_pantheon_energy.webp",
+      "sha256": "d5ee5fe2020a54d3e72e49d72ceb47b8b9acc0e70fd31283393dbb4615fd038f",
+      "game_files": [
+        "ui/icons/currency_pantheon_energy_balance_1x.png",
+        "ui/icons/currency_pantheon_energy_balance_2x.png"
+      ],
+      "revision": "34d9cab6d49efca193321805c82a6d950799720b"
+    },
+    "currency_event_points": {
+      "path": "sources/currency_event_points.webp",
+      "sha256": "bafcb747a74265d6dcb5aeb4957326dc2c24d6bb0c28313ba8aec587aac6acd3",
+      "game_files": [
+        "ui/icons/currency_event_points_1x.png",
+        "ui/icons/currency_event_points_2x.png"
+      ]
+    },
+    "currency_event_tokens": {
+      "path": "sources/currency_event_tokens.webp",
+      "sha256": "bcb54fa8e39cf21371a6693517adaab596a8d6c4069d5bbc9e9f18a8f8be2aac",
+      "game_files": [
+        "ui/icons/currency_event_tokens_1x.png",
+        "ui/icons/currency_event_tokens_2x.png"
+      ]
+    },
+    "currency_totems": {
+      "path": "sources/currency_totems.webp",
+      "sha256": "e596577eb59cb51db1187642909cd355c7e0a9fdec95bd5ac20d0465b23340fd",
+      "game_files": [
+        "ui/icons/currency_totems_1x.png",
+        "ui/icons/currency_totems_2x.png"
+      ]
+    },
+    "vip_01": {
+      "path": "sources/vip_01.webp",
+      "sha256": "efb1270af9c39ef61de1065176713120905b8ab2a6e44a1367738580a1e4d2cb",
+      "game_files": [
+        "ui/icons/vip_01_1x.png",
+        "ui/icons/vip_01_2x.png"
+      ]
+    },
+    "vip_02": {
+      "path": "sources/vip_02.webp",
+      "sha256": "8ef9025c63ad9dbf68ab361e5ebb6f44e0f34a0573ba1b5bc09bb76f7add4a15",
+      "game_files": [
+        "ui/icons/vip_02_1x.png",
+        "ui/icons/vip_02_2x.png"
+      ]
+    },
+    "vip_03": {
+      "path": "sources/vip_03.webp",
+      "sha256": "1b3b8de7591a263dd3dd941bbed9799dea3e9235fe0569a22426fc14bc5636c9",
+      "game_files": [
+        "ui/icons/vip_03_1x.png",
+        "ui/icons/vip_03_2x.png"
+      ]
+    },
+    "vip_04": {
+      "path": "sources/vip_04.webp",
+      "sha256": "e324ffbe54376c6b37c0381a8febaaf02386c4be8a3e00c6492b93a2113e34a0",
+      "game_files": [
+        "ui/icons/vip_04_1x.png",
+        "ui/icons/vip_04_2x.png"
+      ]
+    },
+    "vip_05": {
+      "path": "sources/vip_05.webp",
+      "sha256": "743758c32010229ec3fc087504a1f6a83357709fdf1ee12e72ca4d2c5bdec309",
+      "game_files": [
+        "ui/icons/vip_05_1x.png",
+        "ui/icons/vip_05_2x.png"
+      ]
+    },
+    "vip_06": {
+      "path": "sources/vip_06.webp",
+      "sha256": "76f5df34a6363133affd124960a8eb89228cd7518bdbef961d4759dd634a27e1",
+      "game_files": [
+        "ui/icons/vip_06_1x.png",
+        "ui/icons/vip_06_2x.png"
+      ]
+    },
+    "vip_07": {
+      "path": "sources/vip_07.webp",
+      "sha256": "9de76462a3c1961fef67a648b5e893772fad5270d31f0669326a3a25cf8baa66",
+      "game_files": [
+        "ui/icons/vip_07_1x.png",
+        "ui/icons/vip_07_2x.png"
+      ]
+    },
+    "vip_08": {
+      "path": "sources/vip_08.webp",
+      "sha256": "9fc7910e963203d4b427fe2156f6d2d2948d8e4536987e7cdd242bb17d493a3d",
+      "game_files": [
+        "ui/icons/vip_08_1x.png",
+        "ui/icons/vip_08_2x.png"
+      ]
+    },
+    "vip_09": {
+      "path": "sources/vip_09.webp",
+      "sha256": "e2718fecb4ad2c35a763028be172cb0c12500b8c4034dc1e481e6314ea63b84c",
+      "game_files": [
+        "ui/icons/vip_09_1x.png",
+        "ui/icons/vip_09_2x.png"
+      ]
+    },
+    "vip_10": {
+      "path": "sources/vip_10.webp",
+      "sha256": "96a37e1c5e06a2d65b670b46ff585a66442474daecc672e86d6d9400ef5d338e",
+      "game_files": [
+        "ui/icons/vip_10_1x.png",
+        "ui/icons/vip_10_2x.png"
+      ]
+    },
+    "pack_frame_general": {
+      "path": "sources/pack_frame_general.webp",
+      "sha256": "8c8d6bd912409a691b3e06c6996f3557719b15c88a2b766f08a9dc11e9d98fc5",
+      "game_files": [
+        "ui/icons/pack_frame_general_1x.png",
+        "ui/icons/pack_frame_general_2x.png"
+      ]
+    },
+    "pack_frame_race": {
+      "path": "sources/pack_frame_race.webp",
+      "sha256": "27de362c2ae621f1791599f1dd35311566adb18f5c36d15877427878538a21ca",
+      "game_files": [
+        "ui/icons/pack_frame_race_1x.png",
+        "ui/icons/pack_frame_race_2x.png"
+      ]
+    },
+    "pack_frame_role": {
+      "path": "sources/pack_frame_role.webp",
+      "sha256": "1b2bd327c6d8b4b38ec764ef844e92b44089b58641fd3742f7d87b61eb307a0e",
+      "game_files": [
+        "ui/icons/pack_frame_role_1x.png",
+        "ui/icons/pack_frame_role_2x.png"
+      ]
+    },
+    "pack_frame_rank": {
+      "path": "sources/pack_frame_rank.webp",
+      "sha256": "7fb13b5362cef5b8822eb993509e1a97e6666126504647a1ce8bc0de217527b8",
+      "game_files": [
+        "ui/icons/pack_frame_rank_1x.png",
+        "ui/icons/pack_frame_rank_2x.png"
+      ]
+    }
+  },
+  "files": {
+    "ui/icons/currency_draft_entry_1x.png": "592fa04a64284d28f4c9805b7aaba308dc575483a4af565f03f0d451204a7621",
+    "ui/icons/currency_draft_entry_2x.png": "81935b1c277afe36327a3898cc604675855d04257303653aede7024eb08205c8",
+    "ui/icons/currency_draft_solo_1x.png": "f195d653a0e48d3c6379e145c5ee08b6b0ab1c532da89b33794bf7b3eacb429f",
+    "ui/icons/currency_draft_solo_2x.png": "1e782bb73396643f74f6c3978aa618410650d42e977af9ad3759c808e3b329cc",
+    "ui/icons/currency_arena_attempt_1x.png": "28b36bd22de9afbfe7b9823e35e885aef94b8b48f0322f311c8152baef5b4ebf",
+    "ui/icons/currency_arena_attempt_2x.png": "1a5d3ff1a3a0d7f2d8bb874ce32221aa9b083b75bf8254e397a4475f7b637dec",
+    "ui/icons/currency_league_entry_1x.png": "2e04851a5f6852305aea7d77539d61ebcfe1f8ee37618afbe7d8b4fc31b4b779",
+    "ui/icons/currency_league_entry_2x.png": "0622db0557cfeabf01f9c11880a846091bf54da80e1f78d4f0a3be29e1bf2297",
+    "ui/icons/currency_guild_arena_1x.png": "34b74ccf2d19de5cf4f955a4b6a9f54d9be8a55527729e065a4ce228ef1b9762",
+    "ui/icons/currency_guild_arena_2x.png": "5ae3f7f5da1473099e99f80fa04fa2a5257c3a43a428cf221072f8eff106fa1f",
+    "ui/icons/currency_essence_raid_1x.png": "e892705a95e52e8a2aa3544ac2deb9446b82e570c9a999df46f45d20f4e83bfe",
+    "ui/icons/currency_essence_raid_2x.png": "f319c33cc518a1d79404378a83af11f1ac78f0f7c4c1452d1632fb0e5f8ab279",
+    "ui/icons/currency_citadel_march_1x.png": "91641fba56e681c0e491dcdc830162ee7fc67e838d0a7f7c958f43c46e8e90c7",
+    "ui/icons/currency_citadel_march_2x.png": "f0899b8b7895c1199c88edc8a2e585f526304eb88a53836579a0e758c21b0414",
+    "ui/icons/currency_siege_attempt_1x.png": "90e386038a70e702a75da010a5bf93071a0bca443efc137c171a39f7dd6e46cb",
+    "ui/icons/currency_siege_attempt_2x.png": "1dc756306d41dc03cc5ea8eb4a01ef9adffca8b5167132a22aeb3734af6c0a2d",
+    "ui/icons/currency_pantheon_energy_1x.png": "31ebe462c044f73850ff169ede80ba62bed345d5dcab5f547c1a79075d1904f8",
+    "ui/icons/currency_pantheon_energy_2x.png": "831faa73906875f57944c68f74b1d6e1ef607c42f24f2797b55b6a223e82eb56",
+    "ui/icons/currency_hunt_attempt_1x.png": "9ee742558e8aec085c73224207c420484b63e14c4880ef04ff350a91335105f9",
+    "ui/icons/currency_hunt_attempt_2x.png": "52be3cb596e780ce9651b5797bd01f7cf42706dc7c1fd1b88163bafff8049e66",
+    "ui/icons/currency_tower_climb_1x.png": "9884f553f5ce3d546be2c37405fcc13733f5025b458da17f371a122702f3924f",
+    "ui/icons/currency_tower_climb_2x.png": "33000c7804838e5d29146c2cade59302062aa7d4842852200e2810eeeea90a72",
+    "ui/icons/currency_monster_wave_1x.png": "3007abc18233847aae68cbea4ed5b9715e9a6a30fb77984ece4f1528edc0fc8c",
+    "ui/icons/currency_monster_wave_2x.png": "d5927913f8769dbe69bab927c18a349659a716c670ec41ebf661ffd5b168431b",
+    "ui/icons/currency_stone_pyramid_1x.png": "3b99a5be7f003441e24748563e141149d58d48eca42933286ecf9679fc5ce017",
+    "ui/icons/currency_stone_pyramid_2x.png": "3483d16bb0cd4d6dd6372405d95955ba1a0ea1e81f5f26571db326ed40c44d2c",
+    "ui/icons/currency_event_boss_1x.png": "89034a8900bf52afc22717a88e2c0ac3244da12e5cc953528ed992517adc210f",
+    "ui/icons/currency_event_boss_2x.png": "a63ca20515242c36efc6838e2889343e1d897c6e89e1e88ac7882adc3aee95d3",
+    "ui/icons/currency_altar_attempt_1x.png": "4eb7efd8d974c1fdd76bff040339549ba2e7379db954bf80efd4cbaf511d1075",
+    "ui/icons/currency_altar_attempt_2x.png": "22cbfeaf0983f132953a722ca58c3ccc96ed95d1cce9f16a3765b3c93a40284b",
+    "ui/icons/currency_offline_x2_1x.png": "cd44324ac027c1a5f79ce7bf0eb7767707cae85502af357d844a9b14d9a94a53",
+    "ui/icons/currency_offline_x2_2x.png": "ed842fe9957a119647d05bd6cd176fc4cd25fc525fe348e22f69eb61ae98a198",
+    "ui/icons/currency_season_tokens_1x.png": "c13faadd00cb5073ca60b9793fd6431ac6339b356f8008b0f533d40a57713ecd",
+    "ui/icons/currency_season_tokens_2x.png": "8ab5c79e3a63a39851632f85b382cfdd3bd5cb228f7db7c708c39333ecded1f8",
+    "ui/icons/currency_reputation_1x.png": "7667a05763c256568f58b0bbbe8a841e56d06b4a278d30a69d11c3b7a42a8d4f",
+    "ui/icons/currency_reputation_2x.png": "62d97674173ecb2c16ea005bb9e23366e7e37eacff442aa22d26ebe2cc0b05ba",
+    "ui/icons/currency_research_points_1x.png": "86b653d12425fad29754da72ef6f9cece99e3e1d2df2fef146d42002e6364be6",
+    "ui/icons/currency_research_points_2x.png": "42bd014a7b6fa037cd96525abf7a09521f8b2aec66bc66111989bc8fa5104275",
+    "ui/icons/currency_rally_horn_1x.png": "a065fb7fa24c030dfe0926680d2383b9a9efe46a400225ee0fc27cacaa412b3e",
+    "ui/icons/currency_rally_horn_2x.png": "6ea96c8592e4d8c700ff9e6c9230ea039b121a01d81ccbb2cf78c9a153e3d509",
+    "ui/icons/currency_guild_bell_1x.png": "d16faf98a603f82f4b4b04ca1bccf23e7dc1a983e1aa1303623fc3c405ae288b",
+    "ui/icons/currency_guild_bell_2x.png": "b153987e625f02fd0c588a02c5b773182ad85a3f996c1f5f6f0c6c4eb0ff0e56",
+    "ui/icons/currency_pantheon_energy_balance_1x.png": "f34c1f2eda2f7eac9db040f5f2fa61e9b55f91bae8f86cc0eb0b2955c3a9355c",
+    "ui/icons/currency_pantheon_energy_balance_2x.png": "c0242a2f7ebc935849d86fa614abbf07b3d4f25c703173b2d0cf5d273f37c8b6",
+    "ui/icons/currency_event_points_1x.png": "08c27a67b0a664fc367b4c2930237d17e0929188c6640651c6d69b9673927b63",
+    "ui/icons/currency_event_points_2x.png": "7d655b439bd179617ab038d15cc10d9c2c47823c63b22f4ece2707833c40c1cc",
+    "ui/icons/currency_event_tokens_1x.png": "e47259e580ef5196dfacc7f1177d867540c31c8c28db7a529b400dde0466cf76",
+    "ui/icons/currency_event_tokens_2x.png": "8308233542222cb1f331ca2df5b5cbe20bbc6b73af934e3e6f6d473bce121b1e",
+    "ui/icons/currency_totems_1x.png": "600d55b9324a505b5d993eec206d632b4814e84dab4a9111b7c3af93fc1bd711",
+    "ui/icons/currency_totems_2x.png": "7cf70e3226d6a95132704152a73825207a97a923d959b194289721b6651f0608",
+    "ui/icons/vip_01_1x.png": "04fa29560f3925ed4337b991fe2efc38cc38c72d64d3161471abe64de93d9f9b",
+    "ui/icons/vip_01_2x.png": "0507a9f1b7149597da425053f476f8a2c3d63ead69274ea36034e1c0894f9a29",
+    "ui/icons/vip_02_1x.png": "7a7d831bb94f31e6161a2475500ef020fa8651bb722cc52ea641f7e2366eab04",
+    "ui/icons/vip_02_2x.png": "6c90dbcf65f61fa980c6d46f4aeebfcc13ffd7a2d43efc93e9343eaaa3c8a887",
+    "ui/icons/vip_03_1x.png": "d705b977ae6c984d20e11d5bdda5bd6ab1e7e4086307aedc26c4c7aeca74af3b",
+    "ui/icons/vip_03_2x.png": "afae311cb085dd0a1f2668a86f52579e6ef10879e99bc94677bd3d5037472304",
+    "ui/icons/vip_04_1x.png": "127eec5212d5832d36d6fc23f376527557d8e0f68a4d308228cbeba9a902c12e",
+    "ui/icons/vip_04_2x.png": "95c46223976ef444a12304f0a2ba7438c42a9f7a38d6795f68e9630849440387",
+    "ui/icons/vip_05_1x.png": "99df7a2eb048f3d59d888a64c6952115bcea8082ebab5a41ba808633ad257a79",
+    "ui/icons/vip_05_2x.png": "91225646610fd1f01e9697c60fdeab41ca536a77f3aa8701c866c068999baaa3",
+    "ui/icons/vip_06_1x.png": "fff9141c4d525b11ecdd2e24db703516e828d9873023c6a3d650367f5b20a319",
+    "ui/icons/vip_06_2x.png": "b21297326100dab4414c2acf07bc4eac9cc4c73f44b74afbe1e2d93fbad791c9",
+    "ui/icons/vip_07_1x.png": "5c48ff098accb51bf2a7b95cfce22ac25641b4f4f6b086dd08dc74fb9376fce0",
+    "ui/icons/vip_07_2x.png": "e0165745c2b84127954f7278c300bc2982e0b87dfaf14eb9bd02a35b369c4efa",
+    "ui/icons/vip_08_1x.png": "260ddaf18d5b77cba6be70fc1028615e6d201436a8434170ccb1f65df328946c",
+    "ui/icons/vip_08_2x.png": "13a1e5b926e45d935bea6ec246d8dbed3e3463066496724a130580ca4ef32e89",
+    "ui/icons/vip_09_1x.png": "175eccf53a280bbc8cf94687dfdc2e555f396f907db622a61135f6557f663530",
+    "ui/icons/vip_09_2x.png": "eadcd3ba403559bdc944059f23c0a2aaebc3e8bb7bcc58171e8cb6404561a99b",
+    "ui/icons/vip_10_1x.png": "de0840d388084cb927016c5abef341689a1f810cb966bdd17649db692c6dbd90",
+    "ui/icons/vip_10_2x.png": "b6f116901abee00db6ac2dcf65052cace4ea2f2a1e45c640707e877e064045eb",
+    "ui/icons/pack_frame_general_1x.png": "606144b308c9c7809e8d0a553d03a40524bdb87dcea0aa6aea7978ce5f7ae617",
+    "ui/icons/pack_frame_general_2x.png": "fae7a50926c1e8fd7c2749798901144cb68c4ac38beadccd55a17db297b6e085",
+    "ui/icons/pack_frame_race_1x.png": "e8e52e0898cef6336a6b1065c4bdaef4a1beee2bce5c90bbe049c186040e0f32",
+    "ui/icons/pack_frame_race_2x.png": "675791fb546574f1389bcb94040900c01db885016109b6446e99699acbde4e26",
+    "ui/icons/pack_frame_role_1x.png": "bfdac3ec83b5ab01a5d858a0364097a306bb70b90dc64587e7d8a1c6ade140ff",
+    "ui/icons/pack_frame_role_2x.png": "0c7cfc4720b5aa60035f82d715591fbc9c906115649b6f7783809dba2d3232a1",
+    "ui/icons/pack_frame_rank_1x.png": "9068084c15f9fe511adee40e9ea6a40d84ef5e0d939b1367ffbc30abbc91a476",
+    "ui/icons/pack_frame_rank_2x.png": "0393f785106de8c2db22a7d332cbc555fb035f6dcb3b00ed7de95a51fe822ca0"
+  },
+  "reused_files": {
+    "ui/icons/currency_glory_1x.png": {
+      "provenance": "../currency-glory/provenance.json",
+      "sha256": "6db3fbc772e07da4e871c36855880326158816403f55455c1b990bbce6bf7609"
+    },
+    "ui/icons/currency_glory_2x.png": {
+      "provenance": "../currency-glory/provenance.json",
+      "sha256": "75c8c7eff27303100c61ea39478e54f64e9fef8ecfb22dd4a3eefc0098f9c9ea"
+    },
+    "ui/icons/currency_abyss_shards_2x.png": {
+      "provenance": "../ui-icons-core/provenance.json",
+      "sha256": "fe9d7cfc9148e026eda7c492f2263ad660ec6ba7dd13d7385b5f99ae2a3426ab"
+    }
+  }
+}

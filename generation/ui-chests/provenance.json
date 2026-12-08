@@ -1,0 +1,38 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-12-06",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/prompts/brief-icons.md"
+  ],
+  "inputs": [
+    "assets/images/chest-painted/sources/chest.png",
+    "assets/images/ui-icons-core/sources/tab_inventory.png",
+    "assets/images/ui-consumables/sources/consumable_rune_ward.webp"
+  ],
+  "sources": {
+    "chests": {
+      "path": "sources/chests.webp",
+      "generation": "exec-52a15b05-ce3d-476d-855f-ea173136e722.png",
+      "sha256": "9dd576bf2de8586ed3d38695a8d4d6484eb25ce2bceec39ff4719ad2dfdfcd24"
+    },
+    "smith": {
+      "path": "sources/smith.webp",
+      "generation": "exec-b11153c9-bd85-45f7-ae33-afa5d33b978b.png",
+      "sha256": "229a84ee1d6e2a5fc9c4b6431648231addfe715d8266bff0d0647721eb07988e"
+    }
+  },
+  "files": {
+    "ui/icons/chests/crystal_chest_1x.png": "7bd7d3fa822b513ddab2d11d24ee5c89155229875fb87c11c780db6cf3604b1e",
+    "ui/icons/chests/crystal_chest_2x.png": "60371967c7fa74df677a81ed0cdd42d5e970b13eb6406c3b87a5091906e1b788",
+    "ui/icons/chests/daily_chest_1x.png": "5c3df477cbfc90787c47c2ff3b406c1a01f5b88a6e4a8a8c964f19bec1ed9a06",
+    "ui/icons/chests/daily_chest_2x.png": "e1fa35f0c460e7c0f39570e8b81ec191dfe9650570ecf677dfafd89fdf395ebd",
+    "ui/icons/chests/master_chest_1x.png": "8fa71af695a957a73cbfa4f124515fc79cbcc5bdf47fb148bc15ae8090bafb98",
+    "ui/icons/chests/master_chest_2x.png": "0a8d3a3fb95379a5a2e65f8e504384e1bfb78001f8475534c0903876295b7dd5",
+    "ui/icons/chests/region_chest_1x.png": "4b83d850b9f23cb5df1a083e3d6fd91c20aad38c844b645a2ba24710f0a98fa6",
+    "ui/icons/chests/region_chest_2x.png": "28ca9986b84e69ac94e35d0c9722663b2ce9ba89f6c647c33677627b9a2bc40d",
+    "ui/icons/chests/smith_chest_1x.png": "fdde62aa27dc073f5425443d12d93a848fea58e734288ef6385cbd7f6ec9a171",
+    "ui/icons/chests/smith_chest_2x.png": "a6c5554217cfe247a8b16a9b599d9d09f106d47ae38128bbddaaa7000dbdfa72"
+  }
+}

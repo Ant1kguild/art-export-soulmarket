@@ -1,0 +1,24 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/kit/bar_states.gd" id="2_script"]
+[ext_resource type="PackedScene" path="res://ui/kit/progress_line_sheet.tscn" id="3_progress"]
+
+[node name="BarStates" type="Control"]
+offset_right = 780.0
+offset_bottom = 1688.0
+mouse_filter = 2
+theme = ExtResource("1_theme")
+script = ExtResource("2_script")
+
+[node name="Health" type="Control" parent="."]
+mouse_filter = 2
+
+[node name="Boss" type="Control" parent="."]
+mouse_filter = 2
+
+[node name="Progress" parent="." instance=ExtResource("3_progress")]
+embedded = true
+
+[node name="Abilities" type="Control" parent="."]
+mouse_filter = 2

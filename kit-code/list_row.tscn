@@ -1,0 +1,203 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/kit/list_row.gd" id="2_script"]
+[ext_resource type="PackedScene" path="res://ui/kit/rarity_frame.tscn" id="3_frame"]
+[ext_resource type="PackedScene" path="res://ui/kit/element_badge.tscn" id="4_element"]
+[ext_resource type="PackedScene" path="res://ui/kit/progress_line.tscn" id="5_progress"]
+[ext_resource type="PackedScene" path="res://ui/kit/state_marks.tscn" id="6_marks"]
+
+[node name="ListRow" type="PanelContainer"]
+focus_mode = 2
+mouse_filter = 1
+theme = ExtResource("1_theme")
+theme_type_variation = &"ListRow"
+script = ExtResource("2_script")
+
+[node name="Content" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_type_variation = &"ListRowContent"
+
+[node name="PortraitBox" type="Control" parent="Content"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+size_flags_vertical = 4
+
+[node name="RarityFrame" parent="Content/PortraitBox" instance=ExtResource("3_frame")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Portrait" type="TextureRect" parent="Content/PortraitBox/RarityFrame"]
+unique_name_in_owner = true
+layout_mode = 2
+show_behind_parent = true
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 6
+
+[node name="Element" parent="Content/PortraitBox" instance=ExtResource("4_element")]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+
+[node name="Text" type="VBoxContainer" parent="Content"]
+layout_mode = 2
+mouse_filter = 2
+size_flags_horizontal = 3
+theme_type_variation = &"ListRowText"
+
+[node name="Info" type="VBoxContainer" parent="Content/Text"]
+layout_mode = 2
+mouse_filter = 2
+size_flags_vertical = 3
+theme_type_variation = &"ListRowText"
+alignment = 1
+
+[node name="Title" type="Label" parent="Content/Text/Info"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_type_variation = &"ListRowTitle"
+autowrap_mode = 3
+
+[node name="Meta" type="HBoxContainer" parent="Content/Text/Info"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_type_variation = &"ListRowInline"
+
+[node name="StatusMark" parent="Content/Text/Info/Meta" instance=ExtResource("6_marks")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="StatusIcon" type="TextureRect" parent="Content/Text/Info/Meta"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StateCaption" type="Label" parent="Content/Text/Info/Meta"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+size_flags_horizontal = 3
+theme_type_variation = &"ListRowMeta"
+autowrap_mode = 3
+
+[node name="Gain" type="Label" parent="Content/Text/Info/Meta"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_type_variation = &"ListRowAbilityMeta"
+
+[node name="ProgressInset" type="MarginContainer" parent="Content/Text"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+size_flags_horizontal = 0
+
+[node name="Progress" parent="Content/Text/ProgressInset" instance=ExtResource("5_progress")]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ActionArea" type="VBoxContainer" parent="Content"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+alignment = 1
+
+[node name="Lock" parent="Content/ActionArea" instance=ExtResource("6_marks")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+mark = &"Lock"
+
+[node name="ActionSlot" type="Control" parent="Content/ActionArea"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Action" type="Button" parent="Content/ActionArea/ActionSlot"]
+unique_name_in_owner = true
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+
+[node name="ActionFrame" type="Panel" parent="Content/ActionArea/ActionSlot/Action"]
+unique_name_in_owner = true
+mouse_filter = 2
+
+[node name="ActionFocus" type="Panel" parent="Content/ActionArea/ActionSlot/Action"]
+unique_name_in_owner = true
+visible = false
+mouse_filter = 2
+
+[node name="ActionCenter" type="CenterContainer" parent="Content/ActionArea/ActionSlot/Action"]
+unique_name_in_owner = true
+mouse_filter = 2
+
+[node name="ActionStack" type="VBoxContainer" parent="Content/ActionArea/ActionSlot/Action/ActionCenter"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+alignment = 1
+
+[node name="HireCaption" type="Label" parent="Content/ActionArea/ActionSlot/Action/ActionCenter/ActionStack"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+mouse_filter = 2
+theme_type_variation = &"ListRowHireAction"
+horizontal_alignment = 1
+
+[node name="PriceWell" type="PanelContainer" parent="Content/ActionArea/ActionSlot/Action/ActionCenter/ActionStack"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Price" type="HBoxContainer" parent="Content/ActionArea/ActionSlot/Action/ActionCenter/ActionStack/PriceWell"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+theme_type_variation = &"ListRowInline"
+
+[node name="ActionLeading" type="TextureRect" parent="Content/ActionArea/ActionSlot/Action/ActionCenter/ActionStack/PriceWell/Price"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ActionLabel" type="Label" parent="Content/ActionArea/ActionSlot/Action/ActionCenter/ActionStack/PriceWell/Price"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+
+[node name="ActionTrailing" type="TextureRect" parent="Content/ActionArea/ActionSlot/Action/ActionCenter/ActionStack/PriceWell/Price"]
+unique_name_in_owner = true
+layout_mode = 2
+mouse_filter = 2
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ActionMark" parent="Content/ActionArea/ActionSlot/Action/ActionCenter/ActionStack/PriceWell/Price" instance=ExtResource("6_marks")]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+mark = &"LoadingRing"

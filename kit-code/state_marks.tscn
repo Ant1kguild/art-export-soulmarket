@@ -1,0 +1,101 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/kit/state_marks.gd" id="2_script"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/hud_lock_2x.png" id="3_lock"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/squad_ability_2x.png" id="4_new"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/hud_counter_blank_2x.png" id="5_counter"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/hud_loading_2x.png" id="6_loading"]
+[ext_resource type="Texture2D" path="res://assets/ui/materials/stone_socket_2x.png" id="7_socket"]
+
+[sub_resource type="AtlasTexture" id="LockGlyph"]
+atlas = ExtResource("3_lock")
+region = Rect2(16, 2, 95, 124)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="NewGlyph"]
+atlas = ExtResource("4_new")
+region = Rect2(16, 4, 96, 117)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="LoadingGlyph"]
+atlas = ExtResource("6_loading")
+region = Rect2(4, 2, 119, 124)
+filter_clip = true
+
+[node name="StateMarks" type="HBoxContainer"]
+mouse_filter = 2
+theme = ExtResource("1_theme")
+script = ExtResource("2_script")
+
+[node name="LockBadge" type="TextureRect" parent="."]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("7_socket")
+expand_mode = 1
+metadata/kit_state = "locked"
+
+[node name="Glyph" type="TextureRect" parent="LockBadge"]
+layout_mode = 1
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = SubResource("LockGlyph")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="NewDiamond" type="TextureRect" parent="."]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("7_socket")
+expand_mode = 1
+metadata/kit_state = "new"
+
+[node name="Glyph" type="TextureRect" parent="NewDiamond"]
+layout_mode = 1
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = SubResource("NewGlyph")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CounterBadge" type="TextureRect" parent="."]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
+texture = ExtResource("5_counter")
+expand_mode = 1
+metadata/kit_state = "notification"
+
+[node name="Count" type="Label" parent="CounterBadge"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+theme_type_variation = &"CounterLabel"
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LoadingRing" type="Control" parent="."]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
+metadata/kit_state = "loading"
+
+[node name="Glyph" type="TextureRect" parent="LoadingRing"]
+layout_mode = 1
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = SubResource("LoadingGlyph")
+expand_mode = 1
+stretch_mode = 5

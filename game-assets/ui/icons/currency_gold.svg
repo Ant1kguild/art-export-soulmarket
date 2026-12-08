@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="16" fill="#142329"/>
+  <circle cx="32" cy="32" r="14" fill="#E0A53A"/>
+  <circle cx="43" cy="32" r="2.2" fill="#142329"/>
+  <circle cx="40.8992" cy="38.4656" r="2.2" fill="#142329"/>
+  <circle cx="35.3992" cy="42.4616" r="2.2" fill="#142329"/>
+  <circle cx="28.6008" cy="42.4616" r="2.2" fill="#142329"/>
+  <circle cx="23.1008" cy="38.4656" r="2.2" fill="#142329"/>
+  <circle cx="21" cy="32" r="2.2" fill="#142329"/>
+  <circle cx="23.1008" cy="25.5344" r="2.2" fill="#142329"/>
+  <circle cx="28.6008" cy="21.5384" r="2.2" fill="#142329"/>
+  <circle cx="35.3992" cy="21.5384" r="2.2" fill="#142329"/>
+  <circle cx="40.8992" cy="25.5344" r="2.2" fill="#142329"/>
+  <circle cx="32" cy="32" r="7" fill="#F2E8A0"/>
+  <path d="M32 28L34 32L32 36L30 32Z" fill="#8A5E1E"/>
+</svg>

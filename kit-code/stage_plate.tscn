@@ -1,0 +1,99 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://ui/kit/stage_plate.gd" id="1_script"]
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="2_theme"]
+[ext_resource type="Texture2D" path="res://assets/ui/icons/stage_skull.png" id="3_skull"]
+[ext_resource type="Texture2D" path="res://assets/ui/materials/stage_bronze.png" id="4_bronze"]
+
+[sub_resource type="StyleBoxTexture" id="BronzeFrame"]
+texture = ExtResource("4_bronze")
+texture_margin_left = 40.0
+texture_margin_right = 22.0
+texture_margin_top = 26.0
+texture_margin_bottom = 23.0
+
+[node name="StagePlate" type="TextureButton"]
+size_flags_horizontal = 4
+size_flags_vertical = 4
+toggle_mode = true
+mouse_default_cursor_shape = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_script")
+boss_frame = SubResource("BronzeFrame")
+
+[node name="Surface" type="Panel" parent="."]
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -36.0
+offset_bottom = 36.0
+mouse_filter = 2
+
+[node name="Focus" type="Panel" parent="Surface"]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Content" type="HBoxContainer" parent="Surface"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+alignment = 1
+mouse_filter = 2
+
+[node name="Number" type="Label" parent="Surface/Content"]
+theme_type_variation = &"StageLabel"
+vertical_alignment = 1
+mouse_filter = 2
+
+[node name="Side" type="VBoxContainer" parent="Surface/Content"]
+size_flags_vertical = 4
+alignment = 1
+mouse_filter = 2
+
+[node name="Mode" type="Label" parent="Surface/Content/Side"]
+visible = false
+theme_type_variation = &"TabLabel"
+horizontal_alignment = 1
+mouse_filter = 2
+
+[node name="Track" type="HBoxContainer" parent="Surface/Content/Side"]
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
+
+[node name="Mark" type="TextureRect" parent="Surface/Content/Side/Track"]
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+
+[node name="Frontier" type="Label" parent="Surface/Content/Side"]
+visible = false
+auto_translate_mode = 2
+theme_type_variation = &"LabelSmall"
+mouse_filter = 2
+horizontal_alignment = 1
+
+
+[node name="Skull" type="TextureRect" parent="Surface/Content"]
+texture = ExtResource("3_skull")
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+
+[node name="FarMark" type="HBoxContainer" parent="Surface/Content"]
+visible = false
+size_flags_vertical = 4
+mouse_filter = 2
+
+[node name="Icon" type="TextureRect" parent="Surface/Content/FarMark"]
+custom_minimum_size = Vector2(32, 32)
+size_flags_vertical = 4
+expand_mode = 1
+stretch_mode = 5
+mouse_filter = 2
+
+[node name="Caption" type="Label" parent="Surface/Content/FarMark"]
+theme_type_variation = &"StageLabel"
+mouse_filter = 2

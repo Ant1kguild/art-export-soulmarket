@@ -1,0 +1,157 @@
+{
+  "id": "zone-backgrounds",
+  "sprint": "S06",
+  "work": 9,
+  "date": "2026-11-29",
+  "model": "Codex image_gen.imagegen / generate_image + Pillow 13.0.0 WebP (quality=82, alpha_quality=100)",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "spec": "docs/art/core-spec.md",
+  "sources": {
+    "dry-ford": {
+      "concept": "assets/models/dry-ford/concept.png",
+      "concept_sha256": "0b91fb2706c083f8895e533a7bf7dd7cbf463f7b3a11a220ef6c3e3294940dc9",
+      "concept_prompt": "assets/models/dry-ford/prompt.md",
+      "layer_sources": {
+        "assets/models/dry-ford/far.webp": "65dc072bdfef0fdf8f57c2edf7859b591ea21f7536de8f68d1f178011d2dcc46",
+        "assets/models/dry-ford/mid.webp": "fcc9ce936827fe676150f5fda181f8fad9b461de625b3728402ec5e347d092e2",
+        "assets/models/dry-ford/near.webp": "e9f3ff7ac74b7e29f02f109b622a54b4802abb779befb5d226c1e4354a9d6329"
+      },
+      "method": "03.12.2026, Св-45. Слои Codex ImageGen с одного листа (assets/models/dry-ford/source-sheet.webp). assets/models/dry-ford/cut_layers.py вырезает бумажную подложку у mid и near, поднимает кромку тропы к y≈1368 (B13), сдвигает группы ближнего плана в x=203..876, y>=1643 (B7, B9) и сохраняет три WebP (quality=82, alpha_quality=100)."
+    },
+    "silent-fields": {
+      "concept": "assets/models/silent-fields/concept.png",
+      "concept_sha256": "fac899ff03347c6fff59f8d7d65c30e249dbf41ff428cfdaec8277acb3502248",
+      "concept_prompt": "assets/models/silent-fields/prompt.md",
+      "layer_sources": {
+        "assets/models/silent-fields/far.webp": "04bf65547d127aa85a1b3bb0b9333359a9c3ca47f392a8ed6843fc5d343e4c4b",
+        "assets/models/silent-fields/mid.webp": "0258e9675232012d5c1183dd167982f5a121c7c0de32641f49103b2ce1b5eda1",
+        "assets/models/silent-fields/near.webp": "11619e4462e678daa0d5ef2e7536f6a6547d4c6ecfe2fc7a5189898dd888cc60"
+      },
+      "method": "03.12.2026, S06b Работа 2 (Св-45): Codex ImageGen (image_gen.imagegen) — концепт и три слоя 1080x1920; вырезка альфы mid/near и сборка WebP quality=82, alpha_quality=100, method=6 скриптом assets/models/silent-fields/build_layers.py"
+    },
+    "nameless-barrows": {
+      "concept": "assets/models/nameless-barrows/concept.png",
+      "concept_sha256": "1443de8d4aea4136e35a183345e3ecebdb07f6ecc5484001ca585322e0b061bc",
+      "concept_prompt": "assets/models/nameless-barrows/prompt.md",
+      "layer_sources": {
+        "assets/models/nameless-barrows/sources/far.webp": "5a81bf6b1c62724aba7d1d7a33a6ea37bcc22e0cab5fec465d5b1d800fc522f9",
+        "assets/models/nameless-barrows/sources/mid.webp": "1919893d3c68073f9f8e3824fe143facd8743ed3dd956903f051b6cd0591c957",
+        "assets/models/nameless-barrows/sources/near.webp": "aae7128ca9a914e175b0718beaf70dec8ce4026eb2d678ec8ec9e3e89384769c"
+      },
+      "method": "03.12.2026, Св-45. Концепт и три слоя Codex ImageGen. Альфа среднего и ближнего планов и WebP 1080×1920 (quality=82, alpha_quality=100) подготовлены assets/models/nameless-barrows/build_layers.py."
+    },
+    "frozen-pass": {
+      "concept": "assets/models/frozen-pass/concept.png",
+      "concept_sha256": "bc2906e7d28f1112079d6709773b30ee50a9f636eab8c45dffb47eb0ced53285",
+      "concept_prompt": "assets/models/frozen-pass/prompt.md",
+      "layer_sources": {
+        "assets/models/frozen-pass/far.webp": "3e1e41f5ba469ad1059f01454e277ccfe8641c27c3a1319ed9bee574d2c24327",
+        "assets/models/frozen-pass/mid.webp": "afdeaa9563790b20499dc2183f89c94cfc4c3577e9bb2d039bbdd4df19bb4164",
+        "assets/models/frozen-pass/near.webp": "077a51328ef143282f26621a0fa3c2a2a5315a4679afd8e5bf6ab33255d81ee5"
+      },
+      "method": "S06c B0-4. Все три слоя созданы по итоговому concept.png. Масштабирование Lanczos, кодовая вырезка альфы у mid и near, WebP 82. Запросы и параметры сборки в каталоге модели.",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "license": "Рисунок Soulmarked, права на результат генерации по условиям OpenAI"
+    },
+    "ringwood": {
+      "concept": "assets/models/ringwood/concept.png",
+      "concept_prompt": "assets/models/ringwood/prompt.md",
+      "provenance": "assets/models/ringwood/provenance.json",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-12-05"
+    },
+    "rot-mire": {
+      "concept": "assets/models/rot-mire/concept.png",
+      "concept_sha256": "476d40988f47166a9f6ae382480a153a9fedec723432088c809ac290733b01c1",
+      "concept_prompt": "assets/models/rot-mire/prompt.md",
+      "provenance": "assets/models/rot-mire/provenance.json",
+      "date": "2026-12-05",
+      "model": "Codex ImageGen",
+      "method": "Альфа среднего и ближнего планов вырезана по подложкам. На средний план с тропой уложены рисунки плоской заводи и мшистой обочины. Три слоя экспортированы в WebP с качеством 80."
+    },
+    "white-salt-flats": {
+      "concept": "assets/models/white-salt-flats/concept.png",
+      "concept_sha256": "8f6e669358af8afa1f6cdbbea40d93e7c5a0c3f0a2b565e45e1c6d5b5410317f",
+      "concept_prompt": "assets/models/white-salt-flats/prompt.md",
+      "provenance": "assets/models/white-salt-flats/provenance.json",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-12-05",
+      "method": "Слои с вырезанной альфой из build_draft.py экспортированы скриптом export_layers.py в WebP с качеством 82."
+    },
+    "lower-veins": {
+      "concept": "assets/models/lower-veins/concept.png",
+      "concept_sha256": "bb52ecc3b2a592c09f83a3cb4f2fa88b527dd8622985ded1bb880a1edf448c17",
+      "concept_prompt": "assets/models/lower-veins/prompt.md",
+      "provenance": "assets/models/lower-veins/provenance.json",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-12-05",
+      "license": "Рисунок Soulmarked, права на результат генерации по условиям OpenAI",
+      "layer_sources": {
+        "assets/models/lower-veins/sources/far-silk.png": "08f080ab46dd0c846dc6457e21725e6535d436f74fe39facea81f7add62d0b03",
+        "assets/models/lower-veins/sources/mid-trail.png": "3a9475e6f5b0b6f04d10cfe2e9da6c2e70a965dd407e789f65b5bdb6ddc30500",
+        "assets/models/lower-veins/sources/trail-detail.png": "8dc6bc8d8353a067f4afc14f92d0eb2f0c3bd5f59e2ea93faaef5efac5696466",
+        "assets/models/lower-veins/sources/near.png": "c1b704b476f97f830f40655e3b546c37684250834424aa962bfae52be3d15100"
+      }
+    },
+    "void-edge": {
+      "concept": "assets/models/void-edge/concept.png",
+      "concept_sha256": "9aadd1d5db9f96be67b00b1a64f23066ffa3233f70234c08b073988215d1ce93",
+      "concept_prompt": "assets/models/void-edge/prompt.md",
+      "provenance": "assets/models/void-edge/provenance.json",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-12-05",
+      "method": "Монтаж трёх рисунков и вырезка альфы в build_layers.py, WebP 82."
+    },
+    "ash-hollow": {
+      "concept": "assets/models/ash-hollow/concept.png",
+      "concept_sha256": "e6e0443318c798c9d11ea4793025fea7a5f041b1b8882fc3cf0660663c7192e5",
+      "concept_prompt": "assets/models/ash-hollow/prompt.md",
+      "provenance": "assets/models/ash-hollow/provenance.json",
+      "model": "Codex ImageGen (image_gen.imagegen)",
+      "date": "2026-12-05"
+    }
+  },
+  "files": {
+    "backgrounds/dry-ford/far.webp": "8a6b6408f3f3dafecc83c8f5588bf5dcd72d06bf7f30145d355f5c5ca1586c55",
+    "backgrounds/dry-ford/mid.webp": "e03bdf72fe5275b00b48be7ad410a13165b1d30862f86fa4e19fdd28d5566f59",
+    "backgrounds/dry-ford/near.webp": "3c6ebb33bdc4b307d60018658da2fe4796aebb91af5c86c0df350be692a9619b",
+    "backgrounds/dry-ford/atlas.json": "0b68b839464a67e5e4c6e4eb0655b29829a4b0bb6fd7aef6d052d9c1b5fec8ac",
+    "backgrounds/silent-fields/far.webp": "b15bb9cf2689ddcb3acf45b12a838d19dbe512eb0e5c070e9d994b09660fb83a",
+    "backgrounds/silent-fields/mid.webp": "47456d89c39f68493216a1df53c7b5fe6a03d2737a48b4bde7d0d22cdab8d35c",
+    "backgrounds/silent-fields/near.webp": "24e871f2da684f490cae4045905e1128251d3e30b1276412a18087c05132313c",
+    "backgrounds/silent-fields/atlas.json": "2091c01395f7e357a87291e8287338711e7546187b033fb26899d425f2a183d7",
+    "backgrounds/nameless-barrows/far.webp": "ba466b874c7e263c90a004d7e2297e276444f0486205d686b985203f571b7da2",
+    "backgrounds/nameless-barrows/mid.webp": "13a7cd646ad77567010528f844d68503f3b0dc68e3b1d61d92efb33acd479417",
+    "backgrounds/nameless-barrows/near.webp": "b0650c9650969e08681955bfedea09f57fb09d057cf530c7a062ecc3d2cab892",
+    "backgrounds/nameless-barrows/atlas.json": "0f1d2b457a948255be7a36b70fb15d553db9c17810eb27e0e038f33b2f0659d4",
+    "backgrounds/frozen-pass/far.webp": "ba011fa0345d75158c2125accbece4ee538121d9f168271f2f533e055362ffb5",
+    "backgrounds/frozen-pass/mid.webp": "41e065f8818f8fdf596abbfcb3826d2c7213db5f6f5dee3f1ecee5b2beca7786",
+    "backgrounds/frozen-pass/near.webp": "745e907851ef0d2d836e97d0e2a4b28bd6ae9f0055ea1345534642ecc3caa7d9",
+    "backgrounds/frozen-pass/atlas.json": "bdeec8c34a0bba02d583f3951b7e85e5a283f31f6add8afb90a3d8257ea363f6",
+    "backgrounds/ringwood/far.webp": "1eca3d6f13dc33c525878e487b73b788c0c76adac487e31d73aa139af76006bb",
+    "backgrounds/ringwood/mid.webp": "8524b439b842126f51d6d25bdbc7af982a663ed68a4b6a17d893e3dc76fcef5d",
+    "backgrounds/ringwood/near.webp": "ae6eab7cbeb85fa260ff2c45395612a9584a5eeaecdfdfe3a3f23751aff9da8c",
+    "backgrounds/ringwood/atlas.json": "2bcb1beabc6436c759dc66091ad7d8967fa2e396a9d67b1fbea090cd95658130",
+    "backgrounds/rot-mire/far.webp": "58c8d053d7f897a082443085b6fa345b0539d09acdaf77175ad8e66721b394ea",
+    "backgrounds/rot-mire/mid.webp": "9923293402ed47c5e368a59d5a755b72552163a75088f7c9369b0c9459d6e580",
+    "backgrounds/rot-mire/near.webp": "35784bc066e2779f9d6783b2c0ea4b5e13d6ed2d130b0f2858ddf40d8d09bce0",
+    "backgrounds/rot-mire/atlas.json": "a257d012d104ea947b5270bcce3d8d0c0c0a9ad063841c4df045fede2ff95258",
+    "backgrounds/white-salt-flats/far.webp": "752ad8d1fcd0fad05cee8202b2720e76b1981cd9cf5a61f9d80347ba83cc15db",
+    "backgrounds/white-salt-flats/mid.webp": "029083bdcee995c9b2864e57094b2eed9079f649acb03426dd43c1438d0dbc6b",
+    "backgrounds/white-salt-flats/near.webp": "629347359d31181208c5065ba36bfc5cce386e2c6043cb8de112ecc860c13c2e",
+    "backgrounds/white-salt-flats/atlas.json": "6d4deab20eacaded16b78c97b8bf044453fee1158a516a945c67d0b60eca644d",
+    "backgrounds/lower-veins/far.webp": "211ddd9e74073d5633e733d2276cf7ee3b50652a0ccced74254ec5641972f0c5",
+    "backgrounds/lower-veins/mid.webp": "42dd4eae06f5d5e4718b61451596223bc9e956cde2d6d126e7c1c709d64290d8",
+    "backgrounds/lower-veins/near.webp": "eeda0b3cdc170624cee57223d68ca388d2dbbf990ec182969b458964ca99b544",
+    "backgrounds/lower-veins/atlas.json": "066f104f9abecb862f5b3ff7ecbc8d1dc6d06f04b6d0fb5d4caf8b78d5780d4d",
+    "backgrounds/void-edge/far.webp": "f275c109f644af2361e12c7b7037ea4d1050478c60227593088cd999327a46c8",
+    "backgrounds/void-edge/mid.webp": "882f8aca913f72de20c26ee9752dbce43880a8b17682e02f072a1a9f08b73ebf",
+    "backgrounds/void-edge/near.webp": "73b60780789a4061c9c01d24284ed33068aaef550a1bc0e0c31a0807185d956b",
+    "backgrounds/void-edge/atlas.json": "20a9afe4be4d7cea9551dcb1eabe13de8cd0fb10c375b49237d935298d72f519",
+    "backgrounds/ash-hollow/atlas.json": "14ed93e924347e9dbc48bfb05ea6d751c1d35a611bbabd39c4ae86d71ac47b95",
+    "backgrounds/ash-hollow/far.webp": "d58dfcc66fce81c8ea56234f98da216cad673963d7e44d728787bc5c08c91254",
+    "backgrounds/ash-hollow/mid.webp": "772c8ccadb1129179558363b5b1a61a623b5baa75a11206ffc76ef844f929b22",
+    "backgrounds/ash-hollow/near.webp": "013018dbef5954b0be498a816b6fa7b9501280cd5ba5f9092b9328e612af2ea2"
+  }
+}

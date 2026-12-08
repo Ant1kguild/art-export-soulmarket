@@ -1,0 +1,8 @@
+Лист концептов: 5 концептов в 1 ряд, Меченый, Варен, Осыпник, Затворник, Сухой брод
+фон: #263B42 (surface.1 арт-библии), поля: 32 px, размер листа: 4892x1024
+Меченый: вход assets/models/marked/concept.png 1024x1536 -> 640x960, область (32,32)-(672,992)
+Варен: вход assets/models/varen/concept.png 1024x1536 -> 640x960, область (704,32)-(1344,992)
+Осыпник: вход assets/models/scree-lurker/concept.png 1536x1024 -> 1440x960, область (1376,32)-(2816,992)
+Затворник: вход assets/models/ford-recluse/concept.png 1536x1024 -> 1440x960, область (2848,32)-(4288,992)
+Сухой брод: вход assets/concepts/dry-ford/portrait.png 1080x1920 -> 540x960, область (4320,32)-(4860,992)
+итог: assets/concepts/concept-sheet.png, sha256 e7c46b0ba062263da044a380ee4c86bfda6855687cd59b0df1bbbc497ed6b775, ошибок нет

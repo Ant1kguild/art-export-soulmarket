@@ -1,0 +1,17 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-27",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/kit/frames-containers.webp"
+  ],
+  "crop_xywh": [
+    349,
+    938,
+    82,
+    76
+  ],
+  "files": {
+    "ui/card/hire_silhouette.png": "3e6e61acbfeec6b3d4e554d65860a6def162ebe149e4ba0b49bf5c2d84a9d729"
+  }
+}

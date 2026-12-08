@@ -1,0 +1,104 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen)",
+  "date": "2026-11-30",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/screens/S02/currency_sources.webp",
+    "docs/ui/baseline/screens/S02/hero_card.webp",
+    "docs/ui/baseline/screens/battle-path.webp"
+  ],
+  "inputs": [
+    "game/assets/ui/icons/currency_gold_2x.png",
+    "game/assets/ui/icons/currency_souls_2x.png",
+    "game/assets/ui/icons/currency_crystals_2x.png",
+    "game/assets/ui/icons/currency_abyss_shards_2x.png",
+    "game/assets/ui/icons/currency_market_coins_2x.png",
+    "game/assets/ui/icons/hud_calendar_2x.png",
+    "game/assets/ui/icons/hud_quests_2x.png",
+    "game/assets/ui/icons/hud_beginner_quests_2x.png",
+    "game/assets/ui/icons/hud_modes_2x.png",
+    "game/assets/ui/icons/element_fire_2x.png",
+    "game/assets/ui/icons/element_ice_2x.png",
+    "element_neutral_2x.png (прежний, sha256 ee558b3212afddb30127789880e95d4ce1aa19f484b49419d25dee62ad08f68e)",
+    "game/assets/ui/materials/medallion_2x.png",
+    "game/assets/ui/icons/tab_squad_2x.png",
+    "game/assets/ui/icons/tab_relics_2x.png",
+    "game/assets/ui/icons/squad_ability_star_2x.png",
+    "game/assets/ui/icons/squad_ranks_2x.png",
+    "element_neutral_2x.png (диск равновесия, sha256 c79d3b2b42ed1b08f07516f03f465a9d0a115308139c5e594b239a634efc7b43)",
+    "game/assets/ui/icons/source_events_2x.png",
+    "hud_calendar_2x.png (прежний, sha256 a98d7bbabe13d8400e91167842ee7787011b538bdc08b157ce51c7d145146322)"
+  ],
+  "sources": {
+    "currency_rank_dust": {
+      "path": "sources/currency_rank_dust.webp",
+      "sha256": "5d263f237420a4965b984d107fb701f98cbdbbbd4faa1a56b827ff73bb530c1b",
+      "job": "sources_icons",
+      "generations": [
+        "exec-5ae83bb2-d99b-4615-b23f-f8ef6c061bcc.png",
+        "exec-664ac71d-42bb-4823-8ea1-ebbe4c24c195.png",
+        "exec-d623f0ad-4558-40c0-ad3a-d03d019388e6.png"
+      ]
+    },
+    "source_events": {
+      "path": "sources/source_events.webp",
+      "sha256": "8c6c6a890b5c3bce446860fc68d0850a80249c85f5d57c0163187a0b021de26f",
+      "job": "sources_icons",
+      "generations": [
+        "exec-5ae83bb2-d99b-4615-b23f-f8ef6c061bcc.png",
+        "exec-664ac71d-42bb-4823-8ea1-ebbe4c24c195.png",
+        "exec-d623f0ad-4558-40c0-ad3a-d03d019388e6.png"
+      ]
+    },
+    "source_purchase": {
+      "path": "sources/source_purchase.webp",
+      "sha256": "7bf112e0e59bf2e922f57058d7071021ba807cf5d6cfa9cae776e6306c6f5926",
+      "job": "sources_icons",
+      "generations": [
+        "exec-5ae83bb2-d99b-4615-b23f-f8ef6c061bcc.png",
+        "exec-664ac71d-42bb-4823-8ea1-ebbe4c24c195.png",
+        "exec-d623f0ad-4558-40c0-ad3a-d03d019388e6.png"
+      ]
+    },
+    "element_neutral": {
+      "path": "sources/element_neutral.webp",
+      "sha256": "382c4ce3359df99b532486ca2eb2a95470ca91cf4b8a3e12d382510154ba400b",
+      "job": "neutral2",
+      "generations": [
+        "exec-0c5f713b-0d2f-400b-9e40-06c4ff47ccd4.png"
+      ]
+    },
+    "rank_badge": {
+      "path": "sources/rank_badge.webp",
+      "sha256": "4987d88d68e3340914f649e91a09f97ccf6da9786f86ea97d742229127d9cd56",
+      "job": "rank_badge",
+      "generations": [
+        "exec-d15cf7d0-572b-4687-a198-e873d9b8b5bf.png"
+      ]
+    },
+    "hud_calendar": {
+      "path": "sources/hud_calendar.webp",
+      "sha256": "37a588b399c0c4278ed008f3bac857b15caf6d969791b818f3c1b6746abfd9ae",
+      "job": "hud_calendar",
+      "generations": [
+        "exec-970287f3-dd83-40db-962b-44510058f89e.png"
+      ]
+    }
+  },
+  "processing": "Нарезка — `python3 assets/images/ui-ability-icons/slice_icons.py` (общий скрипт S02): альфа ≤ 8 обнуляется (дымка фона), предмет обрезается по альфе > 24 и вписывается в 60/120 px на холсте 64/128 с полем 2/4 px, как у `currency_*` и `element_*`, уменьшение LANCZOS. Рисунок не дорисовывается и не перекрашивается.",
+  "files": {
+    "ui/icons/currency_rank_dust_1x.png": "6f4c6ba3e3671b3c04af3472f848a7de66c892655aa674c2f449139f627923a3",
+    "ui/icons/currency_rank_dust_2x.png": "33662b94e203944c6f8c19b63d13d392f8efece9834ce53160f4efe67ff78cd3",
+    "ui/icons/source_events_1x.png": "5ba31dc653a9d1f6e1d3a3279145d6d53ab6544f14353c14ef25f6e418c8439c",
+    "ui/icons/source_events_2x.png": "c72b2dca31b6253cb543a21d485393a1be95e68675823108a4c6ecb1f6c8d45f",
+    "ui/icons/source_purchase_1x.png": "35b53d54682f6992f1dace5196f6c647e3d74bb538c28b8be9a82b81bbbd870f",
+    "ui/icons/source_purchase_2x.png": "2fa46728a5b03f3c222c316bad4801747f9ea691463c0f4c35d8e309ee589c69",
+    "ui/icons/element_neutral_1x.png": "f8da9d9ca06eb522fd825cb6edaa85fe1068420083253a7c555a0ec6c2a17505",
+    "ui/icons/element_neutral_2x.png": "a86fd51b1acdaa0de8743573b195920ffb61647e1d1d3a6a172150cd9539af10",
+    "ui/icons/hud_calendar_1x.png": "2d661a60c5d76ee206441a290ae46df625d9ceb130eeaf68afd60d8145daea27",
+    "ui/icons/hud_calendar_2x.png": "a94a1230d6cc88746fa450adeeac044b1debea377f9a69a8ad81372c5112045c",
+    "ui/icons/rank_badge_1x.png": "54a861820951286c1c1de45f4817f39e09db0d1e5fd9e1b0c4f9394cea60270d",
+    "ui/icons/rank_badge_2x.png": "204cb4a1e543df2213719fcdaea7672dcdbca2aeb5121a1642683bf83b0729d9"
+  }
+}

@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/kit/locked_hint.gd" id="2_script"]
+
+[node name="LockedHint" type="Control"]
+visible = false
+mouse_filter = 2
+theme = ExtResource("1_theme")
+script = ExtResource("2_script")

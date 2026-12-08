@@ -1,0 +1,81 @@
+{
+  "model": "Codex ImageGen (image_gen.imagegen); generate_image (image-generator)",
+  "date": "2026-12-03",
+  "license": "Свой ресурс",
+  "prompt": "prompt.md",
+  "refs": [
+    "docs/ui/baseline/prompts/brief-icons.md"
+  ],
+  "inputs": [
+    "assets/images/ui-icons-squad/sources/relics.png",
+    "assets/images/ui-icons-hud/references/hud_shell.png",
+    "assets/images/ui-icons-hud/references/hud_limit.png",
+    "assets/images/ui-icons-hud/references/hud_scroll.png"
+  ],
+  "sources": {
+    "eye_of_depths_1": {
+      "path": "sources/eye_of_depths_1.webp",
+      "sha256": "57a931d8e2f3f7a09cf7d952e53ff574d8de3c8cab229d22d30b0c974b003478",
+      "generation": "exec-350c5e16-d1ce-46be-91f8-6e4543bf5330.png"
+    },
+    "eye_of_depths_2": {
+      "path": "sources/eye_of_depths_2.webp",
+      "sha256": "0a96b4788acc1beb9eedc5b8a55cd5d98b6e5fa0d2b64430b6583909a81baed2",
+      "generation": "exec-fc56fef6-f78c-491d-bac0-01955500c60b.png"
+    },
+    "eye_of_depths_3": {
+      "path": "sources/eye_of_depths_3.webp",
+      "sha256": "7c3f6a538341abc9c0eb114a853956895e83e3405fa200f395eb093c57540ef2",
+      "generation": "eye_of_depths_3_raw_1796311244271.jpg",
+      "model": "generate_image (image-generator)"
+    },
+    "eye_of_depths_4": {
+      "path": "sources/eye_of_depths_4.webp",
+      "sha256": "1b85dffa0d328261a8cb6bca803bd4c0525a25dde653b6b1253ed09e53795dce",
+      "generation": "eye_of_depths_4_raw_1796311600847.jpg",
+      "model": "generate_image (image-generator)"
+    },
+    "eye_of_depths_5": {
+      "path": "sources/eye_of_depths_5.webp",
+      "sha256": "60d6f732e5202c972cbc55350fa14c08ccac490081af1a1c107f24fd87f6bfdc",
+      "generation": "eye_of_depths_5_raw_1796311761532.jpg",
+      "model": "generate_image (image-generator)"
+    },
+    "waystone": {
+      "path": "sources/waystone.webp",
+      "sha256": "3a2c541bebff6142e89ec17b764a928ea92fa0fddf3cdde43bb72ffa9890534f",
+      "generation": "exec-32b7570f-e9f8-4e12-95d5-f5e6cdbace2a.png",
+      "model": "Codex ImageGen (image_gen.imagegen)"
+    },
+    "limit_journal_1": {
+      "path": "sources/limit_journal_1.webp",
+      "sha256": "5d8fdba2a9df8bb267ba269e9c9894d982dbd894befa801fc4e0a6edbff93119",
+      "generation": "exec-e8d36248-ebc8-435e-a55d-3d3c7c660a57.png",
+      "model": "Codex ImageGen (image_gen.imagegen)"
+    },
+    "limit_journal_2": {
+      "path": "sources/limit_journal_2.webp",
+      "sha256": "75639e161962cebb2b30e5b5c3aad134f720017e2e9fa4b45218ca217d554a9e",
+      "generation": "exec-0f594302-df1d-4e34-9dbc-d9d50bd6447c.png",
+      "model": "Codex ImageGen (image_gen.imagegen)"
+    }
+  },
+  "files": {
+    "ui/icons/relic_eye_of_depths_1_1x.png": "dc1a4da1031b3d962ac1363fc1a2b2a2e0705454ec5f08d183229bd96fbfc7d7",
+    "ui/icons/relic_eye_of_depths_1_2x.png": "6aac1a773186dab17a8c0d0958371cb086091440983ef6005cd55d5e79435e68",
+    "ui/icons/relic_eye_of_depths_2_1x.png": "2edfa26314e3ff0ccb1e20cb37208e13a253c279a7c2f8dd5e19f1d1ac015893",
+    "ui/icons/relic_eye_of_depths_2_2x.png": "52aaa9fbdf22d8012020a815d98e6b84605fe0d5077d7b9b4d9a536e54d48226",
+    "ui/icons/relic_eye_of_depths_3_1x.png": "af95e1a72aa7c8e2c4d5b9597cece7a901bf70cfcacb514019dd58b2d092d1e5",
+    "ui/icons/relic_eye_of_depths_3_2x.png": "afb832edb5625aff87a0bd2564c600b74b43bd19347c08d560d6c5cacc22e496",
+    "ui/icons/relic_eye_of_depths_4_1x.png": "f8449d03954f6fe4de747de4473596f265fe53a3c9296f84936381aff397294e",
+    "ui/icons/relic_eye_of_depths_4_2x.png": "f547806438cebe81ddc7b34cec83f18d8fff00b431ea3c84efb33e6442a37d44",
+    "ui/icons/relic_eye_of_depths_5_1x.png": "9a0b634a5d10b9303778929f9896d2d1afb4835cf3300ad01adcd6e5529b1905",
+    "ui/icons/relic_eye_of_depths_5_2x.png": "26b55543f5ef2b2079be7a29e7cf3716a5960263d0012e22dc196b7636de9409",
+    "ui/icons/relic_waystone_1x.png": "058d8835c35545d7d9ae1825e88d812ed34a8526b469accdd723acfe4af1b810",
+    "ui/icons/relic_waystone_2x.png": "77f56b6202ce0eb60a0a86fba80b7d36aa2757a2e6c1ef0d0d001c9a997e7285",
+    "ui/icons/relic_limit_journal_1_1x.png": "8b581647379cf8da108cf34d11b2bffa46c869bf5ccf54d2f4e75a432dff6819",
+    "ui/icons/relic_limit_journal_1_2x.png": "d9d637cad9ae679f2422c843cf80c85a8f7ea3fef765b408187b86e4dad26368",
+    "ui/icons/relic_limit_journal_2_1x.png": "02e5c9e1db1d7db60028158c27f02a47c8883ee4e64164265c42fa8565338f2b",
+    "ui/icons/relic_limit_journal_2_2x.png": "5d86a2b6b37657405c64d0d89adc88ed0c747d714c805189fb1c3b645b78d17f"
+  }
+}

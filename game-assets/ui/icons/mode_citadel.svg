@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <path d="M6 32a26 26 0 1 0 52 0a26 26 0 1 0 -52 0M9 32a23 23 0 1 0 46 0a23 23 0 1 0 -46 0" fill="#506766" fill-rule="evenodd"/>
+  <path d="M14 20L20 20L20 50L14 50Z" fill="#718783"/>
+  <path d="M44 20L50 20L50 50L44 50Z" fill="#718783"/>
+  <path d="M29 16L35 16L35 50L29 50Z" fill="#DED1AD"/>
+  <path d="M14 46L50 46L50 50L14 50Z" fill="#718783"/>
+  <path d="M20 30L44 30L44 34L20 34Z" fill="#718783"/>
+  <path d="M32 38L36 46L28 46Z" fill="#142329"/>
+</svg>

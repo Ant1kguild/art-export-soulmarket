@@ -1,0 +1,100 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://ui/kit/skill_panel_cell.gd" id="1_cell"]
+[ext_resource type="Texture2D" path="res://assets/ui/materials/stone_socket_2x.png" id="2_socket"]
+[ext_resource type="Texture2D" path="res://assets/ui/materials/skill_seal/ring_2x.png" id="3_ring"]
+[ext_resource type="PackedScene" path="res://ui/kit/state_marks.tscn" id="4_marks"]
+
+[node name="SkillCell" type="Button"]
+custom_minimum_size = Vector2(112, 112)
+offset_right = 112.0
+offset_bottom = 112.0
+flat = true
+script = ExtResource("1_cell")
+
+[node name="Art" type="Control" parent="."]
+offset_right = 112.0
+offset_bottom = 112.0
+mouse_filter = 2
+
+[node name="Socket" type="TextureRect" parent="Art"]
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+texture = ExtResource("2_socket")
+expand_mode = 1
+
+[node name="Icon" type="TextureRect" parent="Art"]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 92.0
+offset_bottom = 92.0
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Progress" type="TextureProgressBar" parent="Art"]
+visible = false
+mouse_filter = 2
+max_value = 1.0
+step = 0.0
+fill_mode = 4
+texture_progress = ExtResource("3_ring")
+
+[node name="InnerRim" type="TextureProgressBar" parent="Art/Progress"]
+offset_left = 2.0
+offset_top = 2.0
+scale = Vector2(0.961538, 0.961538)
+mouse_filter = 2
+max_value = 1.0
+step = 0.0
+fill_mode = 4
+texture_progress = ExtResource("3_ring")
+
+[node name="Remaining" type="Label" parent="Art"]
+visible = false
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.81
+mouse_filter = 2
+theme_type_variation = &"SkillSealTime"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Target" type="TextureRect" parent="Art"]
+visible = false
+anchor_left = 0.68
+anchor_top = 0.68
+anchor_right = 0.94
+anchor_bottom = 0.94
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Lock" parent="Art" instance=ExtResource("4_marks")]
+visible = false
+anchor_left = 0.66
+anchor_top = 0.62
+anchor_right = 1.0
+anchor_bottom = 0.96
+mouse_filter = 2
+mark = &"Lock"
+mark_size = 18.0
+
+[node name="FocusEdge" type="Panel" parent="."]
+visible = false
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="Loading" parent="." instance=ExtResource("4_marks")]
+visible = false
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -24.0
+offset_top = -24.0
+offset_right = 24.0
+offset_bottom = 24.0
+mark = &"LoadingRing"

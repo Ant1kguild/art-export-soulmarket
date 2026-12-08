@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://ui/kit/buttons_sheet.tscn" id="1_sheet"]
+
+[node name="ButtonsSheetEn" instance=ExtResource("1_sheet")]
+portrait_language = "en"

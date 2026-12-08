@@ -1,0 +1,10 @@
+{
+  "source": "assets/concepts/dry-ford/concept.png",
+  "method": "Экспорт исходного изображения в WebP",
+  "refs": [
+    "docs/ui/baseline/screens/battle-path.webp"
+  ],
+  "files": {
+    "art/dry-ford/landscape.webp": "fc5163b2276de57727c3e757fc12dba3790382eed162696fdf52c5caf56f4312"
+  }
+}

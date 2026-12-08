@@ -1,0 +1,100 @@
+[gd_scene format=3]
+
+[ext_resource type="Theme" path="res://ui/theme/soulmarked.tres" id="1_theme"]
+[ext_resource type="Script" path="res://ui/kit/window.gd" id="2_script"]
+[ext_resource type="PackedScene" path="res://ui/kit/state_marks.tscn" id="3_marks"]
+[ext_resource type="PackedScene" path="res://ui/kit/title_banner.tscn" id="4_banner"]
+[ext_resource type="PackedScene" path="res://ui/kit/button_primary.tscn" id="5_primary"]
+[ext_resource type="PackedScene" path="res://ui/kit/button_secondary.tscn" id="6_secondary"]
+
+[node name="Window" type="Control"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_theme")
+script = ExtResource("2_script")
+
+[node name="Panel" type="PanelContainer" parent="."]
+layout_mode = 0
+theme_type_variation = &"WindowPanel"
+
+[node name="Inset" type="Panel" parent="Panel"]
+layout_mode = 2
+mouse_filter = 2
+theme_type_variation = &"WindowInset"
+
+[node name="Layout" type="VBoxContainer" parent="Panel"]
+layout_mode = 2
+theme_type_variation = &"WindowLayout"
+
+[node name="Header" parent="Panel/Layout" instance=ExtResource("4_banner")]
+layout_mode = 2
+show_close = true
+
+[node name="Mark" parent="Panel/Layout/Header" instance=ExtResource("3_marks")]
+visible = false
+layout_mode = 0
+mark = &"NewDiamond"
+
+[node name="Body" type="VBoxContainer" parent="Panel/Layout"]
+layout_mode = 2
+theme_type_variation = &"WindowLayout"
+
+[node name="Content" type="VBoxContainer" parent="Panel/Layout/Body"]
+layout_mode = 2
+
+[node name="Sample" type="Label" parent="Panel/Layout/Body/Content"]
+layout_mode = 2
+theme_type_variation = &"WindowMessage"
+autowrap_mode = 3
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Empty" type="Label" parent="Panel/Layout/Body"]
+visible = false
+layout_mode = 2
+theme_type_variation = &"WindowMessage"
+autowrap_mode = 3
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Loading" type="Label" parent="Panel/Layout/Body"]
+visible = false
+layout_mode = 2
+theme_type_variation = &"WindowMessage"
+autowrap_mode = 3
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Error" type="Label" parent="Panel/Layout/Body"]
+visible = false
+layout_mode = 2
+theme_type_variation = &"WindowMessage"
+autowrap_mode = 3
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Unavailable" type="Label" parent="Panel/Layout/Body"]
+visible = false
+layout_mode = 2
+theme_type_variation = &"WindowMessage"
+autowrap_mode = 3
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Actions" type="BoxContainer" parent="Panel/Layout"]
+layout_mode = 2
+theme_type_variation = &"WindowActions"
+
+[node name="Confirm" parent="Panel/Layout/Actions" instance=ExtResource("5_primary")]
+layout_mode = 2
+size_flags_horizontal = 3
+frame_height_pt = 56
+price = ""
+
+[node name="Cancel" parent="Panel/Layout/Actions" instance=ExtResource("6_secondary")]
+layout_mode = 2
+size_flags_horizontal = 3
+frame_height_pt = 56
